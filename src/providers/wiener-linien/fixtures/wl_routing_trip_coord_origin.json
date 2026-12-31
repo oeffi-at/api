@@ -1,0 +1,4092 @@
+{
+  "itdMessageList": [],
+  "origin": {
+    "input": {
+      "input": "16.37250:48.20830:WGS84[dd.ddddd]"
+    },
+    "points": {
+      "point": {
+        "usage": "origin",
+        "type": "coord",
+        "name": "Wien,Innere Stadt, Stephansplatz 3A",
+        "stateless": "coord:163724518:482082356:WG10:Wien,Innere Stadt, Stephansplatz 3A:0",
+        "ref": {
+          "id": "1500000264",
+          "gid": "",
+          "omc": "49000001",
+          "placeID": "1500000001",
+          "place": "Wien,Innere Stadt",
+          "niveau": "0",
+          "coords": "16.372452,48.208236"
+        }
+      }
+    }
+  },
+  "destination": {
+    "input": {
+      "input": "60204968"
+    },
+    "points": {
+      "point": {
+        "usage": "destination",
+        "type": "stop",
+        "name": "St. Pölten, Hbf./Kremser Landstr.",
+        "stateless": "60204968",
+        "ref": {
+          "id": "60204968",
+          "gid": "at:43:4968",
+          "omc": "43002001",
+          "placeID": "18",
+          "place": "St. Pölten",
+          "coords": "15.624838,48.209289"
+        }
+      }
+    }
+  },
+  "notVia": {
+    "input": {
+      "input": ""
+    },
+    "points": null
+  },
+  "addOdvs": null,
+  "dateTime": {
+    "deparr": "dep",
+    "ttpFrom": "20261001",
+    "ttpTo": "20271001",
+    "year": "2026",
+    "month": "12",
+    "day": "21",
+    "hour": "9",
+    "minute": "0"
+  },
+  "dateRange": [
+    {
+      "day": "19",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "20",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "21",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "22",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "23",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "24",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "25",
+      "month": "12",
+      "year": "2026",
+      "weekday": "6"
+    },
+    {
+      "day": "26",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "27",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "28",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "29",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "30",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "31",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "01",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    },
+    {
+      "day": "02",
+      "month": "01",
+      "year": "2027",
+      "weekday": "7"
+    }
+  ],
+  "option": {
+    "ptOption": {
+      "active": "-1",
+      "maxChanges": "9",
+      "maxTime": "360",
+      "maxWait": "120",
+      "routeType": "LEASTTIME",
+      "changeSpeed": "normal",
+      "lineRestriction": "400",
+      "useProxFootSearch": "0",
+      "useProxFootSearchOrigin": "0",
+      "useProxFootSearchDestination": "0",
+      "bike": "0",
+      "plane": "0",
+      "noCrowded": "0",
+      "noSolidStairs": "0",
+      "noEscalators": "0",
+      "noElevators": "0",
+      "lowPlatformVhcl": "0",
+      "wheelchair": "0",
+      "needElevatedPlt": "0",
+      "assistance": "0",
+      "SOSAvail": "0",
+      "noLonelyTransfer": "0",
+      "illumTransfer": "0",
+      "overgroundTransfer": "0",
+      "noInsecurePlaces": "0",
+      "privateTransport": "0",
+      "excludedMeans": [
+        {
+          "means": "Zug",
+          "value": "0",
+          "selected": "0"
+        },
+        {
+          "means": "S-Bahn",
+          "value": "1",
+          "selected": "0"
+        },
+        {
+          "means": "U-Bahn",
+          "value": "2",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbahn",
+          "value": "3",
+          "selected": "0"
+        },
+        {
+          "means": "Straßen-/Trambahn",
+          "value": "4",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbus",
+          "value": "5",
+          "selected": "0"
+        },
+        {
+          "means": "Regionalbus",
+          "value": "6",
+          "selected": "0"
+        },
+        {
+          "means": "Schnellbus",
+          "value": "7",
+          "selected": "0"
+        },
+        {
+          "means": "Seil-/Zahnradbahn",
+          "value": "8",
+          "selected": "0"
+        },
+        {
+          "means": "Schiff",
+          "value": "9",
+          "selected": "0"
+        },
+        {
+          "means": "AST (flächengebunde",
+          "value": "10",
+          "selected": "0"
+        },
+        {
+          "means": "Sonstige",
+          "value": "11",
+          "selected": "0"
+        },
+        {
+          "means": "Flugzeug",
+          "value": "12",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Nahverkehr)",
+          "value": "13",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Fernverkehr)",
+          "value": "14",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m Zuschlag",
+          "value": "15",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m spez Fpr",
+          "value": "16",
+          "selected": "0"
+        },
+        {
+          "means": "SEV Schienenersatzv",
+          "value": "17",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Shuttle",
+          "value": "18",
+          "selected": "0"
+        },
+        {
+          "means": "Bürgerbus",
+          "value": "19",
+          "selected": "0"
+        },
+        {
+          "means": "Rufbus (liniengeb.)",
+          "value": "20",
+          "selected": "0"
+        },
+        {
+          "means": "Fernbus",
+          "value": "21",
+          "selected": "0"
+        }
+      ],
+      "activeImp": "-1",
+      "activeCom": "-1",
+      "activeSec": "-1"
+    }
+  },
+  "trips": [
+    {
+      "distance": "554",
+      "duration": "02:29",
+      "individualDuration": "00:13",
+      "interchange": "1",
+      "desc": "1",
+      "optValue": "0",
+      "alternative": "1",
+      "legs": [
+        {
+          "timeMinute": "13",
+          "points": [
+            {
+              "name": "Wien,Innere Stadt, Stephansplatz 3A",
+              "nameWO": "Stephansplatz 3A",
+              "platformName": "",
+              "plannedPlatformName": "",
+              "place": "Wien,Innere Stadt",
+              "nameWithPlace": "",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "-1",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:16",
+                "timeSec": "08:16:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:16",
+                "rtTimeSec": "08:16:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "816",
+                "timeSec": "81600",
+                "rtDate": "20261221",
+                "rtTime": "816",
+                "rtTimeSec": "81600"
+              },
+              "ref": {
+                "id": "99999997",
+                "area": "0",
+                "platform": "",
+                "NaPTANID": "",
+                "attrs": [],
+                "coords": "16.372452,48.208236"
+              }
+            },
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:29",
+                "timeSec": "08:29:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:29",
+                "rtTimeSec": "08:29:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "829",
+                "timeSec": "82900",
+                "rtDate": "20261221",
+                "rtTime": "829",
+                "rtTimeSec": "82900"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:2",
+                "pointGid": "at:49:1198:0:20",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.378129,48.211863",
+                "niveau": "-1"
+              }
+            }
+          ],
+          "mode": {
+            "name": "",
+            "number": "",
+            "symbol": "",
+            "product": "Fussweg",
+            "type": "100",
+            "code": "-1",
+            "destination": "",
+            "destID": "0",
+            "desc": "",
+            "timetablePeriod": "",
+            "realtime": "0",
+            "diva": {
+              "branch": "",
+              "line": "",
+              "supplement": " ",
+              "dir": " ",
+              "project": "",
+              "network": "",
+              "stateless": ":: : :",
+              "tripCode": "0",
+              "operator": "",
+              "opCode": "",
+              "lineDisplay": "line",
+              "attrs": []
+            }
+          },
+          "hints": null,
+          "attrs": [
+            {
+              "name": "PTWalkMinutes",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "8",
+          "points": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:29",
+                "timeSec": "08:29:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:29",
+                "rtTimeSec": "08:29:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "829",
+                "timeSec": "82900",
+                "rtDate": "20261221",
+                "rtTime": "829",
+                "rtTimeSec": "82900"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:2",
+                "pointGid": "at:49:1198:0:20",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.378129,48.211863",
+                "niveau": "-1"
+              }
+            },
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Heiligenstadt",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:37",
+                "timeSec": "08:37:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:37",
+                "rtTimeSec": "08:37:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "837",
+                "timeSec": "83700",
+                "rtDate": "20261221",
+                "rtTime": "837",
+                "rtTimeSec": "83700"
+              },
+              "ref": {
+                "id": "60200491",
+                "area": "4",
+                "platform": "U4-H",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:4",
+                "pointGid": "at:49:491:0:8",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365966,48.248629",
+                "niveau": "1"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U4",
+            "number": "U4",
+            "symbol": "U4",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Heiligenstadt",
+            "destID": "60200491",
+            "desc": "Hütteldorf - Heiligenstadt",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U4",
+              "supplement": " ",
+              "dir": "H",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U4: :H:j27",
+              "globalId": "at:vor:3304:",
+              "tripCode": "115",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:2",
+                "pointGid": "at:49:1198:0:20",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.378129,48.211863",
+                "niveau": "-1",
+                "depDateTime": "20261221 08:29",
+                "depDateTimeSec": "20261221 08:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Schottenring",
+              "nameWO": "Schottenring",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201182",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:1182",
+                "areaGid": "at:49:1182:1",
+                "pointGid": "at:49:1182:0:18",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.372021,48.216646",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:31",
+                "arrDateTimeSec": "20261221 08:31:00",
+                "depDateTime": "20261221 08:31",
+                "depDateTimeSec": "20261221 08:31:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Roßauer Lände",
+              "nameWO": "Roßauer Lände",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201124",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:1124",
+                "areaGid": "at:49:1124:1",
+                "pointGid": "at:49:1124:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.367619,48.222344",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:32",
+                "arrDateTimeSec": "20261221 08:32:00",
+                "depDateTime": "20261221 08:32",
+                "depDateTimeSec": "20261221 08:32:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Friedensbrücke",
+              "nameWO": "Friedensbrücke",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200357",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:357",
+                "areaGid": "at:49:357:1",
+                "pointGid": "at:49:357:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.364071,48.227814",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:34",
+                "arrDateTimeSec": "20261221 08:34:00",
+                "depDateTime": "20261221 08:34",
+                "depDateTimeSec": "20261221 08:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Spittelau",
+              "nameWO": "Spittelau",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201062",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1062",
+                "areaGid": "at:49:1062:2",
+                "pointGid": "at:49:1062:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.358600,48.234875",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:35",
+                "arrDateTimeSec": "20261221 08:35:00",
+                "depDateTime": "20261221 08:35",
+                "depDateTimeSec": "20261221 08:35:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200491",
+                "area": "4",
+                "platform": "U4-H",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:4",
+                "pointGid": "at:49:491:0:8",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365966,48.248629",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:37",
+                "arrDateTimeSec": "20261221 08:37:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "footpath": [
+            {
+              "position": "AFTER",
+              "duration": "4",
+              "dTM": "35"
+            }
+          ],
+          "interchange": {
+            "desc": "Fussweg",
+            "type": "100"
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "123",
+          "points": [
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Heiligenstadt",
+              "usage": "departure",
+              "pointType": "Gleis",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:42",
+                "timeSec": "08:42:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:42",
+                "rtTimeSec": "08:42:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "842",
+                "timeSec": "84200",
+                "rtDate": "20261221",
+                "rtTime": "842",
+                "rtTimeSec": "84200"
+              },
+              "ref": {
+                "id": "60200491",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:1",
+                "pointGid": "at:49:491:0:4",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365400,48.249060",
+                "niveau": "1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Hauptbahnhof",
+              "nameWO": "Hauptbahnhof",
+              "platformName": "6C-D",
+              "plannedPlatformName": "6C-D",
+              "place": "St. Pölten",
+              "nameWithPlace": "St. Pölten Hauptbahnhof",
+              "usage": "arrival",
+              "pointType": "Gleis",
+              "omc": "43002001",
+              "placeID": "18",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "10:45",
+                "timeSec": "10:45:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "10:45",
+                "rtTimeSec": "10:45:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "1045",
+                "timeSec": "104500",
+                "rtDate": "20261221",
+                "rtTime": "1045",
+                "rtTimeSec": "104500"
+              },
+              "ref": {
+                "id": "60204848",
+                "area": "11",
+                "platform": "G6",
+                "gid": "at:43:4848",
+                "areaGid": "at:43:4848:11",
+                "pointGid": "at:43:4848:0:15",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.625880,48.208421",
+                "niveau": "1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "S-Bahn S40",
+            "number": "S40",
+            "symbol": "S40",
+            "product": "S-Bahn",
+            "productId": "1",
+            "type": "2",
+            "code": "1",
+            "destination": "St. Pölten Hauptbahnhof",
+            "destID": "60204848",
+            "desc": "Franz-Josefs-Bf-Tulln Stadt-St. Pölten",
+            "timetablePeriod": "Fahrplanprojekt 2026/27",
+            "realtime": "0",
+            "diva": {
+              "branch": "01",
+              "line": "01S40",
+              "supplement": "W",
+              "dir": "H",
+              "project": "j27",
+              "network": "obb",
+              "stateless": "obb:01S40:W:H:j27",
+              "tripCode": "347",
+              "operator": "OEBB Personenverkehr AG Kundenservice",
+              "opCode": "01",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.oebb.at"
+                }
+              ]
+            }
+          },
+          "hints": [
+            {
+              "infoText": "Linie S40: Rollstuhlstellplatz",
+              "code": "HS",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Fahrradmitnahme begrenzt möglich",
+              "code": "FK",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Rollstuhlstellplatz - Voranmeldung unter +43 5 1717",
+              "code": "OA",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: bedingt rollstuhltaugliches WC",
+              "code": "OG",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Niederflurfahrzeug",
+              "code": "OB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: WLAN verfügbar",
+              "code": "WV",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: nur 2.Kl.",
+              "code": "2",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Zustieg im Nahverkehr (REX, R, CJX, S-Bahn) nur mit gültiger Fahrkarte",
+              "code": "SB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Fahrplan 2027 - Änderungen möglich!",
+              "code": "16",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            }
+          ],
+          "stopSeq": [
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200491",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:1",
+                "pointGid": "at:49:491:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365400,48.249060",
+                "niveau": "1",
+                "depDateTime": "20261221 08:42",
+                "depDateTimeSec": "20261221 08:42:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Nußdorf",
+              "nameWO": "Nußdorf",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200948",
+                "area": "4",
+                "platform": "G1",
+                "gid": "at:49:948",
+                "areaGid": "at:49:948:4",
+                "pointGid": "at:49:948:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.367700,48.259928",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:44",
+                "arrDateTimeSec": "20261221 08:44:00",
+                "depDateTime": "20261221 08:44",
+                "depDateTimeSec": "20261221 08:44:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Klosterneuburg-Weidling Bhf.",
+              "nameWO": "Weidling Bahnhof",
+              "place": "Klosterneuburg",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203953",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3953",
+                "areaGid": "at:43:3953:1",
+                "pointGid": "at:43:3953:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.334947,48.296892",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:48",
+                "arrDateTimeSec": "20261221 08:48:00",
+                "depDateTime": "20261221 08:49",
+                "depDateTimeSec": "20261221 08:49:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Klosterneuburg-Kierling Bhf.",
+              "nameWO": "Kierling Bahnhof",
+              "place": "Klosterneuburg",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203952",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3952",
+                "areaGid": "at:43:3952:1",
+                "pointGid": "at:43:3952:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.326009,48.310062",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:50",
+                "arrDateTimeSec": "20261221 08:50:00",
+                "depDateTime": "20261221 08:51",
+                "depDateTimeSec": "20261221 08:51:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Unterkritzendorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Unterkritzendorf",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "14",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204003",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4003",
+                "areaGid": "at:43:4003:1",
+                "pointGid": "at:43:4003:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.309669,48.323623",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:53",
+                "arrDateTimeSec": "20261221 08:53:00",
+                "depDateTime": "20261221 08:54",
+                "depDateTimeSec": "20261221 08:54:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Kritzendorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Kritzendorf",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "5",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203995",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3995",
+                "areaGid": "at:43:3995:1",
+                "pointGid": "at:43:3995:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.299024,48.335836",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:56",
+                "arrDateTimeSec": "20261221 08:56:00",
+                "depDateTime": "20261221 08:56",
+                "depDateTimeSec": "20261221 08:56:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Höflein/Donau Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Höflein an der Donau",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203800",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3800",
+                "areaGid": "at:43:3800:1",
+                "pointGid": "at:43:3800:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.271580,48.350029",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:59",
+                "arrDateTimeSec": "20261221 08:59:00",
+                "depDateTime": "20261221 08:59",
+                "depDateTimeSec": "20261221 08:59:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Greifenstein-Altenberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Greifenstein-Altenberg",
+              "nameWithPlace": "",
+              "omc": "43021042",
+              "placeID": "99",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203544",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3544",
+                "areaGid": "at:43:3544:1",
+                "pointGid": "at:43:3544:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.239860,48.344877",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:02",
+                "arrDateTimeSec": "20261221 09:02:00",
+                "depDateTime": "20261221 09:02",
+                "depDateTimeSec": "20261221 09:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Andrä-Wördern Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "St. Andrä-Wördern",
+              "nameWithPlace": "",
+              "omc": "43021042",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204824",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4824",
+                "areaGid": "at:43:4824:1",
+                "pointGid": "at:43:4824:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.209776,48.334104",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:05",
+                "arrDateTimeSec": "20261221 09:05:00",
+                "depDateTime": "20261221 09:06",
+                "depDateTimeSec": "20261221 09:06:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Zeiselmauer-Königstetten Bhf.",
+              "nameWO": "Bahnhof",
+              "place": "Zeiselmauer",
+              "nameWithPlace": "",
+              "omc": "43021040",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205301",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5301",
+                "areaGid": "at:43:5301:1",
+                "pointGid": "at:43:5301:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.175730,48.326544",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:08",
+                "arrDateTimeSec": "20261221 09:08:00",
+                "depDateTime": "20261221 09:09",
+                "depDateTimeSec": "20261221 09:09:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Muckendorf-Wipfing Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Muckendorf-Wipfing",
+              "nameWithPlace": "",
+              "omc": "43021043",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204225",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4225",
+                "areaGid": "at:43:4225:1",
+                "pointGid": "at:43:4225:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.150810,48.328204",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:11",
+                "arrDateTimeSec": "20261221 09:11:00",
+                "depDateTime": "20261221 09:11",
+                "depDateTimeSec": "20261221 09:11:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Langenlebarn Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Langenlebarn",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "3",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204029",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4029",
+                "areaGid": "at:43:4029:1",
+                "pointGid": "at:43:4029:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.121076,48.327422",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:14",
+                "arrDateTimeSec": "20261221 09:14:00",
+                "depDateTime": "20261221 09:14",
+                "depDateTimeSec": "20261221 09:14:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Tulln Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Tulln",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "9",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205034",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5034",
+                "areaGid": "at:43:5034:1",
+                "pointGid": "at:43:5034:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.064348,48.327499",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:19",
+                "arrDateTimeSec": "20261221 09:19:00",
+                "depDateTime": "20261221 09:27",
+                "depDateTimeSec": "20261221 09:27:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Tulln Stadt Bahnhof",
+              "nameWO": "Stadt Bahnhof",
+              "place": "Tulln",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "9",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60205057",
+                "area": "5",
+                "platform": "G2",
+                "gid": "at:43:5057",
+                "areaGid": "at:43:5057:5",
+                "pointGid": "at:43:5057:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.053945,48.328389",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:28",
+                "arrDateTimeSec": "20261221 09:28:00",
+                "depDateTime": "20261221 09:29",
+                "depDateTimeSec": "20261221 09:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Tullnerfeld Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Tullnerfeld",
+              "nameWithPlace": "",
+              "omc": "43021020",
+              "placeID": "8",
+              "platformName": "4",
+              "desc": "",
+              "ref": {
+                "id": "60205759",
+                "area": "8",
+                "platform": "G4",
+                "gid": "at:43:5759",
+                "areaGid": "at:43:5759:8",
+                "pointGid": "at:43:5759:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.996228,48.295302",
+                "niveau": "1",
+                "arrDateTime": "20261221 09:35",
+                "arrDateTimeSec": "20261221 09:35:00",
+                "depDateTime": "20261221 09:48",
+                "depDateTimeSec": "20261221 09:48:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Michelhausen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Michelhausen",
+              "nameWithPlace": "",
+              "omc": "43021020",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204196",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4196",
+                "areaGid": "at:43:4196:1",
+                "pointGid": "at:43:4196:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.934397,48.296540",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:52",
+                "arrDateTimeSec": "20261221 09:52:00",
+                "depDateTime": "20261221 09:52",
+                "depDateTimeSec": "20261221 09:52:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Atzenbrugg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Atzenbrugg",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203064",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3064",
+                "areaGid": "at:43:3064:1",
+                "pointGid": "at:43:3064:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.918264,48.297030",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:54",
+                "arrDateTimeSec": "20261221 09:54:00",
+                "depDateTime": "20261221 09:54",
+                "depDateTimeSec": "20261221 09:54:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Moosbierbaum-Heiligeneich Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Moosbierbaum-Heiligeneich",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "99",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204216",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4216",
+                "areaGid": "at:43:4216:1",
+                "pointGid": "at:43:4216:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.900863,48.306053",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:57",
+                "arrDateTimeSec": "20261221 09:57:00",
+                "depDateTime": "20261221 10:00",
+                "depDateTimeSec": "20261221 10:00:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Trasdorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Trasdorf",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "8",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205006",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5006",
+                "areaGid": "at:43:5006:1",
+                "pointGid": "at:43:5006:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.879977,48.315170",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:02",
+                "arrDateTimeSec": "20261221 10:02:00",
+                "depDateTime": "20261221 10:02",
+                "depDateTimeSec": "20261221 10:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Sitzenberg-Reidling Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Sitzenberg",
+              "nameWithPlace": "",
+              "omc": "43021032",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204798",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4798",
+                "areaGid": "at:43:4798:1",
+                "pointGid": "at:43:4798:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.818649,48.332199",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:06",
+                "arrDateTimeSec": "20261221 10:06:00",
+                "depDateTime": "20261221 10:07",
+                "depDateTimeSec": "20261221 10:07:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Gemeinlebarn Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Gemeinlebarn",
+              "nameWithPlace": "",
+              "omc": "43019043",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203496",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3496",
+                "areaGid": "at:43:3496:1",
+                "pointGid": "at:43:3496:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.804582,48.336057",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:08",
+                "arrDateTimeSec": "20261221 10:08:00",
+                "depDateTime": "20261221 10:09",
+                "depDateTimeSec": "20261221 10:09:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Traismauer Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Traismauer",
+              "nameWithPlace": "",
+              "omc": "43019043",
+              "placeID": "7",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60205005",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:5005",
+                "areaGid": "at:43:5005:1",
+                "pointGid": "at:43:5005:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.745419,48.347898",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:13",
+                "arrDateTimeSec": "20261221 10:13:00",
+                "depDateTime": "20261221 10:19",
+                "depDateTimeSec": "20261221 10:19:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Getzersdorf/Traisen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Getzersdorf/Traisen",
+              "nameWithPlace": "",
+              "omc": "43019013",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208002",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8002",
+                "areaGid": "at:43:8002:1",
+                "pointGid": "at:43:8002:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.715361,48.324250",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:22",
+                "arrDateTimeSec": "20261221 10:22:00",
+                "depDateTime": "20261221 10:23",
+                "depDateTimeSec": "20261221 10:23:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Herzogenburg Stadt",
+              "nameWO": "Stadt",
+              "place": "Herzogenburg",
+              "nameWithPlace": "",
+              "omc": "43019012",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208004",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8004",
+                "areaGid": "at:43:8004:1",
+                "pointGid": "at:43:8004:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.700566,48.284532",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:26",
+                "arrDateTimeSec": "20261221 10:26:00",
+                "depDateTime": "20261221 10:27",
+                "depDateTimeSec": "20261221 10:27:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Herzogenburg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Herzogenburg",
+              "nameWithPlace": "",
+              "omc": "43019012",
+              "placeID": "7",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60208003",
+                "area": "6",
+                "platform": "G2",
+                "gid": "at:43:8003",
+                "areaGid": "at:43:8003:6",
+                "pointGid": "at:43:8003:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.696389,48.276276",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:29",
+                "arrDateTimeSec": "20261221 10:29:00",
+                "depDateTime": "20261221 10:30",
+                "depDateTimeSec": "20261221 10:30:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Unterradlberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Unterradlberg",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "20",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208011",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8011",
+                "areaGid": "at:43:8011:1",
+                "pointGid": "at:43:8011:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.686714,48.255167",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:33",
+                "arrDateTimeSec": "20261221 10:33:00",
+                "depDateTime": "20261221 10:34",
+                "depDateTimeSec": "20261221 10:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Oberradlberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Oberradlberg",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "8",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208008",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8008",
+                "areaGid": "at:43:8008:1",
+                "pointGid": "at:43:8008:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.670499,48.240631",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:36",
+                "arrDateTimeSec": "20261221 10:36:00",
+                "depDateTime": "20261221 10:36",
+                "depDateTimeSec": "20261221 10:36:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Viehofen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Viehofen",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "22",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208012",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8012",
+                "areaGid": "at:43:8012:1",
+                "pointGid": "at:43:8012:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.652928,48.230824",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:39",
+                "arrDateTimeSec": "20261221 10:39:00",
+                "depDateTime": "20261221 10:39",
+                "depDateTimeSec": "20261221 10:39:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Traisenpark/P+R Nord",
+              "nameWO": "Traisenpark/P+R Nord",
+              "place": "St. Pölten",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "18",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60207370",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:7370",
+                "areaGid": "at:43:7370:1",
+                "pointGid": "at:43:7370:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.641223,48.220501",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:41",
+                "arrDateTimeSec": "20261221 10:41:00",
+                "depDateTime": "20261221 10:42",
+                "depDateTimeSec": "20261221 10:42:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Hauptbahnhof",
+              "nameWO": "Hauptbahnhof",
+              "place": "St. Pölten",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "18",
+              "platformName": "6C-D",
+              "desc": "",
+              "ref": {
+                "id": "60204848",
+                "area": "11",
+                "platform": "G6",
+                "gid": "at:43:4848",
+                "areaGid": "at:43:4848:11",
+                "pointGid": "at:43:4848:0:15",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.625880,48.208421",
+                "niveau": "1",
+                "arrDateTime": "20261221 10:45",
+                "arrDateTimeSec": "20261221 10:45:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    },
+    {
+      "distance": "53",
+      "duration": "02:27",
+      "individualDuration": "00:07",
+      "interchange": "2",
+      "desc": "2",
+      "optValue": "0",
+      "legs": [
+        {
+          "timeMinute": "7",
+          "points": [
+            {
+              "name": "Wien,Innere Stadt, Stephansplatz 3A",
+              "nameWO": "Stephansplatz 3A",
+              "platformName": "",
+              "plannedPlatformName": "",
+              "place": "Wien,Innere Stadt",
+              "nameWithPlace": "",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "-1",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:18",
+                "timeSec": "08:18:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:18",
+                "rtTimeSec": "08:18:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "818",
+                "timeSec": "81800",
+                "rtDate": "20261221",
+                "rtTime": "818",
+                "rtTimeSec": "81800"
+              },
+              "ref": {
+                "id": "99999997",
+                "area": "0",
+                "platform": "",
+                "NaPTANID": "",
+                "attrs": [],
+                "coords": "16.372452,48.208236"
+              }
+            },
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Stephansplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:25",
+                "timeSec": "08:25:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:25",
+                "rtTimeSec": "08:25:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "825",
+                "timeSec": "82500",
+                "rtDate": "20261221",
+                "rtTime": "825",
+                "rtTimeSec": "82500"
+              },
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-H",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:6",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.372092,48.208421",
+                "niveau": "-4"
+              }
+            }
+          ],
+          "mode": {
+            "name": "",
+            "number": "",
+            "symbol": "",
+            "product": "Fussweg",
+            "type": "100",
+            "code": "-1",
+            "destination": "",
+            "destID": "0",
+            "desc": "",
+            "timetablePeriod": "",
+            "realtime": "0",
+            "diva": {
+              "branch": "",
+              "line": "",
+              "supplement": " ",
+              "dir": " ",
+              "project": "",
+              "network": "",
+              "stateless": ":: : :",
+              "tripCode": "0",
+              "operator": "",
+              "opCode": "",
+              "lineDisplay": "line",
+              "attrs": []
+            }
+          },
+          "hints": null,
+          "footpath": [
+            {
+              "position": "IDEST",
+              "duration": "6",
+              "dTM": "60"
+            }
+          ],
+          "attrs": [
+            {
+              "name": "PTWalkMinutes",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "timeMinute": "1",
+          "points": [
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Stephansplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:25",
+                "timeSec": "08:25:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:25",
+                "rtTimeSec": "08:25:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "825",
+                "timeSec": "82500",
+                "rtDate": "20261221",
+                "rtTime": "825",
+                "rtTimeSec": "82500"
+              },
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-H",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:6",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.372092,48.208421",
+                "niveau": "-4"
+              }
+            },
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:26",
+                "timeSec": "08:26:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:26",
+                "rtTimeSec": "08:26:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "826",
+                "timeSec": "82600",
+                "rtDate": "20261221",
+                "rtTime": "826",
+                "rtTimeSec": "82600"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:23",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378255,48.211887",
+                "niveau": "-3"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U1",
+            "number": "U1",
+            "symbol": "U1",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Leopoldau",
+            "destID": "60200769",
+            "desc": "Oberlaa - Leopoldau",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U1",
+              "supplement": " ",
+              "dir": "H",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U1: :H:j27",
+              "globalId": "at:vor:3301:",
+              "tripCode": "408",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-H",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.372092,48.208421",
+                "niveau": "-4",
+                "depDateTime": "20261221 08:25",
+                "depDateTimeSec": "20261221 08:25:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:23",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378255,48.211887",
+                "niveau": "-3",
+                "arrDateTime": "20261221 08:26",
+                "arrDateTimeSec": "20261221 08:26:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "footpath": [
+            {
+              "position": "AFTER",
+              "duration": "3",
+              "dTM": "30"
+            }
+          ],
+          "interchange": {
+            "desc": "Fussweg",
+            "type": "100"
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "8",
+          "points": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:29",
+                "timeSec": "08:29:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:29",
+                "rtTimeSec": "08:29:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "829",
+                "timeSec": "82900",
+                "rtDate": "20261221",
+                "rtTime": "829",
+                "rtTimeSec": "82900"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:2",
+                "pointGid": "at:49:1198:0:20",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.378129,48.211863",
+                "niveau": "-1"
+              }
+            },
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Heiligenstadt",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:37",
+                "timeSec": "08:37:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:37",
+                "rtTimeSec": "08:37:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "837",
+                "timeSec": "83700",
+                "rtDate": "20261221",
+                "rtTime": "837",
+                "rtTimeSec": "83700"
+              },
+              "ref": {
+                "id": "60200491",
+                "area": "4",
+                "platform": "U4-H",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:4",
+                "pointGid": "at:49:491:0:8",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365966,48.248629",
+                "niveau": "1"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U4",
+            "number": "U4",
+            "symbol": "U4",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Heiligenstadt",
+            "destID": "60200491",
+            "desc": "Hütteldorf - Heiligenstadt",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U4",
+              "supplement": " ",
+              "dir": "H",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U4: :H:j27",
+              "globalId": "at:vor:3304:",
+              "tripCode": "115",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:2",
+                "pointGid": "at:49:1198:0:20",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.378129,48.211863",
+                "niveau": "-1",
+                "depDateTime": "20261221 08:29",
+                "depDateTimeSec": "20261221 08:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Schottenring",
+              "nameWO": "Schottenring",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201182",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:1182",
+                "areaGid": "at:49:1182:1",
+                "pointGid": "at:49:1182:0:18",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.372021,48.216646",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:31",
+                "arrDateTimeSec": "20261221 08:31:00",
+                "depDateTime": "20261221 08:31",
+                "depDateTimeSec": "20261221 08:31:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Roßauer Lände",
+              "nameWO": "Roßauer Lände",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201124",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:1124",
+                "areaGid": "at:49:1124:1",
+                "pointGid": "at:49:1124:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.367619,48.222344",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:32",
+                "arrDateTimeSec": "20261221 08:32:00",
+                "depDateTime": "20261221 08:32",
+                "depDateTimeSec": "20261221 08:32:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Friedensbrücke",
+              "nameWO": "Friedensbrücke",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200357",
+                "area": "1",
+                "platform": "U4-H",
+                "gid": "at:49:357",
+                "areaGid": "at:49:357:1",
+                "pointGid": "at:49:357:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.364071,48.227814",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:34",
+                "arrDateTimeSec": "20261221 08:34:00",
+                "depDateTime": "20261221 08:34",
+                "depDateTimeSec": "20261221 08:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Spittelau",
+              "nameWO": "Spittelau",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60201062",
+                "area": "2",
+                "platform": "U4-H",
+                "gid": "at:49:1062",
+                "areaGid": "at:49:1062:2",
+                "pointGid": "at:49:1062:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.358600,48.234875",
+                "niveau": "-1",
+                "arrDateTime": "20261221 08:35",
+                "arrDateTimeSec": "20261221 08:35:00",
+                "depDateTime": "20261221 08:35",
+                "depDateTimeSec": "20261221 08:35:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200491",
+                "area": "4",
+                "platform": "U4-H",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:4",
+                "pointGid": "at:49:491:0:8",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365966,48.248629",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:37",
+                "arrDateTimeSec": "20261221 08:37:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "footpath": [
+            {
+              "position": "AFTER",
+              "duration": "4",
+              "dTM": "35"
+            }
+          ],
+          "interchange": {
+            "desc": "Fussweg",
+            "type": "100"
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "123",
+          "points": [
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "platformName": "1",
+              "plannedPlatformName": "1",
+              "place": "Wien",
+              "nameWithPlace": "Wien Heiligenstadt",
+              "usage": "departure",
+              "pointType": "Gleis",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:42",
+                "timeSec": "08:42:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:42",
+                "rtTimeSec": "08:42:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "842",
+                "timeSec": "84200",
+                "rtDate": "20261221",
+                "rtTime": "842",
+                "rtTimeSec": "84200"
+              },
+              "ref": {
+                "id": "60200491",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:1",
+                "pointGid": "at:49:491:0:4",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365400,48.249060",
+                "niveau": "1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Hauptbahnhof",
+              "nameWO": "Hauptbahnhof",
+              "platformName": "6C-D",
+              "plannedPlatformName": "6C-D",
+              "place": "St. Pölten",
+              "nameWithPlace": "St. Pölten Hauptbahnhof",
+              "usage": "arrival",
+              "pointType": "Gleis",
+              "omc": "43002001",
+              "placeID": "18",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "10:45",
+                "timeSec": "10:45:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "10:45",
+                "rtTimeSec": "10:45:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "1045",
+                "timeSec": "104500",
+                "rtDate": "20261221",
+                "rtTime": "1045",
+                "rtTimeSec": "104500"
+              },
+              "ref": {
+                "id": "60204848",
+                "area": "11",
+                "platform": "G6",
+                "gid": "at:43:4848",
+                "areaGid": "at:43:4848:11",
+                "pointGid": "at:43:4848:0:15",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.625880,48.208421",
+                "niveau": "1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "S-Bahn S40",
+            "number": "S40",
+            "symbol": "S40",
+            "product": "S-Bahn",
+            "productId": "1",
+            "type": "2",
+            "code": "1",
+            "destination": "St. Pölten Hauptbahnhof",
+            "destID": "60204848",
+            "desc": "Franz-Josefs-Bf-Tulln Stadt-St. Pölten",
+            "timetablePeriod": "Fahrplanprojekt 2026/27",
+            "realtime": "0",
+            "diva": {
+              "branch": "01",
+              "line": "01S40",
+              "supplement": "W",
+              "dir": "H",
+              "project": "j27",
+              "network": "obb",
+              "stateless": "obb:01S40:W:H:j27",
+              "tripCode": "347",
+              "operator": "OEBB Personenverkehr AG Kundenservice",
+              "opCode": "01",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.oebb.at"
+                }
+              ]
+            }
+          },
+          "hints": [
+            {
+              "infoText": "Linie S40: Rollstuhlstellplatz",
+              "code": "HS",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Fahrradmitnahme begrenzt möglich",
+              "code": "FK",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Rollstuhlstellplatz - Voranmeldung unter +43 5 1717",
+              "code": "OA",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: bedingt rollstuhltaugliches WC",
+              "code": "OG",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Niederflurfahrzeug",
+              "code": "OB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: WLAN verfügbar",
+              "code": "WV",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: nur 2.Kl.",
+              "code": "2",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Zustieg im Nahverkehr (REX, R, CJX, S-Bahn) nur mit gültiger Fahrkarte",
+              "code": "SB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S40: Fahrplan 2027 - Änderungen möglich!",
+              "code": "16",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            }
+          ],
+          "stopSeq": [
+            {
+              "name": "Wien Heiligenstadt",
+              "nameWO": "Heiligenstadt",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200491",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:49:491",
+                "areaGid": "at:49:491:1",
+                "pointGid": "at:49:491:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.365400,48.249060",
+                "niveau": "1",
+                "depDateTime": "20261221 08:42",
+                "depDateTimeSec": "20261221 08:42:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Nußdorf",
+              "nameWO": "Nußdorf",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60200948",
+                "area": "4",
+                "platform": "G1",
+                "gid": "at:49:948",
+                "areaGid": "at:49:948:4",
+                "pointGid": "at:49:948:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.367700,48.259928",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:44",
+                "arrDateTimeSec": "20261221 08:44:00",
+                "depDateTime": "20261221 08:44",
+                "depDateTimeSec": "20261221 08:44:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Klosterneuburg-Weidling Bhf.",
+              "nameWO": "Weidling Bahnhof",
+              "place": "Klosterneuburg",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203953",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3953",
+                "areaGid": "at:43:3953:1",
+                "pointGid": "at:43:3953:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.334947,48.296892",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:48",
+                "arrDateTimeSec": "20261221 08:48:00",
+                "depDateTime": "20261221 08:49",
+                "depDateTimeSec": "20261221 08:49:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Klosterneuburg-Kierling Bhf.",
+              "nameWO": "Kierling Bahnhof",
+              "place": "Klosterneuburg",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203952",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3952",
+                "areaGid": "at:43:3952:1",
+                "pointGid": "at:43:3952:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.326009,48.310062",
+                "niveau": "1",
+                "arrDateTime": "20261221 08:50",
+                "arrDateTimeSec": "20261221 08:50:00",
+                "depDateTime": "20261221 08:51",
+                "depDateTimeSec": "20261221 08:51:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Unterkritzendorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Unterkritzendorf",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "14",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204003",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4003",
+                "areaGid": "at:43:4003:1",
+                "pointGid": "at:43:4003:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.309669,48.323623",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:53",
+                "arrDateTimeSec": "20261221 08:53:00",
+                "depDateTime": "20261221 08:54",
+                "depDateTimeSec": "20261221 08:54:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Kritzendorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Kritzendorf",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "5",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203995",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3995",
+                "areaGid": "at:43:3995:1",
+                "pointGid": "at:43:3995:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.299024,48.335836",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:56",
+                "arrDateTimeSec": "20261221 08:56:00",
+                "depDateTime": "20261221 08:56",
+                "depDateTimeSec": "20261221 08:56:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Höflein/Donau Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Höflein an der Donau",
+              "nameWithPlace": "",
+              "omc": "43021044",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203800",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3800",
+                "areaGid": "at:43:3800:1",
+                "pointGid": "at:43:3800:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.271580,48.350029",
+                "niveau": "0",
+                "arrDateTime": "20261221 08:59",
+                "arrDateTimeSec": "20261221 08:59:00",
+                "depDateTime": "20261221 08:59",
+                "depDateTimeSec": "20261221 08:59:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Greifenstein-Altenberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Greifenstein-Altenberg",
+              "nameWithPlace": "",
+              "omc": "43021042",
+              "placeID": "99",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203544",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3544",
+                "areaGid": "at:43:3544:1",
+                "pointGid": "at:43:3544:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.239860,48.344877",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:02",
+                "arrDateTimeSec": "20261221 09:02:00",
+                "depDateTime": "20261221 09:02",
+                "depDateTimeSec": "20261221 09:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Andrä-Wördern Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "St. Andrä-Wördern",
+              "nameWithPlace": "",
+              "omc": "43021042",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204824",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4824",
+                "areaGid": "at:43:4824:1",
+                "pointGid": "at:43:4824:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.209776,48.334104",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:05",
+                "arrDateTimeSec": "20261221 09:05:00",
+                "depDateTime": "20261221 09:06",
+                "depDateTimeSec": "20261221 09:06:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Zeiselmauer-Königstetten Bhf.",
+              "nameWO": "Bahnhof",
+              "place": "Zeiselmauer",
+              "nameWithPlace": "",
+              "omc": "43021040",
+              "placeID": "4",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205301",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5301",
+                "areaGid": "at:43:5301:1",
+                "pointGid": "at:43:5301:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.175730,48.326544",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:08",
+                "arrDateTimeSec": "20261221 09:08:00",
+                "depDateTime": "20261221 09:09",
+                "depDateTimeSec": "20261221 09:09:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Muckendorf-Wipfing Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Muckendorf-Wipfing",
+              "nameWithPlace": "",
+              "omc": "43021043",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204225",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4225",
+                "areaGid": "at:43:4225:1",
+                "pointGid": "at:43:4225:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.150810,48.328204",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:11",
+                "arrDateTimeSec": "20261221 09:11:00",
+                "depDateTime": "20261221 09:11",
+                "depDateTimeSec": "20261221 09:11:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Langenlebarn Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Langenlebarn",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "3",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204029",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4029",
+                "areaGid": "at:43:4029:1",
+                "pointGid": "at:43:4029:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.121076,48.327422",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:14",
+                "arrDateTimeSec": "20261221 09:14:00",
+                "depDateTime": "20261221 09:14",
+                "depDateTimeSec": "20261221 09:14:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Tulln Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Tulln",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "9",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205034",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5034",
+                "areaGid": "at:43:5034:1",
+                "pointGid": "at:43:5034:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.064348,48.327499",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:19",
+                "arrDateTimeSec": "20261221 09:19:00",
+                "depDateTime": "20261221 09:27",
+                "depDateTimeSec": "20261221 09:27:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Tulln Stadt Bahnhof",
+              "nameWO": "Stadt Bahnhof",
+              "place": "Tulln",
+              "nameWithPlace": "",
+              "omc": "43021035",
+              "placeID": "9",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60205057",
+                "area": "5",
+                "platform": "G2",
+                "gid": "at:43:5057",
+                "areaGid": "at:43:5057:5",
+                "pointGid": "at:43:5057:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.053945,48.328389",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:28",
+                "arrDateTimeSec": "20261221 09:28:00",
+                "depDateTime": "20261221 09:29",
+                "depDateTimeSec": "20261221 09:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Tullnerfeld Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Tullnerfeld",
+              "nameWithPlace": "",
+              "omc": "43021020",
+              "placeID": "8",
+              "platformName": "4",
+              "desc": "",
+              "ref": {
+                "id": "60205759",
+                "area": "8",
+                "platform": "G4",
+                "gid": "at:43:5759",
+                "areaGid": "at:43:5759:8",
+                "pointGid": "at:43:5759:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.996228,48.295302",
+                "niveau": "1",
+                "arrDateTime": "20261221 09:35",
+                "arrDateTimeSec": "20261221 09:35:00",
+                "depDateTime": "20261221 09:48",
+                "depDateTimeSec": "20261221 09:48:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Michelhausen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Michelhausen",
+              "nameWithPlace": "",
+              "omc": "43021020",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204196",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4196",
+                "areaGid": "at:43:4196:1",
+                "pointGid": "at:43:4196:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.934397,48.296540",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:52",
+                "arrDateTimeSec": "20261221 09:52:00",
+                "depDateTime": "20261221 09:52",
+                "depDateTimeSec": "20261221 09:52:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Atzenbrugg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Atzenbrugg",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203064",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3064",
+                "areaGid": "at:43:3064:1",
+                "pointGid": "at:43:3064:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.918264,48.297030",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:54",
+                "arrDateTimeSec": "20261221 09:54:00",
+                "depDateTime": "20261221 09:54",
+                "depDateTimeSec": "20261221 09:54:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Moosbierbaum-Heiligeneich Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Moosbierbaum-Heiligeneich",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "99",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204216",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4216",
+                "areaGid": "at:43:4216:1",
+                "pointGid": "at:43:4216:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.900863,48.306053",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:57",
+                "arrDateTimeSec": "20261221 09:57:00",
+                "depDateTime": "20261221 10:00",
+                "depDateTimeSec": "20261221 10:00:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Trasdorf Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Trasdorf",
+              "nameWithPlace": "",
+              "omc": "43021004",
+              "placeID": "8",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60205006",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:5006",
+                "areaGid": "at:43:5006:1",
+                "pointGid": "at:43:5006:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.879977,48.315170",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:02",
+                "arrDateTimeSec": "20261221 10:02:00",
+                "depDateTime": "20261221 10:02",
+                "depDateTimeSec": "20261221 10:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Sitzenberg-Reidling Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Sitzenberg",
+              "nameWithPlace": "",
+              "omc": "43021032",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60204798",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:4798",
+                "areaGid": "at:43:4798:1",
+                "pointGid": "at:43:4798:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.818649,48.332199",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:06",
+                "arrDateTimeSec": "20261221 10:06:00",
+                "depDateTime": "20261221 10:07",
+                "depDateTimeSec": "20261221 10:07:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Gemeinlebarn Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Gemeinlebarn",
+              "nameWithPlace": "",
+              "omc": "43019043",
+              "placeID": "2",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60203496",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:3496",
+                "areaGid": "at:43:3496:1",
+                "pointGid": "at:43:3496:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.804582,48.336057",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:08",
+                "arrDateTimeSec": "20261221 10:08:00",
+                "depDateTime": "20261221 10:09",
+                "depDateTimeSec": "20261221 10:09:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Traismauer Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Traismauer",
+              "nameWithPlace": "",
+              "omc": "43019043",
+              "placeID": "7",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60205005",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:5005",
+                "areaGid": "at:43:5005:1",
+                "pointGid": "at:43:5005:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.745419,48.347898",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:13",
+                "arrDateTimeSec": "20261221 10:13:00",
+                "depDateTime": "20261221 10:19",
+                "depDateTimeSec": "20261221 10:19:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Getzersdorf/Traisen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Getzersdorf/Traisen",
+              "nameWithPlace": "",
+              "omc": "43019013",
+              "placeID": "1",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208002",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8002",
+                "areaGid": "at:43:8002:1",
+                "pointGid": "at:43:8002:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.715361,48.324250",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:22",
+                "arrDateTimeSec": "20261221 10:22:00",
+                "depDateTime": "20261221 10:23",
+                "depDateTimeSec": "20261221 10:23:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Herzogenburg Stadt",
+              "nameWO": "Stadt",
+              "place": "Herzogenburg",
+              "nameWithPlace": "",
+              "omc": "43019012",
+              "placeID": "7",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208004",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8004",
+                "areaGid": "at:43:8004:1",
+                "pointGid": "at:43:8004:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.700566,48.284532",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:26",
+                "arrDateTimeSec": "20261221 10:26:00",
+                "depDateTime": "20261221 10:27",
+                "depDateTimeSec": "20261221 10:27:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Herzogenburg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Herzogenburg",
+              "nameWithPlace": "",
+              "omc": "43019012",
+              "placeID": "7",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60208003",
+                "area": "6",
+                "platform": "G2",
+                "gid": "at:43:8003",
+                "areaGid": "at:43:8003:6",
+                "pointGid": "at:43:8003:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.696389,48.276276",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:29",
+                "arrDateTimeSec": "20261221 10:29:00",
+                "depDateTime": "20261221 10:30",
+                "depDateTimeSec": "20261221 10:30:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Unterradlberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Unterradlberg",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "20",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208011",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8011",
+                "areaGid": "at:43:8011:1",
+                "pointGid": "at:43:8011:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.686714,48.255167",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:33",
+                "arrDateTimeSec": "20261221 10:33:00",
+                "depDateTime": "20261221 10:34",
+                "depDateTimeSec": "20261221 10:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Oberradlberg Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Oberradlberg",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "8",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208008",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8008",
+                "areaGid": "at:43:8008:1",
+                "pointGid": "at:43:8008:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.670499,48.240631",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:36",
+                "arrDateTimeSec": "20261221 10:36:00",
+                "depDateTime": "20261221 10:36",
+                "depDateTimeSec": "20261221 10:36:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Viehofen Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Viehofen",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "22",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60208012",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:8012",
+                "areaGid": "at:43:8012:1",
+                "pointGid": "at:43:8012:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.652928,48.230824",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:39",
+                "arrDateTimeSec": "20261221 10:39:00",
+                "depDateTime": "20261221 10:39",
+                "depDateTimeSec": "20261221 10:39:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Traisenpark/P+R Nord",
+              "nameWO": "Traisenpark/P+R Nord",
+              "place": "St. Pölten",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "18",
+              "platformName": "1",
+              "desc": "",
+              "ref": {
+                "id": "60207370",
+                "area": "1",
+                "platform": "G1",
+                "gid": "at:43:7370",
+                "areaGid": "at:43:7370:1",
+                "pointGid": "at:43:7370:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "15.641223,48.220501",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:41",
+                "arrDateTimeSec": "20261221 10:41:00",
+                "depDateTime": "20261221 10:42",
+                "depDateTimeSec": "20261221 10:42:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "St. Pölten Hauptbahnhof",
+              "nameWO": "Hauptbahnhof",
+              "place": "St. Pölten",
+              "nameWithPlace": "",
+              "omc": "43002001",
+              "placeID": "18",
+              "platformName": "6C-D",
+              "desc": "",
+              "ref": {
+                "id": "60204848",
+                "area": "11",
+                "platform": "G6",
+                "gid": "at:43:4848",
+                "areaGid": "at:43:4848:11",
+                "pointGid": "at:43:4848:0:15",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "15.625880,48.208421",
+                "niveau": "1",
+                "arrDateTime": "20261221 10:45",
+                "arrDateTimeSec": "20261221 10:45:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    }
+  ]
+}

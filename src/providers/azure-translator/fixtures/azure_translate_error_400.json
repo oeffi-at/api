@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": 400050,
+    "message": "The input text is too long. Refer to the documented limits."
+  }
+}

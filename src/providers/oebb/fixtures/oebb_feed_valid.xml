@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>ÖBB Verkehrsmeldungen</title>
+    <link>https://www.unsereoebb.at/verkehrsmeldungen</link>
+    <description>Aktuelle Baustellen und Streckeninfos</description>
+    <item>
+      <title>A1 Westbahn (13.04.2026 - 27.05.2026)</title>
+      <description>&lt;p&gt;Wegen Bauarbeiten kommt es zu Verspaetungen.&lt;/p&gt;</description>
+      <link>https://www.unsereoebb.at/verkehrsmeldungen/westbahn-baustelle</link>
+      <guid>https://www.unsereoebb.at/verkehrsmeldungen~baustelle_wienfloridsdorf-flughafenwien~</guid>
+      <pubDate>Mon, 01 Jan 2026 08:00:00 +0100</pubDate>
+      <category domain="type">baustelle</category>
+      <category domain="state">Wien</category>
+      <category domain="state">Niederösterreich</category>
+    </item>
+    <item>
+      <title>Südbahn Verspätungen</title>
+      <description>&lt;p&gt;Aktuell kommt es zu Verspaetungen auf der Suedbahnstrecke.&lt;/p&gt;</description>
+      <link>https://www.unsereoebb.at/verkehrsmeldungen/suedbahn-verspaetungen</link>
+      <!-- isPermaLink attribute matches the real feed (verified via live fetch) — guid is
+           an attributed element here, not a bare string; exercises that parsing path. -->
+      <guid isPermaLink="true">https://www.unsereoebb.at/verkehrsmeldungen~stoerfall_suedbahn-verspaetungen~</guid>
+      <pubDate>Tue, 02 Jan 2026 09:30:00 +0100</pubDate>
+      <!-- "Störfall" is the real feed's display label for this category (verified via live
+           fetch) — not "streckeninfo", which only appears in the feed URL's query parameter. -->
+      <category domain="type">Störfall</category>
+      <category domain="state">Steiermark</category>
+    </item>
+  </channel>
+</rss>

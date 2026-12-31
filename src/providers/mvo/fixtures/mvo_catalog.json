@@ -1,0 +1,52 @@
+[
+  {
+    "id": "52",
+    "nameDe": "Fahrplandaten Verkehrsverbund Ost-Region (GTFS)",
+    "nameEn": "Timetable Data Verkehrsverbund Ost-Region (GTFS)",
+    "active": true,
+    "license": { "id": "1", "nameDe": "Datenlizenz Mobilitätsverbünde Österreich" },
+    "activeVersions": [
+      {
+        "id": "22001",
+        "active": true,
+        "year": "2026",
+        "dataSetVersion": {
+          "id": "29001",
+          "created": "2026-03-12T04:00:00.000Z",
+          "file": { "originalName": "20260312-0002_gtfs_vor_2026.zip", "size": "131000000" },
+          "deleted": false
+        }
+      },
+      {
+        "id": "22350",
+        "active": true,
+        "year": "2027",
+        "dataSetVersion": {
+          "id": "30512",
+          "created": "2026-12-19T04:31:09.322Z",
+          "file": { "originalName": "20261219-0002_gtfs_vor_2027.zip", "size": "136000000" },
+          "deleted": false
+        }
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "nameDe": "Haltestellen (CSV)",
+    "active": true,
+    "license": { "id": "1" },
+    "activeVersions": [
+      {
+        "id": "22385",
+        "active": true,
+        "year": "2027",
+        "dataSetVersion": {
+          "id": "30514",
+          "created": "2026-12-20T04:10:31.184Z",
+          "file": { "originalName": "20261220-0117_hst_csv_2027.zip", "size": "13260409" },
+          "deleted": false
+        }
+      }
+    ]
+  }
+]

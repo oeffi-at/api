@@ -1,0 +1,50 @@
+{
+  "data": {
+    "trafficInfoCategoryGroups": [
+      {
+        "id": 1,
+        "name": "betriebsinformationechtzeit",
+        "title": "Betriebsinformation (Echtzeit)"
+      }
+    ],
+    "trafficInfoCategories": [
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "trafficInfoNameList": "R2422-118, R3606-118, R3609-118, R3608-118, R3607-118, R2750-118, R3605-118, R2420-118, R3604-118, R2632-118, R3603-118, R3602-118",
+        "title": "Störung Kurz"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "refTrafficInfoCategoryId": 3,
+        "name": "R3607-118",
+        "priority": "1",
+        "owner": "WL",
+        "title": "Veranstaltung\nBetrieb ab Schlachthausgasse",
+        "description": "Veranstaltung\nBetrieb ab Schlachthausgasse",
+        "time": {
+          "start": "2026-09-27T14:29:14.000+0200",
+          "end": "2026-09-27T23:59:59.000+0200"
+        },
+        "relatedLines": ["18"],
+        "relatedStops": [3607]
+      },
+      {
+        "refTrafficInfoCategoryId": 3,
+        "name": "R2750-118",
+        "priority": "1",
+        "owner": "WL",
+        "title": "Veranstaltung\nBetrieb ab Schlachthausgasse",
+        "description": "Veranstaltung\nBetrieb ab Schlachthausgasse",
+        "time": {
+          "start": "2026-09-27T14:31:35.000+0200",
+          "end": "2026-09-27T23:59:59.000+0200"
+        },
+        "relatedLines": ["18"],
+        "relatedStops": [2750]
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "data": {
+    "trafficInfoCategoryGroups": [{ "id": 1, "name": "stoerunglang" }],
+    "trafficInfoCategories": [
+      {
+        "id": 3,
+        "refTrafficInfoCategoryGroupId": 1,
+        "name": "stoerungkurz",
+        "title": "Stoerung Kurz"
+      }
+    ],
+    "trafficInfos": [
+      {
+        "name": "abc123",
+        "title": "U1: Verspaetungen",
+        "description": "Wegen einer technischen Stoerung kommt es zu Verspaetungen.",
+        "refTrafficInfoCategoryId": 3,
+        "priority": 1,
+        "owner": "wienerlinien",
+        "time": { "start": "2026-08-06T10:00:00.000+02:00" },
+        "relatedLines": ["U1"],
+        "relatedStops": []
+      },
+      {
+        "name": "ftazS_756",
+        "title": "Enkplatz",
+        "description": "U3 Mittelbahnsteig - Ausgang Simmeringer Hauptstrasse",
+        "refTrafficInfoCategoryId": 1,
+        "priority": 1,
+        "owner": "wienerlinien",
+        "time": {
+          "start": "2026-09-21T20:45:00.000+02:00",
+          "end": "2026-09-22T00:45:00.000+02:00"
+        },
+        "attributes": {
+          "reason": "An der Instandsetzung wird bereits gearbeitet.",
+          "location": "U3 Mittelbahnsteig - Ausgang Simmeringer Hauptstrasse",
+          "station": "Enkplatz",
+          "status": "ausser Betrieb",
+          "towards": "U3 beide Richtungen"
+        },
+        "relatedLines": ["U3"],
+        "relatedStops": [4936, 4939]
+      }
+    ]
+  }
+}

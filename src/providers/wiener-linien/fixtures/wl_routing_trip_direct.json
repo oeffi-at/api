@@ -1,0 +1,1067 @@
+{
+  "itdMessageList": [],
+  "origin": {
+    "input": {
+      "input": "60201198"
+    },
+    "points": {
+      "point": {
+        "usage": "origin",
+        "type": "stop",
+        "name": "Wien, Schwedenplatz",
+        "stateless": "60201198",
+        "ref": {
+          "id": "60201198",
+          "gid": "at:49:1198",
+          "omc": "49000001",
+          "placeID": "50",
+          "place": "Wien",
+          "coords": "16.377815,48.211773"
+        }
+      }
+    }
+  },
+  "destination": {
+    "input": {
+      "input": "60201095"
+    },
+    "points": {
+      "point": {
+        "usage": "destination",
+        "type": "stop",
+        "name": "Wien, Reumannplatz",
+        "stateless": "60201095",
+        "ref": {
+          "id": "60201095",
+          "gid": "at:49:1095",
+          "omc": "49000001",
+          "placeID": "50",
+          "place": "Wien",
+          "coords": "16.378165,48.174250"
+        }
+      }
+    }
+  },
+  "notVia": {
+    "input": {
+      "input": ""
+    },
+    "points": null
+  },
+  "addOdvs": null,
+  "dateTime": {
+    "deparr": "dep",
+    "ttpFrom": "20261001",
+    "ttpTo": "20271001",
+    "year": "2026",
+    "month": "12",
+    "day": "21",
+    "hour": "9",
+    "minute": "0"
+  },
+  "dateRange": [
+    {
+      "day": "19",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "20",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "21",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "22",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "23",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "24",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "25",
+      "month": "12",
+      "year": "2026",
+      "weekday": "6"
+    },
+    {
+      "day": "26",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "27",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "28",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "29",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "30",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "31",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "01",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    },
+    {
+      "day": "02",
+      "month": "01",
+      "year": "2027",
+      "weekday": "7"
+    }
+  ],
+  "option": {
+    "ptOption": {
+      "active": "-1",
+      "maxChanges": "9",
+      "maxTime": "360",
+      "maxWait": "120",
+      "routeType": "LEASTTIME",
+      "changeSpeed": "normal",
+      "lineRestriction": "400",
+      "useProxFootSearch": "0",
+      "useProxFootSearchOrigin": "0",
+      "useProxFootSearchDestination": "0",
+      "bike": "0",
+      "plane": "0",
+      "noCrowded": "0",
+      "noSolidStairs": "0",
+      "noEscalators": "0",
+      "noElevators": "0",
+      "lowPlatformVhcl": "0",
+      "wheelchair": "0",
+      "needElevatedPlt": "0",
+      "assistance": "0",
+      "SOSAvail": "0",
+      "noLonelyTransfer": "0",
+      "illumTransfer": "0",
+      "overgroundTransfer": "0",
+      "noInsecurePlaces": "0",
+      "privateTransport": "0",
+      "excludedMeans": [
+        {
+          "means": "Zug",
+          "value": "0",
+          "selected": "0"
+        },
+        {
+          "means": "S-Bahn",
+          "value": "1",
+          "selected": "0"
+        },
+        {
+          "means": "U-Bahn",
+          "value": "2",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbahn",
+          "value": "3",
+          "selected": "0"
+        },
+        {
+          "means": "Straßen-/Trambahn",
+          "value": "4",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbus",
+          "value": "5",
+          "selected": "0"
+        },
+        {
+          "means": "Regionalbus",
+          "value": "6",
+          "selected": "0"
+        },
+        {
+          "means": "Schnellbus",
+          "value": "7",
+          "selected": "0"
+        },
+        {
+          "means": "Seil-/Zahnradbahn",
+          "value": "8",
+          "selected": "0"
+        },
+        {
+          "means": "Schiff",
+          "value": "9",
+          "selected": "0"
+        },
+        {
+          "means": "AST (flächengebunde",
+          "value": "10",
+          "selected": "0"
+        },
+        {
+          "means": "Sonstige",
+          "value": "11",
+          "selected": "0"
+        },
+        {
+          "means": "Flugzeug",
+          "value": "12",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Nahverkehr)",
+          "value": "13",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Fernverkehr)",
+          "value": "14",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m Zuschlag",
+          "value": "15",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m spez Fpr",
+          "value": "16",
+          "selected": "0"
+        },
+        {
+          "means": "SEV Schienenersatzv",
+          "value": "17",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Shuttle",
+          "value": "18",
+          "selected": "0"
+        },
+        {
+          "means": "Bürgerbus",
+          "value": "19",
+          "selected": "0"
+        },
+        {
+          "means": "Rufbus (liniengeb.)",
+          "value": "20",
+          "selected": "0"
+        },
+        {
+          "means": "Fernbus",
+          "value": "21",
+          "selected": "0"
+        }
+      ],
+      "activeImp": "-1",
+      "activeCom": "-1",
+      "activeSec": "-1"
+    }
+  },
+  "trips": [
+    {
+      "distance": "-1",
+      "duration": "00:09",
+      "interchange": "0",
+      "desc": "1",
+      "optValue": "0",
+      "legs": [
+        {
+          "timeMinute": "9",
+          "points": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:58",
+                "timeSec": "08:58:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:58",
+                "rtTimeSec": "08:58:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "858",
+                "timeSec": "85800",
+                "rtDate": "20261221",
+                "rtTime": "858",
+                "rtTimeSec": "85800"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:13",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378075,48.211965",
+                "niveau": "-3"
+              }
+            },
+            {
+              "name": "Wien Reumannplatz",
+              "nameWO": "Reumannplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Reumannplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:07",
+                "timeSec": "09:07:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:07",
+                "rtTimeSec": "09:07:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "907",
+                "timeSec": "90700",
+                "rtDate": "20261221",
+                "rtTime": "907",
+                "rtTimeSec": "90700"
+              },
+              "ref": {
+                "id": "60201095",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1095",
+                "areaGid": "at:49:1095:1",
+                "pointGid": "at:49:1095:0:13",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.377887,48.174861",
+                "niveau": "-2"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U1",
+            "number": "U1",
+            "symbol": "U1",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Oberlaa",
+            "destID": "60200949",
+            "desc": "Leopoldau - Oberlaa ",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U1",
+              "supplement": " ",
+              "dir": "R",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U1: :R:j27",
+              "globalId": "at:vor:3301:",
+              "tripCode": "813",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:13",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378075,48.211965",
+                "niveau": "-3",
+                "depDateTime": "20261221 08:58",
+                "depDateTimeSec": "20261221 08:58:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.371940,48.208469",
+                "niveau": "-4",
+                "arrDateTime": "20261221 08:59",
+                "arrDateTimeSec": "20261221 08:59:00",
+                "depDateTime": "20261221 08:59",
+                "depDateTimeSec": "20261221 08:59:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Karlsplatz",
+              "nameWO": "Karlsplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200657",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:657",
+                "areaGid": "at:49:657:1",
+                "pointGid": "at:49:657:0:8",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-5"
+                  }
+                ],
+                "coords": "16.368859,48.201255",
+                "niveau": "-5",
+                "arrDateTime": "20261221 09:01",
+                "arrDateTimeSec": "20261221 09:01:00",
+                "depDateTime": "20261221 09:01",
+                "depDateTimeSec": "20261221 09:01:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Taubstummengasse",
+              "nameWO": "Taubstummengasse",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201366",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1366",
+                "areaGid": "at:49:1366:1",
+                "pointGid": "at:49:1366:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.370323,48.193800",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:03",
+                "arrDateTimeSec": "20261221 09:03:00",
+                "depDateTime": "20261221 09:03",
+                "depDateTimeSec": "20261221 09:03:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Südtiroler Pl. - Hbf.",
+              "nameWO": "Südtiroler Pl. - Hbf.",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201349",
+                "area": "2",
+                "platform": "U1-R",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:2",
+                "pointGid": "at:49:1349:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.373314,48.187105",
+                "niveau": "-3",
+                "arrDateTime": "20261221 09:05",
+                "arrDateTimeSec": "20261221 09:05:00",
+                "depDateTime": "20261221 09:05",
+                "depDateTimeSec": "20261221 09:05:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Keplerplatz",
+              "nameWO": "Keplerplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200666",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:666",
+                "areaGid": "at:49:666:1",
+                "pointGid": "at:49:666:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.376117,48.179258",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:06",
+                "arrDateTimeSec": "20261221 09:06:00",
+                "depDateTime": "20261221 09:06",
+                "depDateTimeSec": "20261221 09:06:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Reumannplatz",
+              "nameWO": "Reumannplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201095",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1095",
+                "areaGid": "at:49:1095:1",
+                "pointGid": "at:49:1095:0:13",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.377887,48.174861",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:07",
+                "arrDateTimeSec": "20261221 09:07:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    },
+    {
+      "distance": "-1",
+      "duration": "00:09",
+      "interchange": "0",
+      "desc": "2",
+      "optValue": "0",
+      "legs": [
+        {
+          "timeMinute": "9",
+          "points": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Schwedenplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:02",
+                "timeSec": "09:02:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:02",
+                "rtTimeSec": "09:02:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "902",
+                "timeSec": "90200",
+                "rtDate": "20261221",
+                "rtTime": "902",
+                "rtTimeSec": "90200"
+              },
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:13",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378075,48.211965",
+                "niveau": "-3"
+              }
+            },
+            {
+              "name": "Wien Reumannplatz",
+              "nameWO": "Reumannplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Reumannplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:11",
+                "timeSec": "09:11:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:11",
+                "rtTimeSec": "09:11:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "911",
+                "timeSec": "91100",
+                "rtDate": "20261221",
+                "rtTime": "911",
+                "rtTimeSec": "91100"
+              },
+              "ref": {
+                "id": "60201095",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1095",
+                "areaGid": "at:49:1095:1",
+                "pointGid": "at:49:1095:0:13",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.377887,48.174861",
+                "niveau": "-2"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U1",
+            "number": "U1",
+            "symbol": "U1",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Alaudagasse",
+            "destID": "60200014",
+            "desc": "Leopoldau - Oberlaa ",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U1",
+              "supplement": " ",
+              "dir": "R",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U1: :R:j27",
+              "globalId": "at:vor:3301:",
+              "tripCode": "1170",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:13",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378075,48.211965",
+                "niveau": "-3",
+                "depDateTime": "20261221 09:02",
+                "depDateTimeSec": "20261221 09:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.371940,48.208469",
+                "niveau": "-4",
+                "arrDateTime": "20261221 09:03",
+                "arrDateTimeSec": "20261221 09:03:00",
+                "depDateTime": "20261221 09:03",
+                "depDateTimeSec": "20261221 09:03:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Karlsplatz",
+              "nameWO": "Karlsplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200657",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:657",
+                "areaGid": "at:49:657:1",
+                "pointGid": "at:49:657:0:8",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-5"
+                  }
+                ],
+                "coords": "16.368859,48.201255",
+                "niveau": "-5",
+                "arrDateTime": "20261221 09:05",
+                "arrDateTimeSec": "20261221 09:05:00",
+                "depDateTime": "20261221 09:05",
+                "depDateTimeSec": "20261221 09:05:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Taubstummengasse",
+              "nameWO": "Taubstummengasse",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201366",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1366",
+                "areaGid": "at:49:1366:1",
+                "pointGid": "at:49:1366:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.370323,48.193800",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:07",
+                "arrDateTimeSec": "20261221 09:07:00",
+                "depDateTime": "20261221 09:07",
+                "depDateTimeSec": "20261221 09:07:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Südtiroler Pl. - Hbf.",
+              "nameWO": "Südtiroler Pl. - Hbf.",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201349",
+                "area": "2",
+                "platform": "U1-R",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:2",
+                "pointGid": "at:49:1349:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.373314,48.187105",
+                "niveau": "-3",
+                "arrDateTime": "20261221 09:08",
+                "arrDateTimeSec": "20261221 09:08:00",
+                "depDateTime": "20261221 09:08",
+                "depDateTimeSec": "20261221 09:08:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Keplerplatz",
+              "nameWO": "Keplerplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200666",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:666",
+                "areaGid": "at:49:666:1",
+                "pointGid": "at:49:666:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.376117,48.179258",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:10",
+                "arrDateTimeSec": "20261221 09:10:00",
+                "depDateTime": "20261221 09:10",
+                "depDateTimeSec": "20261221 09:10:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Reumannplatz",
+              "nameWO": "Reumannplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201095",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1095",
+                "areaGid": "at:49:1095:1",
+                "pointGid": "at:49:1095:0:13",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.377887,48.174861",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:11",
+                "arrDateTimeSec": "20261221 09:11:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    }
+  ]
+}

@@ -1,0 +1,1911 @@
+{
+  "itdMessageList": [],
+  "origin": {
+    "input": {
+      "input": "60201349"
+    },
+    "points": {
+      "point": {
+        "usage": "origin",
+        "type": "stop",
+        "name": "Wien, Hauptbahnhof",
+        "stateless": "60201349",
+        "ref": {
+          "id": "60201349",
+          "gid": "at:49:1349",
+          "omc": "49000001",
+          "placeID": "50",
+          "place": "Wien",
+          "coords": "16.376413,48.185188"
+        }
+      }
+    }
+  },
+  "destination": {
+    "input": {
+      "input": "60204708"
+    },
+    "points": {
+      "point": {
+        "usage": "destination",
+        "type": "stop",
+        "name": "Flughafen Wien, Bahnhof",
+        "stateless": "60204708",
+        "ref": {
+          "id": "60204708",
+          "gid": "at:43:4708",
+          "omc": "43007040",
+          "placeID": "5",
+          "place": "Flughafen Wien",
+          "coords": "16.563658,48.120565"
+        }
+      }
+    }
+  },
+  "notVia": {
+    "input": {
+      "input": ""
+    },
+    "points": null
+  },
+  "addOdvs": null,
+  "dateTime": {
+    "deparr": "dep",
+    "ttpFrom": "20261001",
+    "ttpTo": "20271001",
+    "year": "2026",
+    "month": "12",
+    "day": "21",
+    "hour": "9",
+    "minute": "0"
+  },
+  "dateRange": [
+    {
+      "day": "19",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "20",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "21",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "22",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "23",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "24",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "25",
+      "month": "12",
+      "year": "2026",
+      "weekday": "6"
+    },
+    {
+      "day": "26",
+      "month": "12",
+      "year": "2026",
+      "weekday": "7"
+    },
+    {
+      "day": "27",
+      "month": "12",
+      "year": "2026",
+      "weekday": "1"
+    },
+    {
+      "day": "28",
+      "month": "12",
+      "year": "2026",
+      "weekday": "2"
+    },
+    {
+      "day": "29",
+      "month": "12",
+      "year": "2026",
+      "weekday": "3"
+    },
+    {
+      "day": "30",
+      "month": "12",
+      "year": "2026",
+      "weekday": "4"
+    },
+    {
+      "day": "31",
+      "month": "12",
+      "year": "2026",
+      "weekday": "5"
+    },
+    {
+      "day": "01",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    },
+    {
+      "day": "02",
+      "month": "01",
+      "year": "2027",
+      "weekday": "7"
+    }
+  ],
+  "option": {
+    "ptOption": {
+      "active": "-1",
+      "maxChanges": "9",
+      "maxTime": "360",
+      "maxWait": "120",
+      "routeType": "LEASTTIME",
+      "changeSpeed": "normal",
+      "lineRestriction": "400",
+      "useProxFootSearch": "0",
+      "useProxFootSearchOrigin": "0",
+      "useProxFootSearchDestination": "0",
+      "bike": "0",
+      "plane": "0",
+      "noCrowded": "0",
+      "noSolidStairs": "0",
+      "noEscalators": "0",
+      "noElevators": "0",
+      "lowPlatformVhcl": "0",
+      "wheelchair": "0",
+      "needElevatedPlt": "0",
+      "assistance": "0",
+      "SOSAvail": "0",
+      "noLonelyTransfer": "0",
+      "illumTransfer": "0",
+      "overgroundTransfer": "0",
+      "noInsecurePlaces": "0",
+      "privateTransport": "0",
+      "excludedMeans": [
+        {
+          "means": "Zug",
+          "value": "0",
+          "selected": "0"
+        },
+        {
+          "means": "S-Bahn",
+          "value": "1",
+          "selected": "0"
+        },
+        {
+          "means": "U-Bahn",
+          "value": "2",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbahn",
+          "value": "3",
+          "selected": "0"
+        },
+        {
+          "means": "Straßen-/Trambahn",
+          "value": "4",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbus",
+          "value": "5",
+          "selected": "0"
+        },
+        {
+          "means": "Regionalbus",
+          "value": "6",
+          "selected": "0"
+        },
+        {
+          "means": "Schnellbus",
+          "value": "7",
+          "selected": "0"
+        },
+        {
+          "means": "Seil-/Zahnradbahn",
+          "value": "8",
+          "selected": "0"
+        },
+        {
+          "means": "Schiff",
+          "value": "9",
+          "selected": "0"
+        },
+        {
+          "means": "AST (flächengebunde",
+          "value": "10",
+          "selected": "0"
+        },
+        {
+          "means": "Sonstige",
+          "value": "11",
+          "selected": "0"
+        },
+        {
+          "means": "Flugzeug",
+          "value": "12",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Nahverkehr)",
+          "value": "13",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Fernverkehr)",
+          "value": "14",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m Zuschlag",
+          "value": "15",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m spez Fpr",
+          "value": "16",
+          "selected": "0"
+        },
+        {
+          "means": "SEV Schienenersatzv",
+          "value": "17",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Shuttle",
+          "value": "18",
+          "selected": "0"
+        },
+        {
+          "means": "Bürgerbus",
+          "value": "19",
+          "selected": "0"
+        },
+        {
+          "means": "Rufbus (liniengeb.)",
+          "value": "20",
+          "selected": "0"
+        },
+        {
+          "means": "Fernbus",
+          "value": "21",
+          "selected": "0"
+        }
+      ],
+      "activeImp": "-1",
+      "activeCom": "-1",
+      "activeSec": "-1"
+    }
+  },
+  "trips": [
+    {
+      "distance": "-1",
+      "duration": "00:36",
+      "interchange": "1",
+      "desc": "1",
+      "optValue": "0",
+      "legs": [
+        {
+          "timeMinute": "10",
+          "points": [
+            {
+              "name": "Wien Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "nameWO": "Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "platformName": "J",
+              "plannedPlatformName": "J",
+              "place": "Wien",
+              "nameWithPlace": "Wien Hauptbahnhof",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "08:57",
+                "timeSec": "08:57:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "08:57",
+                "rtTimeSec": "08:57:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "857",
+                "timeSec": "85700",
+                "rtDate": "20261221",
+                "rtTime": "857",
+                "rtTimeSec": "85700"
+              },
+              "ref": {
+                "id": "60201349",
+                "area": "4",
+                "platform": "18-H",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:4",
+                "pointGid": "at:49:1349:0:6",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.373925,48.185931",
+                "niveau": "-1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien St. Marx (Landstraßer Hauptstraße)",
+              "nameWO": "St. Marx (Landstraßer Hauptstraße)",
+              "platformName": "",
+              "plannedPlatformName": "",
+              "place": "Wien",
+              "nameWithPlace": "Wien St. Marx",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:07",
+                "timeSec": "09:07:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:07",
+                "rtTimeSec": "09:07:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "907",
+                "timeSec": "90700",
+                "rtDate": "20261221",
+                "rtTime": "907",
+                "rtTimeSec": "90700"
+              },
+              "ref": {
+                "id": "60201425",
+                "area": "2",
+                "platform": "18-H",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:2",
+                "pointGid": "at:49:1425:0:11",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.399410,48.188350",
+                "niveau": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "Straßenbahn 18",
+            "number": "18",
+            "symbol": "18",
+            "product": "Straßenbahn",
+            "productId": "4",
+            "type": "4",
+            "code": "4",
+            "destination": "Wien Stadion",
+            "destID": "60201894",
+            "desc": "Westbahnhof - Schlachthausgasse",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "22",
+              "line": "22018",
+              "supplement": " ",
+              "dir": "H",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:22018: :H:j27",
+              "globalId": "at:vor:3118:",
+              "tripCode": "90",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "nameWO": "Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "J",
+              "desc": "",
+              "ref": {
+                "id": "60201349",
+                "area": "4",
+                "platform": "18-H",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:4",
+                "pointGid": "at:49:1349:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.373925,48.185931",
+                "niveau": "-1",
+                "depDateTime": "20261221 08:57",
+                "depDateTimeSec": "20261221 08:57:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Quartier Belvedere (Wiedner Gürtel)",
+              "nameWO": "Quartier Belvedere (Wiedner Gürtel)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201346",
+                "area": "3",
+                "platform": "18-H",
+                "gid": "at:49:1346",
+                "areaGid": "at:49:1346:3",
+                "pointGid": "at:49:1346:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.380285,48.187763",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:00",
+                "arrDateTimeSec": "20261221 09:00:00",
+                "depDateTime": "20261221 09:00",
+                "depDateTimeSec": "20261221 09:00:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Fasangasse",
+              "nameWO": "Fasangasse",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60200300",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:300",
+                "areaGid": "at:49:300",
+                "pointGid": "at:49:300:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.384642,48.188254",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:02",
+                "arrDateTimeSec": "20261221 09:02:00",
+                "depDateTime": "20261221 09:02",
+                "depDateTimeSec": "20261221 09:02:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Heinrich-Drimmel-Platz",
+              "nameWO": "Heinrich-Drimmel-Platz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60200400",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:400",
+                "areaGid": "at:49:400",
+                "pointGid": "at:49:400:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.391478,48.187847",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:03",
+                "arrDateTimeSec": "20261221 09:03:00",
+                "depDateTime": "20261221 09:03",
+                "depDateTimeSec": "20261221 09:03:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Wildgansplatz",
+              "nameWO": "Wildgansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201486",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:1486",
+                "areaGid": "at:49:1486",
+                "pointGid": "at:49:1486:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.396661,48.186044",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:05",
+                "arrDateTimeSec": "20261221 09:05:00",
+                "depDateTime": "20261221 09:05",
+                "depDateTimeSec": "20261221 09:05:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien St. Marx (Landstraßer Hauptstraße)",
+              "nameWO": "St. Marx (Landstraßer Hauptstraße)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201425",
+                "area": "2",
+                "platform": "18-H",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:2",
+                "pointGid": "at:49:1425:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.399410,48.188350",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:07",
+                "arrDateTimeSec": "20261221 09:07:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "footpath": [
+            {
+              "position": "AFTER",
+              "duration": "4",
+              "dTM": "40"
+            }
+          ],
+          "interchange": {
+            "desc": "Fussweg",
+            "type": "100"
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "19",
+          "points": [
+            {
+              "name": "Wien St. Marx",
+              "nameWO": "St. Marx",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien St. Marx",
+              "usage": "departure",
+              "pointType": "Gleis",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:14",
+                "timeSec": "09:14:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:14",
+                "rtTimeSec": "09:14:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "914",
+                "timeSec": "91400",
+                "rtDate": "20261221",
+                "rtTime": "914",
+                "rtTimeSec": "91400"
+              },
+              "ref": {
+                "id": "60201425",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:1",
+                "pointGid": "at:49:1425:0:12",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.398701,48.188368",
+                "niveau": "-1"
+              }
+            },
+            {
+              "name": "Flughafen Wien Bahnhof",
+              "nameWO": "Bahnhof",
+              "platformName": "3A-B",
+              "plannedPlatformName": "3A-B",
+              "place": "Flughafen Wien",
+              "nameWithPlace": "Flughafen Wien Bahnhof",
+              "usage": "arrival",
+              "pointType": "Gleis",
+              "omc": "43007040",
+              "placeID": "5",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:33",
+                "timeSec": "09:33:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:33",
+                "rtTimeSec": "09:33:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "933",
+                "timeSec": "93300",
+                "rtDate": "20261221",
+                "rtTime": "933",
+                "rtTimeSec": "93300"
+              },
+              "ref": {
+                "id": "60204708",
+                "area": "6",
+                "platform": "G3",
+                "gid": "at:43:4708",
+                "areaGid": "at:43:4708:6",
+                "pointGid": "at:43:4708:0:2",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.563991,48.120547",
+                "niveau": "-2"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "S-Bahn S7",
+            "number": "S7",
+            "symbol": "S7",
+            "product": "S-Bahn",
+            "productId": "1",
+            "type": "2",
+            "code": "1",
+            "destination": "Flughafen Wien Bahnhof",
+            "destID": "60204708",
+            "desc": "Wien - Salzburg - Kufstein - Innsbruck - Bludenz - Bregenz - Lindau",
+            "timetablePeriod": "Fahrplanprojekt 2026/27",
+            "realtime": "0",
+            "diva": {
+              "branch": "01",
+              "line": "010S7",
+              "supplement": "W",
+              "dir": "H",
+              "project": "j27",
+              "network": "obb",
+              "stateless": "obb:010S7:W:H:j27",
+              "tripCode": "122",
+              "operator": "OEBB Personenverkehr AG Kundenservice",
+              "opCode": "01",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.oebb.at"
+                }
+              ]
+            }
+          },
+          "hints": [
+            {
+              "infoText": "Linie S7: Fahrradmitnahme begrenzt möglich",
+              "code": "FK",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: nur 2.Kl.",
+              "code": "2",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: Zustieg im Nahverkehr (REX, R, CJX, S-Bahn) nur mit gültiger Fahrkarte",
+              "code": "SB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: Fahrplan 2027 - Änderungen möglich!",
+              "code": "16",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: WLAN verfügbar",
+              "code": "WV",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            }
+          ],
+          "stopSeq": [
+            {
+              "name": "Wien St. Marx",
+              "nameWO": "St. Marx",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201425",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:1",
+                "pointGid": "at:49:1425:0:12",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.398701,48.188368",
+                "niveau": "-1",
+                "depDateTime": "20261221 09:14",
+                "depDateTimeSec": "20261221 09:14:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Geiselbergstraße",
+              "nameWO": "Geiselbergstraße",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200484",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:484",
+                "areaGid": "at:49:484:1",
+                "pointGid": "at:49:484:0:10",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.407091,48.175616",
+                "niveau": "1",
+                "arrDateTime": "20261221 09:16",
+                "arrDateTimeSec": "20261221 09:16:00",
+                "depDateTime": "20261221 09:16",
+                "depDateTimeSec": "20261221 09:16:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Zentralfriedhof",
+              "nameWO": "Zentralfriedhof",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201519",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1519",
+                "areaGid": "at:49:1519:1",
+                "pointGid": "at:49:1519:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.426108,48.154040",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:18",
+                "arrDateTimeSec": "20261221 09:18:00",
+                "depDateTime": "20261221 09:19",
+                "depDateTimeSec": "20261221 09:19:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Kaiserebersdorf",
+              "nameWO": "Kaiserebersdorf",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201780",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1780",
+                "areaGid": "at:49:1780:1",
+                "pointGid": "at:49:1780:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.465149,48.145913",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:23",
+                "arrDateTimeSec": "20261221 09:23:00",
+                "depDateTime": "20261221 09:23",
+                "depDateTimeSec": "20261221 09:23:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Schwechat Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Schwechat",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "4",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60204710",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:4710",
+                "areaGid": "at:43:4710:1",
+                "pointGid": "at:43:4710:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.481534,48.143492",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:25",
+                "arrDateTimeSec": "20261221 09:25:00",
+                "depDateTime": "20261221 09:26",
+                "depDateTimeSec": "20261221 09:26:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Mannswörth Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Mannswörth",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "2",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60204875",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:4875",
+                "areaGid": "at:43:4875:1",
+                "pointGid": "at:43:4875:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.507738,48.136418",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:28",
+                "arrDateTimeSec": "20261221 09:28:00",
+                "depDateTime": "20261221 09:29",
+                "depDateTimeSec": "20261221 09:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Flughafen Wien Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Flughafen Wien",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "5",
+              "platformName": "3A-B",
+              "desc": "",
+              "ref": {
+                "id": "60204708",
+                "area": "6",
+                "platform": "G3",
+                "gid": "at:43:4708",
+                "areaGid": "at:43:4708:6",
+                "pointGid": "at:43:4708:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.563991,48.120547",
+                "niveau": "-2",
+                "arrDateTime": "20261221 09:33",
+                "arrDateTimeSec": "20261221 09:33:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    },
+    {
+      "distance": "-1",
+      "duration": "00:36",
+      "interchange": "1",
+      "desc": "2",
+      "optValue": "0",
+      "legs": [
+        {
+          "timeMinute": "10",
+          "points": [
+            {
+              "name": "Wien Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "nameWO": "Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "platformName": "J",
+              "plannedPlatformName": "J",
+              "place": "Wien",
+              "nameWithPlace": "Wien Hauptbahnhof",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:29",
+                "timeSec": "09:29:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:29",
+                "rtTimeSec": "09:29:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "929",
+                "timeSec": "92900",
+                "rtDate": "20261221",
+                "rtTime": "929",
+                "rtTimeSec": "92900"
+              },
+              "ref": {
+                "id": "60201349",
+                "area": "4",
+                "platform": "18-H",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:4",
+                "pointGid": "at:49:1349:0:6",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.373925,48.185931",
+                "niveau": "-1"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien St. Marx (Landstraßer Hauptstraße)",
+              "nameWO": "St. Marx (Landstraßer Hauptstraße)",
+              "platformName": "",
+              "plannedPlatformName": "",
+              "place": "Wien",
+              "nameWithPlace": "Wien St. Marx",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:39",
+                "timeSec": "09:39:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:39",
+                "rtTimeSec": "09:39:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "939",
+                "timeSec": "93900",
+                "rtDate": "20261221",
+                "rtTime": "939",
+                "rtTimeSec": "93900"
+              },
+              "ref": {
+                "id": "60201425",
+                "area": "2",
+                "platform": "18-H",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:2",
+                "pointGid": "at:49:1425:0:11",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.399410,48.188350",
+                "niveau": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "Straßenbahn 18",
+            "number": "18",
+            "symbol": "18",
+            "product": "Straßenbahn",
+            "productId": "4",
+            "type": "4",
+            "code": "4",
+            "destination": "Wien Stadion",
+            "destID": "60201894",
+            "desc": "Westbahnhof - Schlachthausgasse",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "22",
+              "line": "22018",
+              "supplement": " ",
+              "dir": "H",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:22018: :H:j27",
+              "globalId": "at:vor:3118:",
+              "tripCode": "430",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "nameWO": "Hauptbahnhof (Gürtel/Tiefgeschoß)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "J",
+              "desc": "",
+              "ref": {
+                "id": "60201349",
+                "area": "4",
+                "platform": "18-H",
+                "gid": "at:49:1349",
+                "areaGid": "at:49:1349:4",
+                "pointGid": "at:49:1349:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.373925,48.185931",
+                "niveau": "-1",
+                "depDateTime": "20261221 09:29",
+                "depDateTimeSec": "20261221 09:29:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Quartier Belvedere (Wiedner Gürtel)",
+              "nameWO": "Quartier Belvedere (Wiedner Gürtel)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201346",
+                "area": "3",
+                "platform": "18-H",
+                "gid": "at:49:1346",
+                "areaGid": "at:49:1346:3",
+                "pointGid": "at:49:1346:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.380285,48.187763",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:32",
+                "arrDateTimeSec": "20261221 09:32:00",
+                "depDateTime": "20261221 09:32",
+                "depDateTimeSec": "20261221 09:32:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Fasangasse",
+              "nameWO": "Fasangasse",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60200300",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:300",
+                "areaGid": "at:49:300",
+                "pointGid": "at:49:300:0:6",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.384642,48.188254",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:34",
+                "arrDateTimeSec": "20261221 09:34:00",
+                "depDateTime": "20261221 09:34",
+                "depDateTimeSec": "20261221 09:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Heinrich-Drimmel-Platz",
+              "nameWO": "Heinrich-Drimmel-Platz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60200400",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:400",
+                "areaGid": "at:49:400",
+                "pointGid": "at:49:400:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.391478,48.187847",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:36",
+                "arrDateTimeSec": "20261221 09:36:00",
+                "depDateTime": "20261221 09:36",
+                "depDateTimeSec": "20261221 09:36:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Wildgansplatz",
+              "nameWO": "Wildgansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201486",
+                "area": "0",
+                "platform": "18-H",
+                "gid": "at:49:1486",
+                "areaGid": "at:49:1486",
+                "pointGid": "at:49:1486:0:1",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.396661,48.186044",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:37",
+                "arrDateTimeSec": "20261221 09:37:00",
+                "depDateTime": "20261221 09:37",
+                "depDateTimeSec": "20261221 09:37:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien St. Marx (Landstraßer Hauptstraße)",
+              "nameWO": "St. Marx (Landstraßer Hauptstraße)",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "",
+              "desc": "",
+              "ref": {
+                "id": "60201425",
+                "area": "2",
+                "platform": "18-H",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:2",
+                "pointGid": "at:49:1425:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.399410,48.188350",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:39",
+                "arrDateTimeSec": "20261221 09:39:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "footpath": [
+            {
+              "position": "AFTER",
+              "duration": "4",
+              "dTM": "40"
+            }
+          ],
+          "interchange": {
+            "desc": "Fussweg",
+            "type": "100"
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "21",
+          "points": [
+            {
+              "name": "Wien St. Marx",
+              "nameWO": "St. Marx",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien St. Marx",
+              "usage": "departure",
+              "pointType": "Gleis",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "09:44",
+                "timeSec": "09:44:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "09:44",
+                "rtTimeSec": "09:44:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "944",
+                "timeSec": "94400",
+                "rtDate": "20261221",
+                "rtTime": "944",
+                "rtTimeSec": "94400"
+              },
+              "ref": {
+                "id": "60201425",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:1",
+                "pointGid": "at:49:1425:0:12",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.398701,48.188368",
+                "niveau": "-1"
+              }
+            },
+            {
+              "name": "Flughafen Wien Bahnhof",
+              "nameWO": "Bahnhof",
+              "platformName": "3A-B",
+              "plannedPlatformName": "3A-B",
+              "place": "Flughafen Wien",
+              "nameWithPlace": "Flughafen Wien Bahnhof",
+              "usage": "arrival",
+              "pointType": "Gleis",
+              "omc": "43007040",
+              "placeID": "5",
+              "desc": "",
+              "dateTime": {
+                "date": "21.12.2026",
+                "time": "10:05",
+                "timeSec": "10:05:00",
+                "rtDate": "21.12.2026",
+                "rtTime": "10:05",
+                "rtTimeSec": "10:05:00"
+              },
+              "stamp": {
+                "date": "20261221",
+                "time": "1005",
+                "timeSec": "100500",
+                "rtDate": "20261221",
+                "rtTime": "1005",
+                "rtTimeSec": "100500"
+              },
+              "ref": {
+                "id": "60204708",
+                "area": "6",
+                "platform": "G3",
+                "gid": "at:43:4708",
+                "areaGid": "at:43:4708:6",
+                "pointGid": "at:43:4708:0:2",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.563991,48.120547",
+                "niveau": "-2"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ],
+          "mode": {
+            "name": "S-Bahn S7",
+            "number": "S7",
+            "symbol": "S7",
+            "product": "S-Bahn",
+            "productId": "1",
+            "type": "2",
+            "code": "1",
+            "destination": "Flughafen Wien Bahnhof",
+            "destID": "60204708",
+            "desc": "Wien - Salzburg - Kufstein - Innsbruck - Bludenz - Bregenz - Lindau",
+            "timetablePeriod": "Fahrplanprojekt 2026/27",
+            "realtime": "0",
+            "diva": {
+              "branch": "01",
+              "line": "010S7",
+              "supplement": "W",
+              "dir": "H",
+              "project": "j27",
+              "network": "obb",
+              "stateless": "obb:010S7:W:H:j27",
+              "tripCode": "123",
+              "operator": "OEBB Personenverkehr AG Kundenservice",
+              "opCode": "01",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.oebb.at"
+                }
+              ]
+            }
+          },
+          "hints": [
+            {
+              "infoText": "Linie S7: Fahrradmitnahme begrenzt möglich",
+              "code": "FK",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: nur 2.Kl.",
+              "code": "2",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: Zustieg im Nahverkehr (REX, R, CJX, S-Bahn) nur mit gültiger Fahrkarte",
+              "code": "SB",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: Fahrplan 2027 - Änderungen möglich!",
+              "code": "16",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            },
+            {
+              "infoText": "Linie S7: WLAN verfügbar",
+              "code": "WV",
+              "url": "",
+              "type": "Timetable",
+              "subnet": "obb"
+            }
+          ],
+          "stopSeq": [
+            {
+              "name": "Wien St. Marx",
+              "nameWO": "St. Marx",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201425",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1425",
+                "areaGid": "at:49:1425:1",
+                "pointGid": "at:49:1425:0:12",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-1"
+                  }
+                ],
+                "coords": "16.398701,48.188368",
+                "niveau": "-1",
+                "depDateTime": "20261221 09:44",
+                "depDateTimeSec": "20261221 09:44:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Geiselbergstraße",
+              "nameWO": "Geiselbergstraße",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200484",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:484",
+                "areaGid": "at:49:484:1",
+                "pointGid": "at:49:484:0:10",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "1"
+                  }
+                ],
+                "coords": "16.407091,48.175616",
+                "niveau": "1",
+                "arrDateTime": "20261221 09:46",
+                "arrDateTimeSec": "20261221 09:46:00",
+                "depDateTime": "20261221 09:46",
+                "depDateTimeSec": "20261221 09:46:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Wien Zentralfriedhof",
+              "nameWO": "Zentralfriedhof",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201519",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1519",
+                "areaGid": "at:49:1519:1",
+                "pointGid": "at:49:1519:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.426108,48.154040",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:48",
+                "arrDateTimeSec": "20261221 09:48:00",
+                "depDateTime": "20261221 09:49",
+                "depDateTimeSec": "20261221 09:49:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Kaiserebersdorf",
+              "nameWO": "Kaiserebersdorf",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201780",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:49:1780",
+                "areaGid": "at:49:1780:1",
+                "pointGid": "at:49:1780:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.465149,48.145913",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:53",
+                "arrDateTimeSec": "20261221 09:53:00",
+                "depDateTime": "20261221 09:53",
+                "depDateTimeSec": "20261221 09:53:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Schwechat Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Schwechat",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "4",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60204710",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:4710",
+                "areaGid": "at:43:4710:1",
+                "pointGid": "at:43:4710:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.481534,48.143492",
+                "niveau": "0",
+                "arrDateTime": "20261221 09:55",
+                "arrDateTimeSec": "20261221 09:55:00",
+                "depDateTime": "20261221 09:57",
+                "depDateTimeSec": "20261221 09:57:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Mannswörth Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Mannswörth",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "2",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60204875",
+                "area": "1",
+                "platform": "G2",
+                "gid": "at:43:4875",
+                "areaGid": "at:43:4875:1",
+                "pointGid": "at:43:4875:0:4",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "0"
+                  }
+                ],
+                "coords": "16.507738,48.136418",
+                "niveau": "0",
+                "arrDateTime": "20261221 10:00",
+                "arrDateTimeSec": "20261221 10:00:00",
+                "depDateTime": "20261221 10:01",
+                "depDateTimeSec": "20261221 10:01:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            },
+            {
+              "name": "Flughafen Wien Bahnhof",
+              "nameWO": "Bahnhof",
+              "place": "Flughafen Wien",
+              "nameWithPlace": "",
+              "omc": "43007040",
+              "placeID": "5",
+              "platformName": "3A-B",
+              "desc": "",
+              "ref": {
+                "id": "60204708",
+                "area": "6",
+                "platform": "G3",
+                "gid": "at:43:4708",
+                "areaGid": "at:43:4708:6",
+                "pointGid": "at:43:4708:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.563991,48.120547",
+                "niveau": "-2",
+                "arrDateTime": "20261221 10:05",
+                "arrDateTimeSec": "20261221 10:05:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              },
+              "sPAs": {
+                "sPA": ""
+              }
+            }
+          ]
+        }
+      ],
+      "attrs": []
+    }
+  ]
+}

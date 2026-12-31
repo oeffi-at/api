@@ -1,0 +1,130 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      bump:
+        description: 'Versions-Anteil, der erhöht wird (SemVer, ausgehend vom letzten v*.*.*-Tag)'
+        required: true
+        type: choice
+        options: ['patch', 'minor', 'major']
+        default: 'patch'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    name: Build production artifact + publish GitHub Release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history + tags — computing the next SemVer version needs to
+          # see every previous v*.*.* tag, not just the checked-out commit.
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - run: pnpm install --frozen-lockfile
+
+      # Bei Tag-Push existiert der Tag schon (GITHUB_REF_NAME ist der Tag
+      # selbst) — package.json wurde in diesem Fall schon vorher von Hand
+      # oder einem früheren Dispatch-Lauf aktualisiert, hier nicht erneut
+      # angefasst. Bei workflow_dispatch (der in der Praxis einzige
+      # tatsächlich genutzte Auslöser) wird die nächste SemVer-Version aus
+      # dem letzten v*.*.*-Tag berechnet und LOKAL in package.json
+      # geschrieben — package.json war bisher komplett von den echten
+      # Release-Tags entkoppelt (fest auf "0.1.0", während Tags längst bei
+      # "1.4.1" standen), das synchronisiert beides ab jetzt bei jedem
+      # Release. Bewusst noch KEIN commit/push/tag hier (siehe unten).
+      - name: Determine next version
+        id: tag
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            LAST_TAG=$(git tag -l 'v*.*.*' | sort -V | tail -1)
+            LAST_VERSION="${LAST_TAG#v}"
+            LAST_VERSION="${LAST_VERSION:-0.0.0}"
+            IFS='.' read -r MAJOR MINOR PATCH <<< "$LAST_VERSION"
+            case "${{ inputs.bump }}" in
+              major) MAJOR=$((MAJOR + 1)); MINOR=0; PATCH=0 ;;
+              minor) MINOR=$((MINOR + 1)); PATCH=0 ;;
+              patch) PATCH=$((PATCH + 1)) ;;
+            esac
+            NEXT_VERSION="$MAJOR.$MINOR.$PATCH"
+            TAG="v$NEXT_VERSION"
+            npm pkg set version="$NEXT_VERSION"
+          else
+            TAG="${{ github.ref_name }}"
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      # openapi.json trägt info.version aus package.json
+      # (src/platform/openapi/generate.ts). Ohne Neugenerieren nach dem
+      # Bump landete die neue Version nur in package.json, und
+      # `pnpm openapi:check` war nach jedem Release auf main rot (zuletzt
+      # nach v2.4.0 und v2.5.0). Die Datei kommt über `git commit -am`
+      # unten automatisch mit in den Release-Commit.
+      - run: pnpm openapi:generate
+      - run: pnpm openapi:check
+
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm typecheck
+      - run: pnpm test
+
+      - run: pnpm build
+
+      # Strip devDependencies out of node_modules now that the build (which
+      # needs typescript etc.) is done — the release artifact must only
+      # contain what the running app needs on the server.
+      - run: pnpm install --prod --frozen-lockfile
+
+      # Explicit allowlist of what the running app needs.
+      - name: Package release artifact
+        run: |
+          mkdir -p release/oeffi-api
+          cp -r dist release/oeffi-api/dist
+          cp -r node_modules release/oeffi-api/node_modules
+          cp package.json pnpm-lock.yaml release/oeffi-api/
+          # -y: store symlinks as symlinks instead of dereferencing them.
+          # pnpm's node_modules is a deeply nested symlink structure
+          # (node_modules/<pkg> -> .pnpm/<pkg>@ver/node_modules/<pkg>, and
+          # packages inside .pnpm/ symlink to their own transitive deps the
+          # same way) — dereferencing drops inner symlinked deps that live
+          # alongside, not inside, the outer symlink's target (e.g. pino's
+          # own directory doesn't contain pino-std-serializers; pnpm only
+          # makes it resolvable via a sibling symlink one level up), which
+          # is exactly the "Cannot find module 'pino-std-serializers'"
+          # failure this fixes.
+          (cd release && zip -ry "../oeffi-api-${{ steps.tag.outputs.tag }}.zip" oeffi-api)
+
+      # Erst jetzt, nachdem Lint/Format/Typecheck/Tests/Build/Packaging alle
+      # tatsächlich erfolgreich waren, wird der Versions-Bump committet und
+      # der Tag gesetzt. Vorher (direkt nach dem Berechnen der Version)
+      # hätte ein fehlgeschlagener Lauf trotzdem dauerhaft einen Versions-
+      # Commit + Tag ohne validiertes Artefakt dahinter hinterlassen, und
+      # ein erneuter Versuch hätte die übernächste statt derselben Version
+      # berechnet.
+      - name: Commit version bump and create tag
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git commit -am "Release ${{ steps.tag.outputs.tag }}"
+          git push origin HEAD:"${{ github.ref_name }}"
+          git tag "${{ steps.tag.outputs.tag }}"
+          git push origin "${{ steps.tag.outputs.tag }}"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.tag }}
+          files: |
+            oeffi-api-*.zip
+          generate_release_notes: true

@@ -1,0 +1,104 @@
+{
+  "data": {
+    "monitors": [
+      {
+        "locationStop": {
+          "type": "Feature",
+          "geometry": { "type": "Point", "coordinates": [16.439538, 48.1928956] },
+          "properties": {
+            "name": "60200818",
+            "title": "Lusthaus, Aspernallee",
+            "municipality": "Wien",
+            "municipalityId": 49000001,
+            "type": "stop",
+            "coordName": "WGS84",
+            "attributes": { "rbl": 2139 }
+          }
+        },
+        "lines": [
+          {
+            "name": "77A",
+            "towards": "Rennweg S",
+            "direction": "R",
+            "platform": "2",
+            "richtungsId": "2",
+            "barrierFree": true,
+            "realtimeSupported": true,
+            "trafficjam": false,
+            "departures": {
+              "departure": [
+                {
+                  "departureTime": {
+                    "timePlanned": "2026-08-17T19:17:00.000+0200",
+                    "timeReal": "2026-08-17T19:19:05.000+0200",
+                    "countdown": 12
+                  },
+                  "vehicle": {
+                    "name": "77A",
+                    "towards": "Rennweg S",
+                    "direction": "R",
+                    "platform": "2",
+                    "richtungsId": "2",
+                    "barrierFree": true,
+                    "cooling": true,
+                    "realtimeSupported": true,
+                    "trafficjam": false,
+                    "type": "ptBusCity",
+                    "attributes": {},
+                    "linienId": 477
+                  }
+                },
+                {
+                  "departureTime": {
+                    "timePlanned": "2026-08-17T19:37:00.000+0200",
+                    "timeReal": "2026-08-17T19:37:00.000+0200",
+                    "countdown": 30
+                  },
+                  "vehicle": {
+                    "name": "77A",
+                    "towards": "Rennweg S",
+                    "direction": "R",
+                    "platform": "2",
+                    "richtungsId": "2",
+                    "barrierFree": true,
+                    "cooling": true,
+                    "realtimeSupported": true,
+                    "trafficjam": false,
+                    "type": "ptBusCity",
+                    "attributes": {},
+                    "linienId": 477
+                  }
+                },
+                {
+                  "departureTime": {
+                    "timePlanned": "2026-08-17T20:05:00.000+0200",
+                    "timeReal": "2026-08-17T20:05:00.000+0200",
+                    "countdown": 58
+                  },
+                  "vehicle": {
+                    "name": "77A",
+                    "towards": "Rennweg S",
+                    "direction": "R",
+                    "platform": "2",
+                    "richtungsId": "2",
+                    "barrierFree": true,
+                    "cooling": true,
+                    "realtimeSupported": true,
+                    "trafficjam": false,
+                    "type": "ptBusCity",
+                    "attributes": {},
+                    "linienId": 477
+                  }
+                }
+              ]
+            },
+            "type": "ptBusCity",
+            "lineId": 477
+          }
+        ],
+        "attributes": {}
+      }
+    ],
+    "message": { "value": "OK", "messageCode": 1, "serverTime": "2026-08-17T19:06:28.000+0200" }
+  }
+}

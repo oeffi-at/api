@@ -1,0 +1,47 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "OEFFLINIENOGD.10385388",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [16.38300171, 48.17495207],
+          [16.38345861, 48.17487377],
+          [16.38440901, 48.17471087],
+          [16.38540071, 48.17454087]
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "OBJECTID": 10385388,
+        "LBEZEICHNUNG": "N6",
+        "LTYP": "11",
+        "LTYPTXT": "Nachtbus",
+        "SE_ANNO_CAD_DATA": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OEFFLINIENOGD.10385397",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [16.20818219, 48.00961818],
+          [16.20818529, 48.00955288],
+          [16.20818529, 48.00953958],
+          [16.20830209, 48.00955588]
+        ]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "OBJECTID": 10385397,
+        "LBEZEICHNUNG": "303, 306, 308",
+        "LTYP": "3",
+        "LTYPTXT": "Regionalbus",
+        "SE_ANNO_CAD_DATA": null
+      }
+    }
+  ]
+}

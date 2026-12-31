@@ -1,0 +1,18 @@
+overrides:
+  # Installationsstatistik von swagger-ui-dist, zur Laufzeit nicht gebraucht
+  '@scarf/scarf': '-'
+  brace-expansion: ^5.0.12
+  fast-copy: ^4.1.0
+  domutils: ^4.1.2
+  minimatch: ^11.0.25
+  '@isaacs/nonrecursive-glob-match': ^1.1.11
+  cross-spawn: ^7.1.1
+  source-map-js: ^1.2.2
+  vite: ^8.2.4
+allowBuilds:
+  esbuild: true
+minimumReleaseAgeExclude:
+  - fast-xml-parser@5.11.0
+  - file-type@22.1.0
+  - nodemailer@10.0.7
+  - zod@4.6.2

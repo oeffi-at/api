@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.test
+*.log
+
+# Locally-mirrored news images (platform/media/media-store.ts) — real
+# downloaded content, never source, see MEDIA_STORAGE_PATH in env.ts.
+var/
+
+# Legacy production DB dumps (never commit real data)
+*.sql
+.claude/settings.local.json

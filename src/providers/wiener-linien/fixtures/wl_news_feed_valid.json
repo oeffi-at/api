@@ -1,0 +1,19 @@
+{
+  "data": {
+    "poiCategoryGroups": [],
+    "poiCategories": [
+      { "id": 13296, "refPoiCategoryGroupId": null, "name": "aktuelles", "title": "Aktuelles" }
+    ],
+    "pois": [
+      {
+        "name": "news-1",
+        "title": "Gleisarbeiten in der Station",
+        "description": "<p>Wegen Gleisarbeiten kommt es zu Einschraenkungen.</p>",
+        "refPoiCategoryId": 13296,
+        "time": { "start": "2026-08-06T08:00:00.000+02:00" },
+        "relatedLines": ["U1"],
+        "relatedStops": []
+      }
+    ]
+  }
+}

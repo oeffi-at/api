@@ -1,0 +1,43 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "OEFFHALTESTOGD.16407429",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.1626098, 48.24633223]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "OBJECTID": 16407429,
+        "HTXT": "Mauerbach Bieglerweg",
+        "HTXTK": "Mauerbach Bieglerweg",
+        "HLINIEN": "458",
+        "DIVA_ID": null,
+        "LTYP": 3,
+        "WEBLINK1": "https://anachb.vor.at?P=SQ&input=Mauerbach%20Bieglerweg&start=1",
+        "SE_ANNO_CAD_DATA": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "OEFFHALTESTOGD.16407426",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [16.1821212, 48.23790272]
+      },
+      "geometry_name": "SHAPE",
+      "properties": {
+        "OBJECTID": 16407426,
+        "HTXT": "Mauerbach Hauptstraße/Druckerei",
+        "HTXTK": "Mauerbach Hauptstraße/Druckerei",
+        "HLINIEN": "450,458",
+        "DIVA_ID": null,
+        "LTYP": 3,
+        "WEBLINK1": "https://anachb.vor.at?P=SQ&input=Mauerbach%20Hauptstraße/Druckerei&start=1",
+        "SE_ANNO_CAD_DATA": null
+      }
+    }
+  ]
+}

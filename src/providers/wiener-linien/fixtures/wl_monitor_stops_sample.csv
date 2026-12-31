@@ -1,0 +1,5 @@
+StopID;DIVA;StopText;Municipality;MunicipalityID;Longitude;Latitude
+15;60200246;Parlament, U Volkstheater;Wien;49000001;16.3600371;48.2068287
+1375;60200246;Parlament, U Volkstheater;Wien;49000001;16.3596508;48.2067569
+220;60200027;Alser Straße U;Wien;49000001;16.3421337;48.2172207
+9999999;9999999;Orphan stop point (DIVA not in stations file);Wien;49000001;16.0;48.0

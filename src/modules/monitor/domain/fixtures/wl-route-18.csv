@@ -1,0 +1,2629 @@
+pattern_id;direction;stop_seq;rbl;diva;station_name
+1;1;0;508;60200188;Burggasse-Stadthalle
+1;1;2;462;60201413;Urban-Loritz-Platz
+1;1;3;464;60201468;Westbahnhof
+1;1;5;482;60200833;Mariahilfer Gürtel
+1;1;6;396;60200436;Gumpendorfer Straße
+1;1;7;397;60200827;Margaretengürtel
+1;1;8;398;60200077;Arbeitergasse, Gürtel
+1;1;10;399;60200267;Eichenstraße
+1;1;12;400;60200849;Matzleinsdorfer Platz
+1;1;14;831;60200689;Kliebergasse
+1;1;15;832;60200145;Blechturmgasse
+1;1;16;833;60201349;Hauptbahnhof
+1;1;18;303;60201346;Quartier Belvedere
+1;1;19;304;60200300;Fasangasse
+1;1;20;834;60200400;Heinrich-Drimmel-Platz
+1;1;21;835;60201486;Wildgansplatz
+1;1;23;293;60201425;St. Marx
+1;1;24;2619;60201148;Viehmarktgasse
+1;1;25;836;60200115;Baumgasse
+1;1;26;837;60201199;Schlachthausgasse
+1;1;28;3602;60200821;Ludwig-Koeßler-Platz
+1;1;29;3603;60201568;Wasserwiese
+1;1;30;2632;60201296;Stadionbad
+1;1;31;3604;60201583;Ernst-Happel-Stadion
+1;1;32;2420;60201894;Stadion
+1;1;33;3605;60202502;Stadion U, Handelskai
+2;2;0;3605;60202502;Stadion U, Handelskai
+2;2;1;3606;60201978;Dr.-Natterer-Gasse
+2;2;2;2422;60201894;Stadion
+2;2;3;3607;60201583;Ernst-Happel-Stadion
+2;2;4;2750;60201296;Stadionbad
+2;2;5;3608;60201568;Wasserwiese
+2;2;6;3609;60200821;Ludwig-Koeßler-Platz
+2;2;7;3568;60201199;Schlachthausgasse
+2;2;8;843;60200115;Baumgasse
+2;2;9;2620;60201148;Viehmarktgasse
+2;2;10;284;60201425;St. Marx
+2;2;12;844;60201486;Wildgansplatz
+2;2;13;845;60200400;Heinrich-Drimmel-Platz
+2;2;14;846;60200300;Fasangasse
+2;2;15;339;60201346;Quartier Belvedere
+2;2;17;847;60201349;Hauptbahnhof
+2;2;18;848;60200145;Blechturmgasse
+2;2;20;849;60200689;Kliebergasse
+2;2;22;851;60200849;Matzleinsdorfer Platz
+2;2;23;427;60200267;Eichenstraße
+2;2;25;428;60200077;Arbeitergasse, Gürtel
+2;2;26;429;60200827;Margaretengürtel
+2;2;27;430;60200436;Gumpendorfer Straße
+2;2;28;481;60200833;Mariahilfer Gürtel
+2;2;30;483;60201468;Westbahnhof
+2;2;31;485;60201413;Urban-Loritz-Platz
+2;2;32;460;60200188;Burggasse-Stadthalle
+3;1;0;508;60200188;Burggasse-Stadthalle
+3;1;2;462;60201413;Urban-Loritz-Platz
+3;1;3;464;60201468;Westbahnhof
+3;1;5;482;60200833;Mariahilfer Gürtel
+3;1;6;396;60200436;Gumpendorfer Straße
+3;1;7;397;60200827;Margaretengürtel
+3;1;8;398;60200077;Arbeitergasse, Gürtel
+3;1;10;1716;60200844;Marx-Meidlinger-Straße
+3;1;12;1717;60200368;Flurschützstraße
+3;1;13;1718;60200103;Aßmayergasse
+3;1;14;471;60200865;Dörfelstraße
+4;2;0;3605;60202502;Stadion U, Handelskai
+4;2;1;3606;60201978;Dr.-Natterer-Gasse
+4;2;2;2422;60201894;Stadion
+4;2;3;3607;60201583;Ernst-Happel-Stadion
+4;2;4;2750;60201296;Stadionbad
+4;2;5;3608;60201568;Wasserwiese
+4;2;6;3609;60200821;Ludwig-Koeßler-Platz
+4;2;7;3568;60201199;Schlachthausgasse
+4;2;8;843;60200115;Baumgasse
+4;2;9;2620;60201148;Viehmarktgasse
+4;2;10;2016;60201425;St. Marx
+4;2;11;7556;60200763;St. Marx, Leberstraße
+5;1;0;508;60200188;Burggasse-Stadthalle
+5;1;2;462;60201413;Urban-Loritz-Platz
+5;1;3;464;60201468;Westbahnhof
+5;1;5;482;60200833;Mariahilfer Gürtel
+5;1;6;396;60200436;Gumpendorfer Straße
+5;1;7;397;60200827;Margaretengürtel
+5;1;8;398;60200077;Arbeitergasse, Gürtel
+5;1;10;399;60200267;Eichenstraße
+5;1;12;400;60200849;Matzleinsdorfer Platz
+5;1;14;401;60201060;Knöllgasse
+5;1;15;1875;60200225;Davidgasse
+5;1;16;1876;60201392;Knöllgasse, Troststraße
+5;1;17;1877;60201494;Windtenstraße
+5;1;18;1878;60201312;Stefan-Fadinger-Platz
+6;2;0;3605;60202502;Stadion U, Handelskai
+6;2;1;3606;60201978;Dr.-Natterer-Gasse
+6;2;2;2422;60201894;Stadion
+6;2;3;3607;60201583;Ernst-Happel-Stadion
+6;2;4;2750;60201296;Stadionbad
+6;2;5;3608;60201568;Wasserwiese
+6;2;6;3609;60200821;Ludwig-Koeßler-Platz
+6;2;7;3568;60201199;Schlachthausgasse
+6;2;8;843;60200115;Baumgasse
+6;2;9;2620;60201148;Viehmarktgasse
+6;2;10;284;60201425;St. Marx
+6;2;12;844;60201486;Wildgansplatz
+6;2;13;845;60200400;Heinrich-Drimmel-Platz
+6;2;14;846;60200300;Fasangasse
+6;2;15;109;60201346;Quartier Belvedere
+6;2;16;7526;60201346;Quartier Belvedere
+7;1;0;508;60200188;Burggasse-Stadthalle
+7;1;2;462;60201413;Urban-Loritz-Platz
+7;1;3;464;60201468;Westbahnhof
+7;1;5;482;60200833;Mariahilfer Gürtel
+7;1;6;396;60200436;Gumpendorfer Straße
+7;1;7;397;60200827;Margaretengürtel
+7;1;8;398;60200077;Arbeitergasse, Gürtel
+7;1;10;399;60200267;Eichenstraße
+7;1;12;400;60200849;Matzleinsdorfer Platz
+7;1;14;831;60200689;Kliebergasse
+7;1;15;832;60200145;Blechturmgasse
+7;1;16;833;60201349;Hauptbahnhof
+7;1;18;303;60201346;Quartier Belvedere
+7;1;19;109;60201346;Quartier Belvedere
+7;1;20;7526;60201346;Quartier Belvedere
+8;2;0;3605;60202502;Stadion U, Handelskai
+8;2;1;3606;60201978;Dr.-Natterer-Gasse
+8;2;2;2422;60201894;Stadion
+8;2;3;3607;60201583;Ernst-Happel-Stadion
+8;2;4;2750;60201296;Stadionbad
+8;2;5;3608;60201568;Wasserwiese
+8;2;6;3609;60200821;Ludwig-Koeßler-Platz
+8;2;7;3568;60201199;Schlachthausgasse
+8;2;8;843;60200115;Baumgasse
+8;2;9;2620;60201148;Viehmarktgasse
+8;2;10;284;60201425;St. Marx
+8;2;12;844;60201486;Wildgansplatz
+8;2;13;845;60200400;Heinrich-Drimmel-Platz
+8;2;14;846;60200300;Fasangasse
+8;2;15;339;60201346;Quartier Belvedere
+8;2;17;847;60201349;Hauptbahnhof
+8;2;18;848;60200145;Blechturmgasse
+8;2;20;849;60200689;Kliebergasse
+8;2;22;851;60200849;Matzleinsdorfer Platz
+8;2;24;401;60201060;Knöllgasse
+8;2;25;1875;60200225;Davidgasse
+8;2;26;1876;60201392;Knöllgasse, Troststraße
+8;2;27;1877;60201494;Windtenstraße
+8;2;28;1878;60201312;Stefan-Fadinger-Platz
+9;1;0;508;60200188;Burggasse-Stadthalle
+9;1;2;462;60201413;Urban-Loritz-Platz
+9;1;3;464;60201468;Westbahnhof
+9;1;5;482;60200833;Mariahilfer Gürtel
+9;1;6;396;60200436;Gumpendorfer Straße
+9;1;7;397;60200827;Margaretengürtel
+9;1;8;398;60200077;Arbeitergasse, Gürtel
+9;1;10;399;60200267;Eichenstraße
+9;1;12;400;60200849;Matzleinsdorfer Platz
+9;1;14;831;60200689;Kliebergasse
+9;1;15;832;60200145;Blechturmgasse
+9;1;16;833;60201349;Hauptbahnhof
+9;1;18;303;60201346;Quartier Belvedere
+9;1;19;304;60200300;Fasangasse
+9;1;20;834;60200400;Heinrich-Drimmel-Platz
+9;1;21;835;60201486;Wildgansplatz
+9;1;23;293;60201425;St. Marx
+9;1;24;2016;60201425;St. Marx
+9;1;25;7556;60200763;St. Marx, Leberstraße
+10;2;0;3605;60202502;Stadion U, Handelskai
+10;2;1;3606;60201978;Dr.-Natterer-Gasse
+10;2;2;2422;60201894;Stadion
+10;2;3;3607;60201583;Ernst-Happel-Stadion
+10;2;4;2750;60201296;Stadionbad
+10;2;5;3608;60201568;Wasserwiese
+10;2;6;3609;60200821;Ludwig-Koeßler-Platz
+10;2;7;3568;60201199;Schlachthausgasse
+10;2;8;843;60200115;Baumgasse
+10;2;9;2620;60201148;Viehmarktgasse
+10;2;10;284;60201425;St. Marx
+10;2;12;844;60201486;Wildgansplatz
+10;2;13;845;60200400;Heinrich-Drimmel-Platz
+10;2;14;846;60200300;Fasangasse
+10;2;15;339;60201346;Quartier Belvedere
+10;2;17;847;60201349;Hauptbahnhof
+10;2;18;848;60200145;Blechturmgasse
+10;2;20;849;60200689;Kliebergasse
+10;2;22;851;60200849;Matzleinsdorfer Platz
+10;2;23;427;60200267;Eichenstraße
+10;2;25;1716;60200844;Marx-Meidlinger-Straße
+10;2;27;1717;60200368;Flurschützstraße
+10;2;28;1718;60200103;Aßmayergasse
+10;2;29;471;60200865;Dörfelstraße
+11;1;0;508;60200188;Burggasse-Stadthalle
+11;1;2;462;60201413;Urban-Loritz-Platz
+11;1;3;370;60201468;Westbahnhof
+12;1;0;370;60201468;Westbahnhof
+12;1;2;482;60200833;Mariahilfer Gürtel
+12;1;3;396;60200436;Gumpendorfer Straße
+12;1;4;397;60200827;Margaretengürtel
+12;1;5;398;60200077;Arbeitergasse, Gürtel
+12;1;7;399;60200267;Eichenstraße
+12;1;9;400;60200849;Matzleinsdorfer Platz
+12;1;11;831;60200689;Kliebergasse
+12;1;12;832;60200145;Blechturmgasse
+12;1;13;833;60201349;Hauptbahnhof
+12;1;15;303;60201346;Quartier Belvedere
+12;1;16;304;60200300;Fasangasse
+12;1;17;834;60200400;Heinrich-Drimmel-Platz
+12;1;18;835;60201486;Wildgansplatz
+12;1;20;293;60201425;St. Marx
+12;1;21;2619;60201148;Viehmarktgasse
+12;1;22;836;60200115;Baumgasse
+12;1;23;837;60201199;Schlachthausgasse
+12;1;25;3602;60200821;Ludwig-Koeßler-Platz
+12;1;26;3603;60201568;Wasserwiese
+12;1;27;2632;60201296;Stadionbad
+12;1;28;3604;60201583;Ernst-Happel-Stadion
+12;1;29;2420;60201894;Stadion
+12;1;30;3605;60202502;Stadion U, Handelskai
+13;1;0;508;60200188;Burggasse-Stadthalle
+13;1;2;462;60201413;Urban-Loritz-Platz
+13;1;3;464;60201468;Westbahnhof
+13;1;5;482;60200833;Mariahilfer Gürtel
+13;1;6;396;60200436;Gumpendorfer Straße
+13;1;7;397;60200827;Margaretengürtel
+13;1;8;398;60200077;Arbeitergasse, Gürtel
+13;1;10;399;60200267;Eichenstraße
+13;1;12;400;60200849;Matzleinsdorfer Platz
+13;1;14;401;60201060;Knöllgasse
+13;1;15;407;60201598;Bernhardtstalgasse
+13;1;16;402;60200914;Neilreichgasse
+13;1;18;403;60201058;Quellenplatz
+13;1;20;300;60200136;Laxenburger Straße, Gudrunstraße
+13;1;21;301;60200211;Columbusplatz
+13;1;22;302;60201349;Hauptbahnhof
+13;1;24;303;60201346;Quartier Belvedere
+13;1;25;304;60200300;Fasangasse
+13;1;26;834;60200400;Heinrich-Drimmel-Platz
+13;1;27;835;60201486;Wildgansplatz
+13;1;29;293;60201425;St. Marx
+13;1;30;2619;60201148;Viehmarktgasse
+13;1;31;836;60200115;Baumgasse
+13;1;32;837;60201199;Schlachthausgasse
+13;1;34;3602;60200821;Ludwig-Koeßler-Platz
+13;1;35;3603;60201568;Wasserwiese
+13;1;36;2632;60201296;Stadionbad
+13;1;37;3604;60201583;Ernst-Happel-Stadion
+13;1;38;2420;60201894;Stadion
+13;1;39;3605;60202502;Stadion U, Handelskai
+14;2;0;3605;60202502;Stadion U, Handelskai
+14;2;1;3606;60201978;Dr.-Natterer-Gasse
+14;2;2;2422;60201894;Stadion
+14;2;3;3607;60201583;Ernst-Happel-Stadion
+14;2;4;2750;60201296;Stadionbad
+14;2;5;3608;60201568;Wasserwiese
+14;2;6;3609;60200821;Ludwig-Koeßler-Platz
+14;2;7;3568;60201199;Schlachthausgasse
+14;2;8;843;60200115;Baumgasse
+14;2;9;2620;60201148;Viehmarktgasse
+14;2;10;284;60201425;St. Marx
+14;2;12;844;60201486;Wildgansplatz
+14;2;13;845;60200400;Heinrich-Drimmel-Platz
+14;2;14;846;60200300;Fasangasse
+14;2;15;339;60201346;Quartier Belvedere
+14;2;17;340;60201349;Hauptbahnhof
+14;2;18;341;60200211;Columbusplatz
+14;2;19;342;60200136;Laxenburger Straße, Gudrunstraße
+14;2;20;343;60201058;Quellenplatz
+14;2;21;424;60200914;Neilreichgasse
+14;2;22;411;60201598;Bernhardtstalgasse
+14;2;24;425;60201060;Knöllgasse
+14;2;26;426;60200849;Matzleinsdorfer Platz
+14;2;27;427;60200267;Eichenstraße
+14;2;29;428;60200077;Arbeitergasse, Gürtel
+14;2;30;429;60200827;Margaretengürtel
+14;2;31;430;60200436;Gumpendorfer Straße
+14;2;32;481;60200833;Mariahilfer Gürtel
+14;2;34;483;60201468;Westbahnhof
+14;2;35;485;60201413;Urban-Loritz-Platz
+14;2;36;460;60200188;Burggasse-Stadthalle
+15;1;0;508;60200188;Burggasse-Stadthalle
+15;1;2;462;60201413;Urban-Loritz-Platz
+15;1;3;464;60201468;Westbahnhof
+15;1;5;482;60200833;Mariahilfer Gürtel
+15;1;6;396;60200436;Gumpendorfer Straße
+15;1;7;397;60200827;Margaretengürtel
+15;1;8;398;60200077;Arbeitergasse, Gürtel
+15;1;10;399;60200267;Eichenstraße
+15;1;12;400;60200849;Matzleinsdorfer Platz
+15;1;14;401;60201060;Knöllgasse
+15;1;15;407;60201598;Bernhardtstalgasse
+15;1;16;402;60200914;Neilreichgasse
+15;1;18;403;60201058;Quellenplatz
+15;1;20;300;60200136;Laxenburger Straße, Gudrunstraße
+15;1;21;301;60200211;Columbusplatz
+15;1;22;302;60201349;Hauptbahnhof
+15;1;24;303;60201346;Quartier Belvedere
+15;1;25;109;60201346;Quartier Belvedere
+15;1;26;7526;60201346;Quartier Belvedere
+16;2;0;3605;60202502;Stadion U, Handelskai
+16;2;1;3606;60201978;Dr.-Natterer-Gasse
+16;2;2;2422;60201894;Stadion
+16;2;3;3607;60201583;Ernst-Happel-Stadion
+16;2;4;2750;60201296;Stadionbad
+16;2;5;3608;60201568;Wasserwiese
+16;2;6;3609;60200821;Ludwig-Koeßler-Platz
+16;2;7;3568;60201199;Schlachthausgasse
+16;2;8;843;60200115;Baumgasse
+16;2;9;2620;60201148;Viehmarktgasse
+16;2;10;284;60201425;St. Marx
+16;2;12;844;60201486;Wildgansplatz
+16;2;13;845;60200400;Heinrich-Drimmel-Platz
+16;2;14;846;60200300;Fasangasse
+16;2;15;339;60201346;Quartier Belvedere
+16;2;17;847;60201349;Hauptbahnhof
+16;2;18;848;60200145;Blechturmgasse
+16;2;20;849;60200689;Kliebergasse
+16;2;22;851;60200849;Matzleinsdorfer Platz
+16;2;23;427;60200267;Eichenstraße
+16;2;25;428;60200077;Arbeitergasse, Gürtel
+16;2;26;429;60200827;Margaretengürtel
+16;2;27;430;60200436;Gumpendorfer Straße
+16;2;28;481;60200833;Mariahilfer Gürtel
+16;2;30;483;60201468;Westbahnhof
+16;2;31;1477;60201413;Urban-Loritz-Platz
+16;2;32;1550;60201413;Urban-Loritz-Platz
+17;1;0;508;60200188;Burggasse-Stadthalle
+17;1;2;462;60201413;Urban-Loritz-Platz
+17;1;3;464;60201468;Westbahnhof
+17;1;5;482;60200833;Mariahilfer Gürtel
+17;1;6;396;60200436;Gumpendorfer Straße
+17;1;7;397;60200827;Margaretengürtel
+17;1;8;398;60200077;Arbeitergasse, Gürtel
+17;1;10;399;60200267;Eichenstraße
+17;1;12;400;60200849;Matzleinsdorfer Platz
+17;1;14;401;60201060;Knöllgasse
+17;1;15;407;60201598;Bernhardtstalgasse
+17;1;16;402;60200914;Neilreichgasse
+17;1;18;403;60201058;Quellenplatz
+17;1;19;3715;60201095;Reumannplatz
+17;1;20;2243;60201095;Reumannplatz
+18;1;0;1550;60201413;Urban-Loritz-Platz
+18;1;2;1445;60201413;Urban-Loritz-Platz
+18;1;3;464;60201468;Westbahnhof
+18;1;5;482;60200833;Mariahilfer Gürtel
+18;1;6;396;60200436;Gumpendorfer Straße
+18;1;7;397;60200827;Margaretengürtel
+18;1;8;398;60200077;Arbeitergasse, Gürtel
+18;1;10;399;60200267;Eichenstraße
+18;1;12;400;60200849;Matzleinsdorfer Platz
+18;1;14;831;60200689;Kliebergasse
+18;1;15;832;60200145;Blechturmgasse
+18;1;16;833;60201349;Hauptbahnhof
+18;1;18;303;60201346;Quartier Belvedere
+18;1;19;109;60201346;Quartier Belvedere
+18;1;20;7526;60201346;Quartier Belvedere
+19;1;0;508;60200188;Burggasse-Stadthalle
+19;1;2;462;60201413;Urban-Loritz-Platz
+19;1;3;370;60201468;Westbahnhof
+19;1;5;482;60200833;Mariahilfer Gürtel
+19;1;6;396;60200436;Gumpendorfer Straße
+19;1;7;397;60200827;Margaretengürtel
+19;1;8;398;60200077;Arbeitergasse, Gürtel
+19;1;10;399;60200267;Eichenstraße
+19;1;12;400;60200849;Matzleinsdorfer Platz
+19;1;14;831;60200689;Kliebergasse
+19;1;15;832;60200145;Blechturmgasse
+19;1;16;833;60201349;Hauptbahnhof
+19;1;18;303;60201346;Quartier Belvedere
+19;1;19;304;60200300;Fasangasse
+19;1;20;834;60200400;Heinrich-Drimmel-Platz
+19;1;21;835;60201486;Wildgansplatz
+19;1;23;293;60201425;St. Marx
+19;1;24;2619;60201148;Viehmarktgasse
+19;1;25;836;60200115;Baumgasse
+19;1;26;837;60201199;Schlachthausgasse
+19;1;28;3602;60200821;Ludwig-Koeßler-Platz
+19;1;29;3603;60201568;Wasserwiese
+19;1;30;2632;60201296;Stadionbad
+19;1;31;3604;60201583;Ernst-Happel-Stadion
+19;1;32;2420;60201894;Stadion
+19;1;33;3605;60202502;Stadion U, Handelskai
+20;1;7;7526;60201346;Quartier Belvedere
+21;2;0;7526;60201346;Quartier Belvedere
+22;1;6;837;60201199;Schlachthausgasse
+22;1;8;3602;60200821;Ludwig-Koeßler-Platz
+22;1;9;3603;60201568;Wasserwiese
+22;1;10;2632;60201296;Stadionbad
+22;1;11;3604;60201583;Ernst-Happel-Stadion
+22;1;12;2420;60201894;Stadion
+22;1;13;3605;60202502;Stadion U, Handelskai
+23;2;0;837;60201199;Schlachthausgasse
+24;2;0;3605;60202502;Stadion U, Handelskai
+24;2;1;3606;60201978;Dr.-Natterer-Gasse
+24;2;2;2422;60201894;Stadion
+24;2;3;3607;60201583;Ernst-Happel-Stadion
+24;2;4;2750;60201296;Stadionbad
+24;2;5;3608;60201568;Wasserwiese
+24;2;6;3609;60200821;Ludwig-Koeßler-Platz
+24;2;7;3568;60201199;Schlachthausgasse
+24;2;8;843;60200115;Baumgasse
+24;2;9;2620;60201148;Viehmarktgasse
+24;2;10;284;60201425;St. Marx
+24;2;12;844;60201486;Wildgansplatz
+24;2;13;845;60200400;Heinrich-Drimmel-Platz
+24;2;14;846;60200300;Fasangasse
+24;2;15;339;60201346;Quartier Belvedere
+24;2;17;847;60201349;Hauptbahnhof
+24;2;18;848;60200145;Blechturmgasse
+24;2;20;849;60200689;Kliebergasse
+24;2;22;851;60200849;Matzleinsdorfer Platz
+24;2;23;427;60200267;Eichenstraße
+24;2;25;1716;60200844;Marx-Meidlinger-Straße
+24;2;27;1717;60200368;Flurschützstraße
+24;2;28;1718;60200103;Aßmayergasse
+24;2;29;471;60200865;Dörfelstraße
+24;2;30;475;60200895;Murlingengasse
+25;1;0;508;60200188;Burggasse-Stadthalle
+25;1;2;462;60201413;Urban-Loritz-Platz
+25;1;3;464;60201468;Westbahnhof
+25;1;5;482;60200833;Mariahilfer Gürtel
+25;1;6;396;60200436;Gumpendorfer Straße
+25;1;7;397;60200827;Margaretengürtel
+25;1;8;398;60200077;Arbeitergasse, Gürtel
+25;1;10;1716;60200844;Marx-Meidlinger-Straße
+25;1;12;1717;60200368;Flurschützstraße
+25;1;13;1718;60200103;Aßmayergasse
+25;1;14;471;60200865;Dörfelstraße
+25;1;15;475;60200895;Murlingengasse
+26;1;0;508;60200188;Burggasse-Stadthalle
+26;1;2;462;60201413;Urban-Loritz-Platz
+26;1;3;464;60201468;Westbahnhof
+26;1;5;482;60200833;Mariahilfer Gürtel
+26;1;6;396;60200436;Gumpendorfer Straße
+26;1;7;397;60200827;Margaretengürtel
+26;1;8;398;60200077;Arbeitergasse, Gürtel
+26;1;10;399;60200267;Eichenstraße
+26;1;12;400;60200849;Matzleinsdorfer Platz
+26;1;14;831;60200689;Kliebergasse
+26;1;15;832;60200145;Blechturmgasse
+26;1;16;833;60201349;Hauptbahnhof
+26;1;18;303;60201346;Quartier Belvedere
+26;1;19;304;60200300;Fasangasse
+26;1;20;834;60200400;Heinrich-Drimmel-Platz
+26;1;21;835;60201486;Wildgansplatz
+26;1;23;293;60201425;St. Marx
+27;1;0;6409;60202500;Leebgasse, Siccardsburgg.
+27;1;2;300;60200136;Laxenburger Straße, Gudrunstraße
+27;1;3;301;60200211;Columbusplatz
+27;1;4;302;60201349;Hauptbahnhof
+27;1;6;303;60201346;Quartier Belvedere
+27;1;7;304;60200300;Fasangasse
+27;1;8;834;60200400;Heinrich-Drimmel-Platz
+27;1;9;835;60201486;Wildgansplatz
+27;1;11;293;60201425;St. Marx
+27;1;12;2619;60201148;Viehmarktgasse
+27;1;13;836;60200115;Baumgasse
+27;1;14;837;60201199;Schlachthausgasse
+27;1;16;3602;60200821;Ludwig-Koeßler-Platz
+27;1;17;3603;60201568;Wasserwiese
+27;1;18;2632;60201296;Stadionbad
+27;1;19;3604;60201583;Ernst-Happel-Stadion
+27;1;20;2420;60201894;Stadion
+27;1;21;3605;60202502;Stadion U, Handelskai
+28;1;0;508;60200188;Burggasse-Stadthalle
+28;1;2;462;60201413;Urban-Loritz-Platz
+28;1;3;464;60201468;Westbahnhof
+28;1;5;482;60200833;Mariahilfer Gürtel
+28;1;6;396;60200436;Gumpendorfer Straße
+28;1;7;397;60200827;Margaretengürtel
+28;1;8;398;60200077;Arbeitergasse, Gürtel
+28;1;10;1716;60200844;Marx-Meidlinger-Straße
+28;1;12;1717;60200368;Flurschützstraße
+28;1;13;1718;60200103;Aßmayergasse
+28;1;14;471;60200865;Dörfelstraße
+29;1;0;6409;60202500;Leebgasse, Siccardsburgg.
+29;1;2;300;60200136;Laxenburger Straße, Gudrunstraße
+29;1;3;301;60200211;Columbusplatz
+29;1;4;302;60201349;Hauptbahnhof
+29;1;6;303;60201346;Quartier Belvedere
+29;1;7;109;60201346;Quartier Belvedere
+29;1;8;7526;60201346;Quartier Belvedere
+30;1;0;6409;60202500;Leebgasse, Siccardsburgg.
+30;1;2;300;60200136;Laxenburger Straße, Gudrunstraße
+30;1;3;301;60200211;Columbusplatz
+30;1;4;302;60201349;Hauptbahnhof
+30;1;6;303;60201346;Quartier Belvedere
+30;1;7;304;60200300;Fasangasse
+30;1;8;834;60200400;Heinrich-Drimmel-Platz
+30;1;9;835;60201486;Wildgansplatz
+30;1;11;293;60201425;St. Marx
+30;1;12;2016;60201425;St. Marx
+30;1;13;7556;60200763;St. Marx, Leberstraße
+31;2;0;3605;60202502;Stadion U, Handelskai
+31;2;1;3606;60201978;Dr.-Natterer-Gasse
+31;2;2;2422;60201894;Stadion
+31;2;3;3607;60201583;Ernst-Happel-Stadion
+31;2;4;2750;60201296;Stadionbad
+31;2;5;3608;60201568;Wasserwiese
+31;2;6;3609;60200821;Ludwig-Koeßler-Platz
+31;2;7;3568;60201199;Schlachthausgasse
+31;2;8;843;60200115;Baumgasse
+31;2;9;2620;60201148;Viehmarktgasse
+31;2;10;284;60201425;St. Marx
+31;2;12;844;60201486;Wildgansplatz
+31;2;13;845;60200400;Heinrich-Drimmel-Platz
+31;2;14;846;60200300;Fasangasse
+31;2;15;339;60201346;Quartier Belvedere
+31;2;17;847;60201349;Hauptbahnhof
+31;2;18;848;60200145;Blechturmgasse
+31;2;20;849;60200689;Kliebergasse
+31;2;22;851;60200849;Matzleinsdorfer Platz
+31;2;24;401;60201060;Knöllgasse
+31;2;25;407;60201598;Bernhardtstalgasse
+31;2;26;402;60200914;Neilreichgasse
+31;2;28;403;60201058;Quellenplatz
+31;2;29;3715;60201095;Reumannplatz
+31;2;30;2243;60201095;Reumannplatz
+32;2;0;1559;60200067;Rudolfsheim, Anschützgasse
+32;2;2;1560;60201132;Rustengasse
+32;2;3;1561;60200712;Geibelgasse
+32;2;4;1562;60201306;Staglgasse
+32;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+32;2;6;483;60201468;Westbahnhof
+32;2;7;370;60201468;Westbahnhof
+33;2;0;7008;60200067;Rudolfsheim, Anschützgasse
+33;2;2;1560;60201132;Rustengasse
+33;2;3;1561;60200712;Geibelgasse
+33;2;4;1562;60201306;Staglgasse
+33;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+33;2;6;483;60201468;Westbahnhof
+33;2;7;370;60201468;Westbahnhof
+34;1;0;508;60200188;Burggasse-Stadthalle
+34;1;2;462;60201413;Urban-Loritz-Platz
+34;1;3;370;60201468;Westbahnhof
+34;1;5;482;60200833;Mariahilfer Gürtel
+34;1;6;396;60200436;Gumpendorfer Straße
+34;1;7;397;60200827;Margaretengürtel
+34;1;8;398;60200077;Arbeitergasse, Gürtel
+34;1;10;1716;60200844;Marx-Meidlinger-Straße
+34;1;12;1717;60200368;Flurschützstraße
+34;1;13;1718;60200103;Aßmayergasse
+34;1;14;471;60200865;Dörfelstraße
+35;2;0;471;60200865;Dörfelstraße
+35;2;2;1748;60200103;Aßmayergasse
+35;2;3;1749;60200368;Flurschützstraße
+35;2;4;1750;60200844;Marx-Meidlinger-Straße
+35;2;6;428;60200077;Arbeitergasse, Gürtel
+35;2;7;429;60200827;Margaretengürtel
+35;2;8;430;60200436;Gumpendorfer Straße
+35;2;9;481;60200833;Mariahilfer Gürtel
+35;2;11;483;60201468;Westbahnhof
+35;2;12;370;60201468;Westbahnhof
+36;1;0;7008;60200067;Rudolfsheim, Anschützgasse
+36;1;2;1536;60201493;Winckelmannstraße
+36;1;3;1537;60201005;Penzinger Straße
+36;1;4;578;60201158;Linzer Straße
+36;1;5;579;60201084;Reinlgasse
+36;1;7;1538;60200302;Diesterweggasse
+36;1;8;1539;60200055;Ameisgasse
+36;1;9;1540;60200819;Linzer Straße, Lützowgasse
+36;1;10;1541;60200442;Gusenleithnergasse
+36;1;11;1542;60201517;Zehetnergasse
+36;1;12;1543;60200434;Gruschaplatz
+36;1;13;1544;60200113;Linzer Straße, Hochsatzengasse
+36;1;14;1545;60200358;Baumgarten
+36;1;16;1465;60200358;Baumgarten
+36;1;18;1466;60200534;Hochsatzengasse
+36;1;19;1467;60201438;Waidhausenstraße
+36;1;21;1468;60201014;Seckendorfstraße
+36;1;22;1469;60200472;Lützowgasse
+36;1;23;1470;60200780;Leyserstraße
+36;1;24;1471;60200166;Breitensee
+36;1;25;1472;60201035;Hütteldorfer Straße
+36;1;27;1473;60200606;Johnstraße
+36;1;28;1474;60200556;Huglgasse
+36;1;30;1475;60201200;Schweglerstraße
+36;1;31;1476;60200458;Beingasse
+36;1;33;535;60201413;Urban-Loritz-Platz
+36;1;34;464;60201468;Westbahnhof
+36;1;36;482;60200833;Mariahilfer Gürtel
+36;1;37;396;60200436;Gumpendorfer Straße
+36;1;38;397;60200827;Margaretengürtel
+36;1;39;398;60200077;Arbeitergasse, Gürtel
+36;1;41;399;60200267;Eichenstraße
+36;1;43;400;60200849;Matzleinsdorfer Platz
+36;1;45;831;60200689;Kliebergasse
+36;1;46;832;60200145;Blechturmgasse
+36;1;47;833;60201349;Hauptbahnhof
+36;1;49;303;60201346;Quartier Belvedere
+36;1;50;304;60200300;Fasangasse
+36;1;51;834;60200400;Heinrich-Drimmel-Platz
+36;1;52;835;60201486;Wildgansplatz
+36;1;54;293;60201425;St. Marx
+36;1;55;2619;60201148;Viehmarktgasse
+36;1;56;836;60200115;Baumgasse
+36;1;57;837;60201199;Schlachthausgasse
+36;1;59;3602;60200821;Ludwig-Koeßler-Platz
+36;1;60;3603;60201568;Wasserwiese
+36;1;61;2632;60201296;Stadionbad
+36;1;62;3604;60201583;Ernst-Happel-Stadion
+36;1;63;2420;60201894;Stadion
+36;1;64;3605;60202502;Stadion U, Handelskai
+37;2;0;3605;60202502;Stadion U, Handelskai
+37;2;1;3606;60201978;Dr.-Natterer-Gasse
+37;2;2;2422;60201894;Stadion
+37;2;3;3607;60201583;Ernst-Happel-Stadion
+37;2;4;2750;60201296;Stadionbad
+37;2;5;3608;60201568;Wasserwiese
+37;2;6;3609;60200821;Ludwig-Koeßler-Platz
+37;2;7;3568;60201199;Schlachthausgasse
+37;2;8;843;60200115;Baumgasse
+37;2;9;2620;60201148;Viehmarktgasse
+37;2;10;284;60201425;St. Marx
+37;2;12;844;60201486;Wildgansplatz
+37;2;13;845;60200400;Heinrich-Drimmel-Platz
+37;2;14;846;60200300;Fasangasse
+37;2;15;339;60201346;Quartier Belvedere
+37;2;17;847;60201349;Hauptbahnhof
+37;2;18;848;60200145;Blechturmgasse
+37;2;20;849;60200689;Kliebergasse
+37;2;22;851;60200849;Matzleinsdorfer Platz
+37;2;23;427;60200267;Eichenstraße
+37;2;25;428;60200077;Arbeitergasse, Gürtel
+37;2;26;429;60200827;Margaretengürtel
+37;2;27;430;60200436;Gumpendorfer Straße
+37;2;28;481;60200833;Mariahilfer Gürtel
+37;2;30;483;60201468;Westbahnhof
+37;2;31;541;60201413;Urban-Loritz-Platz
+37;2;33;1446;60200458;Beingasse
+37;2;34;1447;60201200;Schweglerstraße
+37;2;35;1448;60200556;Huglgasse
+37;2;36;1449;60200606;Johnstraße
+37;2;37;1450;60201035;Hütteldorfer Straße
+37;2;38;1452;60200166;Breitensee
+37;2;40;1453;60200780;Leyserstraße
+37;2;41;1454;60200472;Lützowgasse
+37;2;42;1455;60201014;Seckendorfstraße
+37;2;44;1456;60201438;Waidhausenstraße
+37;2;45;1457;60200534;Hochsatzengasse
+37;2;46;1458;60200358;Baumgarten
+37;2;48;1465;60200358;Baumgarten
+37;2;50;1551;60200113;Linzer Straße, Hochsatzengasse
+37;2;51;1552;60200434;Gruschaplatz
+37;2;52;1553;60201517;Zehetnergasse
+37;2;53;1554;60200442;Gusenleithnergasse
+37;2;54;1555;60200819;Linzer Straße, Lützowgasse
+37;2;55;1556;60200055;Ameisgasse
+37;2;56;1557;60200302;Diesterweggasse
+37;2;57;1558;60201084;Reinlgasse
+37;2;58;571;60201158;Linzer Straße
+38;2;0;3605;60202502;Stadion U, Handelskai
+38;2;1;3606;60201978;Dr.-Natterer-Gasse
+38;2;2;2422;60201894;Stadion
+38;2;3;3607;60201583;Ernst-Happel-Stadion
+38;2;4;2750;60201296;Stadionbad
+38;2;5;3608;60201568;Wasserwiese
+38;2;6;3609;60200821;Ludwig-Koeßler-Platz
+38;2;7;3568;60201199;Schlachthausgasse
+38;2;8;843;60200115;Baumgasse
+38;2;9;2620;60201148;Viehmarktgasse
+38;2;10;284;60201425;St. Marx
+38;2;12;844;60201486;Wildgansplatz
+38;2;13;845;60200400;Heinrich-Drimmel-Platz
+38;2;14;846;60200300;Fasangasse
+38;2;15;339;60201346;Quartier Belvedere
+38;2;17;340;60201349;Hauptbahnhof
+38;2;19;341;60200211;Columbusplatz
+38;2;20;342;60200136;Laxenburger Straße, Gudrunstraße
+38;2;21;343;60201058;Quellenplatz
+38;2;22;3715;60201095;Reumannplatz
+38;2;23;2243;60201095;Reumannplatz
+39;1;0;370;60201468;Westbahnhof
+39;1;2;482;60200833;Mariahilfer Gürtel
+39;1;3;396;60200436;Gumpendorfer Straße
+39;1;4;397;60200827;Margaretengürtel
+39;1;5;398;60200077;Arbeitergasse, Gürtel
+39;1;7;399;60200267;Eichenstraße
+39;1;9;400;60200849;Matzleinsdorfer Platz
+39;1;11;401;60201060;Knöllgasse
+39;1;12;1875;60200225;Davidgasse
+39;1;13;1876;60201392;Knöllgasse, Troststraße
+39;1;14;1877;60201494;Windtenstraße
+39;1;15;1878;60201312;Stefan-Fadinger-Platz
+40;1;0;370;60201468;Westbahnhof
+40;1;2;482;60200833;Mariahilfer Gürtel
+40;1;3;396;60200436;Gumpendorfer Straße
+40;1;4;397;60200827;Margaretengürtel
+40;1;5;398;60200077;Arbeitergasse, Gürtel
+40;1;7;399;60200267;Eichenstraße
+40;1;9;400;60200849;Matzleinsdorfer Platz
+40;1;11;831;60200689;Kliebergasse
+40;1;12;832;60200145;Blechturmgasse
+40;1;13;833;60201349;Hauptbahnhof
+40;1;15;303;60201346;Quartier Belvedere
+40;1;16;109;60201346;Quartier Belvedere
+40;1;17;7526;60201346;Quartier Belvedere
+41;1;0;370;60201468;Westbahnhof
+41;1;2;482;60200833;Mariahilfer Gürtel
+41;1;3;396;60200436;Gumpendorfer Straße
+41;1;4;397;60200827;Margaretengürtel
+41;1;5;398;60200077;Arbeitergasse, Gürtel
+41;1;7;399;60200267;Eichenstraße
+41;1;9;400;60200849;Matzleinsdorfer Platz
+41;1;11;831;60200689;Kliebergasse
+41;1;12;832;60200145;Blechturmgasse
+41;1;13;833;60201349;Hauptbahnhof
+41;1;15;303;60201346;Quartier Belvedere
+41;1;16;304;60200300;Fasangasse
+41;1;17;834;60200400;Heinrich-Drimmel-Platz
+41;1;18;835;60201486;Wildgansplatz
+41;1;20;293;60201425;St. Marx
+42;2;0;1559;60200067;Rudolfsheim, Anschützgasse
+42;2;2;1560;60201132;Rustengasse
+42;2;3;1561;60200712;Geibelgasse
+42;2;4;1562;60201306;Staglgasse
+42;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+42;2;6;483;60201468;Westbahnhof
+42;2;7;485;60201413;Urban-Loritz-Platz
+42;2;8;460;60200188;Burggasse-Stadthalle
+43;2;0;1559;60200067;Rudolfsheim, Anschützgasse
+43;2;2;1560;60201132;Rustengasse
+43;2;3;1561;60200712;Geibelgasse
+43;2;4;1562;60201306;Staglgasse
+43;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+43;2;6;483;60201468;Westbahnhof
+43;2;7;1477;60201413;Urban-Loritz-Platz
+43;2;8;1550;60201413;Urban-Loritz-Platz
+44;2;0;508;60200188;Burggasse-Stadthalle
+44;2;2;462;60201413;Urban-Loritz-Platz
+44;2;3;464;60201468;Westbahnhof
+44;2;5;482;60200833;Mariahilfer Gürtel
+44;2;6;396;60200436;Gumpendorfer Straße
+44;2;7;397;60200827;Margaretengürtel
+44;2;8;398;60200077;Arbeitergasse, Gürtel
+44;2;10;399;60200267;Eichenstraße
+44;2;12;400;60200849;Matzleinsdorfer Platz
+44;2;14;831;60200689;Kliebergasse
+44;2;15;832;60200145;Blechturmgasse
+44;2;16;833;60201349;Hauptbahnhof
+44;2;18;303;60201346;Quartier Belvedere
+44;2;19;109;60201346;Quartier Belvedere
+44;2;20;58;60200905;Hauptbahnhof Ost
+44;2;21;71;60201016;Alfred-Adler-Straße
+44;2;22;3438;60201912;Hlawkagasse
+44;2;23;3433;60201910;Absberggasse
+44;2;24;3431;60201910;Absberggasse
+45;2;0;3605;60202502;Stadion U, Handelskai
+45;2;1;3606;60201978;Dr.-Natterer-Gasse
+45;2;2;2422;60201894;Stadion
+45;2;3;3607;60201583;Ernst-Happel-Stadion
+45;2;4;2750;60201296;Stadionbad
+45;2;5;3608;60201568;Wasserwiese
+45;2;6;3609;60200821;Ludwig-Koeßler-Platz
+45;2;7;3568;60201199;Schlachthausgasse
+45;2;8;843;60200115;Baumgasse
+45;2;9;2620;60201148;Viehmarktgasse
+45;2;10;284;60201425;St. Marx
+45;2;12;844;60201486;Wildgansplatz
+45;2;13;845;60200400;Heinrich-Drimmel-Platz
+45;2;14;846;60200300;Fasangasse
+45;2;15;109;60201346;Quartier Belvedere
+45;2;16;58;60200905;Hauptbahnhof Ost
+45;2;17;71;60201016;Alfred-Adler-Straße
+45;2;18;3438;60201912;Hlawkagasse
+45;2;19;3433;60201910;Absberggasse
+45;2;20;3431;60201910;Absberggasse
+46;2;0;3605;60202502;Stadion U, Handelskai
+46;2;1;3606;60201978;Dr.-Natterer-Gasse
+46;2;2;2422;60201894;Stadion
+46;2;3;3607;60201583;Ernst-Happel-Stadion
+46;2;4;2750;60201296;Stadionbad
+46;2;5;3608;60201568;Wasserwiese
+46;2;6;3609;60200821;Ludwig-Koeßler-Platz
+46;2;7;3568;60201199;Schlachthausgasse
+46;2;8;843;60200115;Baumgasse
+46;2;9;2620;60201148;Viehmarktgasse
+46;2;10;284;60201425;St. Marx
+46;2;12;844;60201486;Wildgansplatz
+46;2;13;845;60200400;Heinrich-Drimmel-Platz
+46;2;14;846;60200300;Fasangasse
+46;2;15;109;60201346;Quartier Belvedere
+46;2;16;58;60200905;Hauptbahnhof Ost
+46;2;17;71;60201016;Alfred-Adler-Straße
+46;2;18;3438;60201912;Hlawkagasse
+46;2;19;3433;60201910;Absberggasse
+46;2;20;420;60200001;Schrankenberggasse
+46;2;21;421;60200384;Gellertplatz
+46;2;22;422;60201095;Reumannplatz
+46;2;24;423;60201058;Quellenplatz
+46;2;25;424;60200914;Neilreichgasse
+46;2;26;411;60201598;Bernhardtstalgasse
+46;2;28;425;60201060;Knöllgasse
+46;2;30;426;60200849;Matzleinsdorfer Platz
+46;2;31;427;60200267;Eichenstraße
+46;2;33;428;60200077;Arbeitergasse, Gürtel
+46;2;34;429;60200827;Margaretengürtel
+46;2;35;430;60200436;Gumpendorfer Straße
+46;2;36;481;60200833;Mariahilfer Gürtel
+46;2;38;483;60201468;Westbahnhof
+46;2;39;485;60201413;Urban-Loritz-Platz
+46;2;40;460;60200188;Burggasse-Stadthalle
+47;1;0;508;60200188;Burggasse-Stadthalle
+47;1;2;462;60201413;Urban-Loritz-Platz
+47;1;3;464;60201468;Westbahnhof
+47;1;5;482;60200833;Mariahilfer Gürtel
+47;1;6;396;60200436;Gumpendorfer Straße
+47;1;7;397;60200827;Margaretengürtel
+47;1;8;398;60200077;Arbeitergasse, Gürtel
+47;1;10;399;60200267;Eichenstraße
+47;1;12;400;60200849;Matzleinsdorfer Platz
+47;1;14;831;60200689;Kliebergasse
+47;1;15;832;60200145;Blechturmgasse
+47;1;16;833;60201349;Hauptbahnhof
+47;1;18;303;60201346;Quartier Belvedere
+47;1;19;304;60200300;Fasangasse
+47;1;20;305;60200736;Kölblgasse
+47;1;22;306;60201091;Rennweg
+47;1;23;307;60200929;Ungargasse, Neulinggasse
+47;1;24;308;60201218;Sechskrügelgasse
+47;1;25;161;60200743;Mitte-Landstraße
+47;1;26;162;60200845;Marxergasse
+47;1;27;4730;60201900;Matthäusgasse
+48;2;0;4730;60201900;Matthäusgasse
+48;2;2;174;60200527;Hintere Zollamtsstraße
+48;2;4;175;60200845;Marxergasse
+48;2;5;176;60200743;Mitte-Landstraße
+48;2;6;334;60201218;Sechskrügelgasse
+48;2;7;335;60200929;Ungargasse, Neulinggasse
+48;2;8;336;60201091;Rennweg
+48;2;9;337;60200736;Kölblgasse
+48;2;10;2645;60200300;Fasangasse
+48;2;11;339;60201346;Quartier Belvedere
+48;2;13;340;60201349;Hauptbahnhof
+48;2;14;341;60200211;Columbusplatz
+48;2;15;342;60200136;Laxenburger Straße, Gudrunstraße
+49;1;0;508;60200188;Burggasse-Stadthalle
+49;1;2;462;60201413;Urban-Loritz-Platz
+49;1;3;464;60201468;Westbahnhof
+49;1;5;482;60200833;Mariahilfer Gürtel
+49;1;6;396;60200436;Gumpendorfer Straße
+49;1;7;397;60200827;Margaretengürtel
+49;1;8;398;60200077;Arbeitergasse, Gürtel
+49;1;10;399;60200267;Eichenstraße
+49;1;12;400;60200849;Matzleinsdorfer Platz
+49;1;14;831;60200689;Kliebergasse
+49;1;15;832;60200145;Blechturmgasse
+49;1;16;833;60201349;Hauptbahnhof
+49;1;18;303;60201346;Quartier Belvedere
+49;1;19;304;60200300;Fasangasse
+49;1;20;834;60200400;Heinrich-Drimmel-Platz
+49;1;21;835;60201486;Wildgansplatz
+49;1;23;293;60201425;St. Marx
+49;1;24;2619;60201148;Viehmarktgasse
+49;1;25;836;60200115;Baumgasse
+49;1;26;837;60201199;Schlachthausgasse
+50;2;0;3713;60202500;Leebgasse, Siccardsburgg.
+50;2;1;424;60200914;Neilreichgasse
+50;2;2;411;60201598;Bernhardtstalgasse
+50;2;4;425;60201060;Knöllgasse
+50;2;6;426;60200849;Matzleinsdorfer Platz
+50;2;7;427;60200267;Eichenstraße
+50;2;9;1716;60200844;Marx-Meidlinger-Straße
+50;2;11;1717;60200368;Flurschützstraße
+50;2;12;1718;60200103;Aßmayergasse
+50;2;13;471;60200865;Dörfelstraße
+51;2;0;7526;60201346;Quartier Belvedere
+51;2;2;339;60201346;Quartier Belvedere
+51;2;4;847;60201349;Hauptbahnhof
+51;2;5;848;60200145;Blechturmgasse
+51;2;7;849;60200689;Kliebergasse
+51;2;9;851;60200849;Matzleinsdorfer Platz
+51;2;10;427;60200267;Eichenstraße
+51;2;12;1716;60200844;Marx-Meidlinger-Straße
+51;2;14;1717;60200368;Flurschützstraße
+51;2;15;1718;60200103;Aßmayergasse
+51;2;16;471;60200865;Dörfelstraße
+52;2;0;3713;60202500;Leebgasse, Siccardsburgg.
+52;2;1;424;60200914;Neilreichgasse
+52;2;2;411;60201598;Bernhardtstalgasse
+52;2;4;425;60201060;Knöllgasse
+52;2;6;426;60200849;Matzleinsdorfer Platz
+52;2;7;427;60200267;Eichenstraße
+52;2;9;428;60200077;Arbeitergasse, Gürtel
+52;2;10;429;60200827;Margaretengürtel
+52;2;11;430;60200436;Gumpendorfer Straße
+52;2;12;481;60200833;Mariahilfer Gürtel
+52;2;14;483;60201468;Westbahnhof
+52;2;15;370;60201468;Westbahnhof
+53;1;0;471;60200865;Dörfelstraße
+53;1;2;1748;60200103;Aßmayergasse
+53;1;3;1749;60200368;Flurschützstraße
+53;1;4;1750;60200844;Marx-Meidlinger-Straße
+53;1;6;399;60200267;Eichenstraße
+53;1;8;400;60200849;Matzleinsdorfer Platz
+53;1;10;401;60201060;Knöllgasse
+53;1;11;407;60201598;Bernhardtstalgasse
+53;1;12;402;60200914;Neilreichgasse
+53;1;13;3712;60202500;Leebgasse, Siccardsburgg.
+54;1;0;471;60200865;Dörfelstraße
+54;1;2;1748;60200103;Aßmayergasse
+54;1;3;1749;60200368;Flurschützstraße
+54;1;4;1750;60200844;Marx-Meidlinger-Straße
+54;1;6;399;60200267;Eichenstraße
+54;1;8;400;60200849;Matzleinsdorfer Platz
+54;1;10;831;60200689;Kliebergasse
+54;1;11;832;60200145;Blechturmgasse
+54;1;12;833;60201349;Hauptbahnhof
+54;1;14;303;60201346;Quartier Belvedere
+54;1;15;109;60201346;Quartier Belvedere
+54;1;16;7526;60201346;Quartier Belvedere
+55;2;0;4730;60201900;Matthäusgasse
+55;2;2;174;60200527;Hintere Zollamtsstraße
+55;2;4;175;60200845;Marxergasse
+55;2;5;176;60200743;Mitte-Landstraße
+55;2;6;334;60201218;Sechskrügelgasse
+55;2;7;335;60200929;Ungargasse, Neulinggasse
+55;2;8;336;60201091;Rennweg
+55;2;9;337;60200736;Kölblgasse
+55;2;10;2645;60200300;Fasangasse
+55;2;11;109;60201346;Quartier Belvedere
+55;2;12;7526;60201346;Quartier Belvedere
+56;2;0;4730;60201900;Matthäusgasse
+56;2;2;174;60200527;Hintere Zollamtsstraße
+56;2;4;175;60200845;Marxergasse
+56;2;5;176;60200743;Mitte-Landstraße
+56;2;6;334;60201218;Sechskrügelgasse
+56;2;7;335;60200929;Ungargasse, Neulinggasse
+56;2;8;336;60201091;Rennweg
+56;2;9;337;60200736;Kölblgasse
+56;2;10;2645;60200300;Fasangasse
+56;2;11;339;60201346;Quartier Belvedere
+56;2;13;340;60201349;Hauptbahnhof
+56;2;14;341;60200211;Columbusplatz
+56;2;15;342;60200136;Laxenburger Straße, Gudrunstraße
+56;2;16;343;60201058;Quellenplatz
+56;2;17;424;60200914;Neilreichgasse
+56;2;18;411;60201598;Bernhardtstalgasse
+56;2;20;425;60201060;Knöllgasse
+56;2;22;426;60200849;Matzleinsdorfer Platz
+56;2;23;427;60200267;Eichenstraße
+56;2;25;428;60200077;Arbeitergasse, Gürtel
+56;2;26;429;60200827;Margaretengürtel
+56;2;27;430;60200436;Gumpendorfer Straße
+56;2;28;481;60200833;Mariahilfer Gürtel
+56;2;30;483;60201468;Westbahnhof
+56;2;31;485;60201413;Urban-Loritz-Platz
+56;2;32;460;60200188;Burggasse-Stadthalle
+57;1;0;4730;60201900;Matthäusgasse
+57;1;2;174;60200527;Hintere Zollamtsstraße
+57;1;4;175;60200845;Marxergasse
+57;1;5;176;60200743;Mitte-Landstraße
+57;1;6;334;60201218;Sechskrügelgasse
+57;1;7;335;60200929;Ungargasse, Neulinggasse
+57;1;8;336;60201091;Rennweg
+57;1;9;337;60200736;Kölblgasse
+57;1;10;2645;60200300;Fasangasse
+57;1;11;339;60201346;Quartier Belvedere
+57;1;13;847;60201349;Hauptbahnhof
+57;1;14;848;60200145;Blechturmgasse
+57;1;16;849;60200689;Kliebergasse
+57;1;18;851;60200849;Matzleinsdorfer Platz
+57;1;20;401;60201060;Knöllgasse
+57;1;21;1875;60200225;Davidgasse
+57;1;22;1876;60201392;Knöllgasse, Troststraße
+57;1;23;1877;60201494;Windtenstraße
+57;1;24;1878;60201312;Stefan-Fadinger-Platz
+58;2;0;4730;60201900;Matthäusgasse
+58;2;2;174;60200527;Hintere Zollamtsstraße
+58;2;4;175;60200845;Marxergasse
+58;2;5;176;60200743;Mitte-Landstraße
+58;2;6;334;60201218;Sechskrügelgasse
+58;2;7;335;60200929;Ungargasse, Neulinggasse
+58;2;8;336;60201091;Rennweg
+58;2;9;337;60200736;Kölblgasse
+58;2;10;2645;60200300;Fasangasse
+58;2;11;339;60201346;Quartier Belvedere
+58;2;13;847;60201349;Hauptbahnhof
+58;2;14;848;60200145;Blechturmgasse
+58;2;16;849;60200689;Kliebergasse
+58;2;18;851;60200849;Matzleinsdorfer Platz
+58;2;19;427;60200267;Eichenstraße
+58;2;21;1716;60200844;Marx-Meidlinger-Straße
+58;2;23;1717;60200368;Flurschützstraße
+58;2;24;1718;60200103;Aßmayergasse
+58;2;25;471;60200865;Dörfelstraße
+59;2;0;4730;60201900;Matthäusgasse
+59;2;2;174;60200527;Hintere Zollamtsstraße
+59;2;4;175;60200845;Marxergasse
+59;2;5;176;60200743;Mitte-Landstraße
+59;2;6;334;60201218;Sechskrügelgasse
+59;2;7;335;60200929;Ungargasse, Neulinggasse
+59;2;8;336;60201091;Rennweg
+59;2;9;337;60200736;Kölblgasse
+59;2;10;2645;60200300;Fasangasse
+59;2;11;339;60201346;Quartier Belvedere
+59;2;13;847;60201349;Hauptbahnhof
+59;2;14;848;60200145;Blechturmgasse
+59;2;16;849;60200689;Kliebergasse
+59;2;18;851;60200849;Matzleinsdorfer Platz
+59;2;19;427;60200267;Eichenstraße
+59;2;21;428;60200077;Arbeitergasse, Gürtel
+59;2;22;429;60200827;Margaretengürtel
+59;2;23;430;60200436;Gumpendorfer Straße
+59;2;24;481;60200833;Mariahilfer Gürtel
+59;2;26;483;60201468;Westbahnhof
+59;2;27;370;60201468;Westbahnhof
+60;2;0;293;60201425;St. Marx
+60;2;1;2016;60201425;St. Marx
+60;2;2;7556;60200763;St. Marx, Leberstraße
+60;2;4;844;60201486;Wildgansplatz
+60;2;5;845;60200400;Heinrich-Drimmel-Platz
+60;2;6;846;60200300;Fasangasse
+60;2;7;339;60201346;Quartier Belvedere
+60;2;9;340;60201349;Hauptbahnhof
+60;2;10;341;60200211;Columbusplatz
+60;2;11;342;60200136;Laxenburger Straße, Gudrunstraße
+60;2;12;343;60201058;Quellenplatz
+60;2;13;424;60200914;Neilreichgasse
+60;2;14;411;60201598;Bernhardtstalgasse
+60;2;16;425;60201060;Knöllgasse
+60;2;18;426;60200849;Matzleinsdorfer Platz
+60;2;19;427;60200267;Eichenstraße
+60;2;21;428;60200077;Arbeitergasse, Gürtel
+60;2;22;429;60200827;Margaretengürtel
+60;2;23;430;60200436;Gumpendorfer Straße
+60;2;24;481;60200833;Mariahilfer Gürtel
+60;2;26;483;60201468;Westbahnhof
+60;2;27;485;60201413;Urban-Loritz-Platz
+60;2;28;460;60200188;Burggasse-Stadthalle
+61;1;0;3713;60202500;Leebgasse, Siccardsburgg.
+61;1;2;403;60201058;Quellenplatz
+61;1;3;3715;60201095;Reumannplatz
+61;1;4;2243;60201095;Reumannplatz
+62;2;0;7008;60200067;Rudolfsheim, Anschützgasse
+62;2;2;1560;60201132;Rustengasse
+62;2;3;1561;60200712;Geibelgasse
+62;2;4;1562;60201306;Staglgasse
+62;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+62;2;6;483;60201468;Westbahnhof
+62;2;7;485;60201413;Urban-Loritz-Platz
+62;2;8;460;60200188;Burggasse-Stadthalle
+63;2;0;7008;60200067;Rudolfsheim, Anschützgasse
+63;2;2;1560;60201132;Rustengasse
+63;2;3;1561;60200712;Geibelgasse
+63;2;4;1562;60201306;Staglgasse
+63;2;5;1549;60201566;Westbahnhof, Gerstnerstraße
+63;2;6;483;60201468;Westbahnhof
+63;2;7;485;60201413;Urban-Loritz-Platz
+63;2;8;460;60200188;Burggasse-Stadthalle
+66;2;0;3605;60202502;Stadion U, Handelskai
+66;2;1;3606;60201978;Dr.-Natterer-Gasse
+66;2;2;2422;60201894;Stadion
+66;2;3;3607;60201583;Ernst-Happel-Stadion
+66;2;4;2750;60201296;Stadionbad
+66;2;5;3608;60201568;Wasserwiese
+66;2;6;3609;60200821;Ludwig-Koeßler-Platz
+66;2;7;3568;60201199;Schlachthausgasse
+66;2;8;843;60200115;Baumgasse
+66;2;9;2620;60201148;Viehmarktgasse
+66;2;10;284;60201425;St. Marx
+66;2;12;844;60201486;Wildgansplatz
+66;2;13;845;60200400;Heinrich-Drimmel-Platz
+66;2;14;846;60200300;Fasangasse
+66;2;15;339;60201346;Quartier Belvedere
+66;2;17;847;60201349;Hauptbahnhof
+66;2;18;848;60200145;Blechturmgasse
+66;2;20;849;60200689;Kliebergasse
+66;2;22;851;60200849;Matzleinsdorfer Platz
+66;2;23;427;60200267;Eichenstraße
+66;2;25;428;60200077;Arbeitergasse, Gürtel
+66;2;26;429;60200827;Margaretengürtel
+66;2;27;430;60200436;Gumpendorfer Straße
+66;2;28;481;60200833;Mariahilfer Gürtel
+66;2;30;1531;60201468;Westbahnhof
+67;2;0;1531;60201468;Westbahnhof
+67;2;2;1548;60201566;Westbahnhof, Gerstnerstraße
+67;2;3;1532;60201306;Staglgasse
+67;2;5;1533;60200712;Geibelgasse
+67;2;6;1534;60201132;Rustengasse
+67;2;7;1535;60200067;Rudolfsheim, Anschützgasse
+67;2;9;1536;60201493;Winckelmannstraße
+69;2;0;7556;60200763;St. Marx, Leberstraße
+69;2;2;844;60201486;Wildgansplatz
+69;2;3;845;60200400;Heinrich-Drimmel-Platz
+69;2;4;846;60200300;Fasangasse
+69;2;5;339;60201346;Quartier Belvedere
+69;2;7;340;60201349;Hauptbahnhof
+69;2;9;341;60200211;Columbusplatz
+69;2;10;342;60200136;Laxenburger Straße, Gudrunstraße
+70;2;0;2243;60201095;Reumannplatz
+70;2;2;423;60201058;Quellenplatz
+71;1;0;508;60200188;Burggasse-Stadthalle
+71;1;2;462;60201413;Urban-Loritz-Platz
+71;1;3;464;60201468;Westbahnhof
+71;1;5;482;60200833;Mariahilfer Gürtel
+71;1;6;396;60200436;Gumpendorfer Straße
+71;1;7;397;60200827;Margaretengürtel
+71;1;8;398;60200077;Arbeitergasse, Gürtel
+71;1;10;399;60200267;Eichenstraße
+71;1;12;400;60200849;Matzleinsdorfer Platz
+71;1;14;831;60200689;Kliebergasse
+71;1;15;832;60200145;Blechturmgasse
+71;1;16;833;60201349;Hauptbahnhof
+71;1;18;303;60201346;Quartier Belvedere
+71;1;19;109;60201346;Quartier Belvedere
+71;1;20;7526;60201346;Quartier Belvedere
+72;2;0;3605;60202502;Stadion U, Handelskai
+72;2;1;3606;60201978;Dr.-Natterer-Gasse
+72;2;2;2422;60201894;Stadion
+72;2;3;3607;60201583;Ernst-Happel-Stadion
+72;2;4;2750;60201296;Stadionbad
+72;2;5;3608;60201568;Wasserwiese
+72;2;6;3609;60200821;Ludwig-Koeßler-Platz
+72;2;7;3568;60201199;Schlachthausgasse
+72;2;8;843;60200115;Baumgasse
+72;2;9;2620;60201148;Viehmarktgasse
+72;2;10;284;60201425;St. Marx
+72;2;12;844;60201486;Wildgansplatz
+72;2;13;845;60200400;Heinrich-Drimmel-Platz
+72;2;14;846;60200300;Fasangasse
+72;2;15;339;60201346;Quartier Belvedere
+72;2;17;340;60201349;Hauptbahnhof
+72;2;19;341;60200211;Columbusplatz
+72;2;20;342;60200136;Laxenburger Straße, Gudrunstraße
+73;1;0;508;60200188;Burggasse-Stadthalle
+73;1;2;462;60201413;Urban-Loritz-Platz
+73;1;3;464;60201468;Westbahnhof
+73;1;5;482;60200833;Mariahilfer Gürtel
+73;1;6;396;60200436;Gumpendorfer Straße
+73;1;7;397;60200827;Margaretengürtel
+73;1;8;398;60200077;Arbeitergasse, Gürtel
+73;1;10;399;60200267;Eichenstraße
+73;1;12;400;60200849;Matzleinsdorfer Platz
+73;1;14;401;60201060;Knöllgasse
+73;1;15;407;60201598;Bernhardtstalgasse
+73;1;16;402;60200914;Neilreichgasse
+73;1;17;3712;60202500;Leebgasse, Siccardsburgg.
+74;2;0;7526;60201346;Quartier Belvedere
+74;2;2;111;60201346;Quartier Belvedere
+74;2;3;339;60201346;Quartier Belvedere
+74;2;5;340;60201349;Hauptbahnhof
+74;2;6;341;60200211;Columbusplatz
+74;2;7;342;60200136;Laxenburger Straße, Gudrunstraße
+75;1;0;508;60200188;Burggasse-Stadthalle
+75;1;2;462;60201413;Urban-Loritz-Platz
+75;1;3;464;60201468;Westbahnhof
+75;1;5;1548;60201566;Westbahnhof, Gerstnerstraße
+75;1;6;1532;60201306;Staglgasse
+75;1;8;1533;60200712;Geibelgasse
+75;1;9;1534;60201132;Rustengasse
+75;1;10;1535;60200067;Rudolfsheim, Anschützgasse
+75;1;12;1536;60201493;Winckelmannstraße
+76;2;0;3605;60202502;Stadion U, Handelskai
+76;2;1;3606;60201978;Dr.-Natterer-Gasse
+76;2;2;2422;60201894;Stadion
+76;2;3;3607;60201583;Ernst-Happel-Stadion
+76;2;4;2750;60201296;Stadionbad
+76;2;5;3608;60201568;Wasserwiese
+76;2;6;3609;60200821;Ludwig-Koeßler-Platz
+76;2;7;3568;60201199;Schlachthausgasse
+76;2;8;843;60200115;Baumgasse
+76;2;9;2620;60201148;Viehmarktgasse
+76;2;10;284;60201425;St. Marx
+76;2;12;844;60201486;Wildgansplatz
+76;2;13;845;60200400;Heinrich-Drimmel-Platz
+76;2;14;846;60200300;Fasangasse
+76;2;15;339;60201346;Quartier Belvedere
+76;2;17;847;60201349;Hauptbahnhof
+76;2;18;848;60200145;Blechturmgasse
+76;2;20;849;60200689;Kliebergasse
+76;2;22;851;60200849;Matzleinsdorfer Platz
+76;2;23;427;60200267;Eichenstraße
+76;2;25;428;60200077;Arbeitergasse, Gürtel
+76;2;26;429;60200827;Margaretengürtel
+76;2;27;430;60200436;Gumpendorfer Straße
+76;2;28;481;60200833;Mariahilfer Gürtel
+76;2;30;1531;60201468;Westbahnhof
+76;2;32;1548;60201566;Westbahnhof, Gerstnerstraße
+76;2;33;1532;60201306;Staglgasse
+76;2;35;1533;60200712;Geibelgasse
+76;2;36;1534;60201132;Rustengasse
+76;2;37;1535;60200067;Rudolfsheim, Anschützgasse
+76;2;39;1536;60201493;Winckelmannstraße
+77;2;0;3605;60202502;Stadion U, Handelskai
+77;2;1;3606;60201978;Dr.-Natterer-Gasse
+77;2;2;2422;60201894;Stadion
+77;2;3;3607;60201583;Ernst-Happel-Stadion
+77;2;4;2750;60201296;Stadionbad
+77;2;5;3608;60201568;Wasserwiese
+77;2;6;3609;60200821;Ludwig-Koeßler-Platz
+77;2;7;3568;60201199;Schlachthausgasse
+77;2;8;843;60200115;Baumgasse
+77;2;9;2620;60201148;Viehmarktgasse
+77;2;10;284;60201425;St. Marx
+77;2;12;844;60201486;Wildgansplatz
+77;2;13;845;60200400;Heinrich-Drimmel-Platz
+77;2;14;846;60200300;Fasangasse
+77;2;15;339;60201346;Quartier Belvedere
+77;2;17;847;60201349;Hauptbahnhof
+77;2;18;848;60200145;Blechturmgasse
+77;2;20;849;60200689;Kliebergasse
+77;2;22;851;60200849;Matzleinsdorfer Platz
+77;2;24;401;60201060;Knöllgasse
+77;2;25;407;60201598;Bernhardtstalgasse
+77;2;26;402;60200914;Neilreichgasse
+77;2;27;3712;60202500;Leebgasse, Siccardsburgg.
+78;2;0;7526;60201346;Quartier Belvedere
+78;2;2;111;60201346;Quartier Belvedere
+78;2;3;339;60201346;Quartier Belvedere
+78;2;5;847;60201349;Hauptbahnhof
+78;2;6;848;60200145;Blechturmgasse
+78;2;8;849;60200689;Kliebergasse
+78;2;10;851;60200849;Matzleinsdorfer Platz
+78;2;12;401;60201060;Knöllgasse
+78;2;13;407;60201598;Bernhardtstalgasse
+78;2;14;402;60200914;Neilreichgasse
+78;2;15;3712;60202500;Leebgasse, Siccardsburgg.
+79;2;0;3605;60202502;Stadion U, Handelskai
+79;2;1;3606;60201978;Dr.-Natterer-Gasse
+79;2;2;2422;60201894;Stadion
+79;2;3;3607;60201583;Ernst-Happel-Stadion
+79;2;4;2750;60201296;Stadionbad
+79;2;5;3608;60201568;Wasserwiese
+79;2;6;3609;60200821;Ludwig-Koeßler-Platz
+79;2;7;3568;60201199;Schlachthausgasse
+79;2;8;843;60200115;Baumgasse
+79;2;9;2620;60201148;Viehmarktgasse
+79;2;10;284;60201425;St. Marx
+79;2;12;844;60201486;Wildgansplatz
+79;2;13;845;60200400;Heinrich-Drimmel-Platz
+79;2;14;846;60200300;Fasangasse
+79;2;15;339;60201346;Quartier Belvedere
+79;2;17;340;60201349;Hauptbahnhof
+79;2;18;341;60200211;Columbusplatz
+79;2;19;342;60200136;Laxenburger Straße, Gudrunstraße
+79;2;20;343;60201058;Quellenplatz
+79;2;21;424;60200914;Neilreichgasse
+79;2;22;411;60201598;Bernhardtstalgasse
+79;2;24;425;60201060;Knöllgasse
+79;2;26;426;60200849;Matzleinsdorfer Platz
+79;2;27;427;60200267;Eichenstraße
+79;2;29;428;60200077;Arbeitergasse, Gürtel
+79;2;30;429;60200827;Margaretengürtel
+79;2;31;430;60200436;Gumpendorfer Straße
+79;2;32;481;60200833;Mariahilfer Gürtel
+79;2;34;1531;60201468;Westbahnhof
+79;2;36;1548;60201566;Westbahnhof, Gerstnerstraße
+79;2;37;1532;60201306;Staglgasse
+79;2;39;1533;60200712;Geibelgasse
+79;2;40;1534;60201132;Rustengasse
+79;2;41;1535;60200067;Rudolfsheim, Anschützgasse
+79;2;43;1536;60201493;Winckelmannstraße
+80;2;0;2243;60201095;Reumannplatz
+80;2;2;423;60201058;Quellenplatz
+80;2;3;424;60200914;Neilreichgasse
+80;2;4;411;60201598;Bernhardtstalgasse
+80;2;6;425;60201060;Knöllgasse
+80;2;8;426;60200849;Matzleinsdorfer Platz
+80;2;9;427;60200267;Eichenstraße
+80;2;11;428;60200077;Arbeitergasse, Gürtel
+80;2;12;429;60200827;Margaretengürtel
+80;2;13;430;60200436;Gumpendorfer Straße
+80;2;14;481;60200833;Mariahilfer Gürtel
+80;2;16;1531;60201468;Westbahnhof
+80;2;18;1548;60201566;Westbahnhof, Gerstnerstraße
+80;2;19;1532;60201306;Staglgasse
+80;2;21;1533;60200712;Geibelgasse
+80;2;22;1534;60201132;Rustengasse
+80;2;23;1535;60200067;Rudolfsheim, Anschützgasse
+80;2;25;1536;60201493;Winckelmannstraße
+81;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+81;1;1;301;60200211;Columbusplatz
+81;1;2;302;60201349;Hauptbahnhof
+81;1;4;303;60201346;Quartier Belvedere
+81;1;5;304;60200300;Fasangasse
+81;1;6;834;60200400;Heinrich-Drimmel-Platz
+81;1;7;835;60201486;Wildgansplatz
+81;1;9;293;60201425;St. Marx
+81;1;10;2619;60201148;Viehmarktgasse
+81;1;11;836;60200115;Baumgasse
+81;1;12;837;60201199;Schlachthausgasse
+81;1;14;3602;60200821;Ludwig-Koeßler-Platz
+81;1;15;3603;60201568;Wasserwiese
+81;1;16;2632;60201296;Stadionbad
+81;1;17;3604;60201583;Ernst-Happel-Stadion
+81;1;18;2420;60201894;Stadion
+81;1;19;3605;60202502;Stadion U, Handelskai
+82;2;0;3713;60202500;Leebgasse, Siccardsburgg.
+82;2;1;424;60200914;Neilreichgasse
+82;2;2;411;60201598;Bernhardtstalgasse
+82;2;4;425;60201060;Knöllgasse
+82;2;6;426;60200849;Matzleinsdorfer Platz
+82;2;7;427;60200267;Eichenstraße
+82;2;9;428;60200077;Arbeitergasse, Gürtel
+82;2;10;429;60200827;Margaretengürtel
+82;2;11;430;60200436;Gumpendorfer Straße
+82;2;12;481;60200833;Mariahilfer Gürtel
+82;2;14;483;60201468;Westbahnhof
+82;2;15;485;60201413;Urban-Loritz-Platz
+82;2;16;460;60200188;Burggasse-Stadthalle
+83;1;0;3713;60202500;Leebgasse, Siccardsburgg.
+83;1;1;424;60200914;Neilreichgasse
+83;1;2;411;60201598;Bernhardtstalgasse
+83;1;4;425;60201060;Knöllgasse
+83;1;6;426;60200849;Matzleinsdorfer Platz
+83;1;8;831;60200689;Kliebergasse
+83;1;9;832;60200145;Blechturmgasse
+83;1;10;833;60201349;Hauptbahnhof
+83;1;12;303;60201346;Quartier Belvedere
+83;1;13;304;60200300;Fasangasse
+83;1;14;834;60200400;Heinrich-Drimmel-Platz
+83;1;15;835;60201486;Wildgansplatz
+83;1;17;293;60201425;St. Marx
+83;1;18;2619;60201148;Viehmarktgasse
+83;1;19;836;60200115;Baumgasse
+83;1;20;837;60201199;Schlachthausgasse
+83;1;22;3602;60200821;Ludwig-Koeßler-Platz
+83;1;23;3603;60201568;Wasserwiese
+83;1;24;2632;60201296;Stadionbad
+83;1;25;3604;60201583;Ernst-Happel-Stadion
+83;1;26;2420;60201894;Stadion
+83;1;27;3605;60202502;Stadion U, Handelskai
+84;2;0;7526;60201346;Quartier Belvedere
+84;2;2;111;60201346;Quartier Belvedere
+84;2;3;339;60201346;Quartier Belvedere
+84;2;5;847;60201349;Hauptbahnhof
+84;2;6;848;60200145;Blechturmgasse
+84;2;8;849;60200689;Kliebergasse
+84;2;10;851;60200849;Matzleinsdorfer Platz
+84;2;11;427;60200267;Eichenstraße
+84;2;13;428;60200077;Arbeitergasse, Gürtel
+84;2;14;429;60200827;Margaretengürtel
+84;2;15;430;60200436;Gumpendorfer Straße
+84;2;16;481;60200833;Mariahilfer Gürtel
+84;2;18;1531;60201468;Westbahnhof
+84;2;20;1548;60201566;Westbahnhof, Gerstnerstraße
+84;2;21;1532;60201306;Staglgasse
+84;2;23;1533;60200712;Geibelgasse
+84;2;24;1534;60201132;Rustengasse
+84;2;25;1535;60200067;Rudolfsheim, Anschützgasse
+84;2;27;1536;60201493;Winckelmannstraße
+85;2;0;3713;60202500;Leebgasse, Siccardsburgg.
+85;2;1;424;60200914;Neilreichgasse
+85;2;2;411;60201598;Bernhardtstalgasse
+85;2;4;425;60201060;Knöllgasse
+85;2;6;426;60200849;Matzleinsdorfer Platz
+85;2;7;427;60200267;Eichenstraße
+85;2;9;428;60200077;Arbeitergasse, Gürtel
+85;2;10;429;60200827;Margaretengürtel
+85;2;11;430;60200436;Gumpendorfer Straße
+85;2;12;481;60200833;Mariahilfer Gürtel
+85;2;14;483;60201468;Westbahnhof
+85;2;15;1477;60201413;Urban-Loritz-Platz
+85;2;16;1550;60201413;Urban-Loritz-Platz
+86;2;0;7556;60200763;St. Marx, Leberstraße
+86;2;2;844;60201486;Wildgansplatz
+86;2;3;845;60200400;Heinrich-Drimmel-Platz
+86;2;4;846;60200300;Fasangasse
+86;2;5;339;60201346;Quartier Belvedere
+86;2;7;847;60201349;Hauptbahnhof
+86;2;8;848;60200145;Blechturmgasse
+86;2;10;849;60200689;Kliebergasse
+86;2;12;851;60200849;Matzleinsdorfer Platz
+86;2;13;427;60200267;Eichenstraße
+86;2;15;428;60200077;Arbeitergasse, Gürtel
+86;2;16;429;60200827;Margaretengürtel
+86;2;17;430;60200436;Gumpendorfer Straße
+86;2;18;481;60200833;Mariahilfer Gürtel
+86;2;20;1531;60201468;Westbahnhof
+87;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+87;1;1;301;60200211;Columbusplatz
+87;1;2;302;60201349;Hauptbahnhof
+87;1;4;303;60201346;Quartier Belvedere
+87;1;5;109;60201346;Quartier Belvedere
+87;1;6;7526;60201346;Quartier Belvedere
+88;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+88;1;1;301;60200211;Columbusplatz
+88;1;2;302;60201349;Hauptbahnhof
+88;1;4;303;60201346;Quartier Belvedere
+88;1;5;304;60200300;Fasangasse
+88;1;6;834;60200400;Heinrich-Drimmel-Platz
+88;1;7;835;60201486;Wildgansplatz
+88;1;9;293;60201425;St. Marx
+89;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+89;1;1;301;60200211;Columbusplatz
+89;1;2;302;60201349;Hauptbahnhof
+89;1;4;303;60201346;Quartier Belvedere
+89;1;5;304;60200300;Fasangasse
+89;1;6;834;60200400;Heinrich-Drimmel-Platz
+89;1;7;835;60201486;Wildgansplatz
+89;1;9;293;60201425;St. Marx
+89;1;10;2016;60201425;St. Marx
+89;1;11;7556;60200763;St. Marx, Leberstraße
+90;2;0;293;60201425;St. Marx
+90;2;1;2016;60201425;St. Marx
+90;2;2;7556;60200763;St. Marx, Leberstraße
+90;2;4;844;60201486;Wildgansplatz
+90;2;5;845;60200400;Heinrich-Drimmel-Platz
+90;2;6;846;60200300;Fasangasse
+90;2;7;339;60201346;Quartier Belvedere
+90;2;9;340;60201349;Hauptbahnhof
+90;2;11;341;60200211;Columbusplatz
+90;2;12;342;60200136;Laxenburger Straße, Gudrunstraße
+91;2;0;293;60201425;St. Marx
+91;2;1;2016;60201425;St. Marx
+91;2;2;7556;60200763;St. Marx, Leberstraße
+91;2;4;844;60201486;Wildgansplatz
+91;2;5;845;60200400;Heinrich-Drimmel-Platz
+91;2;6;846;60200300;Fasangasse
+91;2;7;339;60201346;Quartier Belvedere
+91;2;9;847;60201349;Hauptbahnhof
+91;2;10;848;60200145;Blechturmgasse
+91;2;12;849;60200689;Kliebergasse
+91;2;14;851;60200849;Matzleinsdorfer Platz
+91;2;15;427;60200267;Eichenstraße
+91;2;17;428;60200077;Arbeitergasse, Gürtel
+91;2;18;429;60200827;Margaretengürtel
+91;2;19;430;60200436;Gumpendorfer Straße
+91;2;20;481;60200833;Mariahilfer Gürtel
+91;2;22;1531;60201468;Westbahnhof
+91;2;24;1548;60201566;Westbahnhof, Gerstnerstraße
+91;2;25;1532;60201306;Staglgasse
+91;2;27;1533;60200712;Geibelgasse
+91;2;28;1534;60201132;Rustengasse
+91;2;29;1535;60200067;Rudolfsheim, Anschützgasse
+91;2;31;1536;60201493;Winckelmannstraße
+92;2;0;3568;60201199;Schlachthausgasse
+92;2;1;843;60200115;Baumgasse
+92;2;2;2620;60201148;Viehmarktgasse
+92;2;3;284;60201425;St. Marx
+92;2;5;844;60201486;Wildgansplatz
+92;2;6;845;60200400;Heinrich-Drimmel-Platz
+92;2;7;846;60200300;Fasangasse
+92;2;8;339;60201346;Quartier Belvedere
+92;2;10;340;60201349;Hauptbahnhof
+92;2;12;341;60200211;Columbusplatz
+92;2;13;342;60200136;Laxenburger Straße, Gudrunstraße
+92;2;14;343;60201058;Quellenplatz
+93;2;0;4730;60201900;Matthäusgasse
+93;2;2;174;60200527;Hintere Zollamtsstraße
+93;2;4;175;60200845;Marxergasse
+93;2;5;176;60200743;Mitte-Landstraße
+93;2;6;334;60201218;Sechskrügelgasse
+93;2;7;335;60200929;Ungargasse, Neulinggasse
+93;2;8;336;60201091;Rennweg
+93;2;9;337;60200736;Kölblgasse
+93;2;10;2645;60200300;Fasangasse
+93;2;11;109;60201346;Quartier Belvedere
+93;2;12;7526;60201346;Quartier Belvedere
+94;2;0;4730;60201900;Matthäusgasse
+94;2;2;174;60200527;Hintere Zollamtsstraße
+94;2;4;175;60200845;Marxergasse
+94;2;5;176;60200743;Mitte-Landstraße
+94;2;6;334;60201218;Sechskrügelgasse
+94;2;7;335;60200929;Ungargasse, Neulinggasse
+94;2;8;336;60201091;Rennweg
+94;2;9;337;60200736;Kölblgasse
+94;2;10;2645;60200300;Fasangasse
+94;2;11;339;60201346;Quartier Belvedere
+94;2;13;340;60201349;Hauptbahnhof
+94;2;14;341;60200211;Columbusplatz
+94;2;15;342;60200136;Laxenburger Straße, Gudrunstraße
+94;2;16;343;60201058;Quellenplatz
+94;2;18;6409;60202500;Leebgasse, Siccardsburgg.
+95;2;0;293;60201425;St. Marx
+95;2;1;2016;60201425;St. Marx
+95;2;3;844;60201486;Wildgansplatz
+95;2;4;845;60200400;Heinrich-Drimmel-Platz
+95;2;5;846;60200300;Fasangasse
+95;2;6;339;60201346;Quartier Belvedere
+95;2;8;340;60201349;Hauptbahnhof
+95;2;10;341;60200211;Columbusplatz
+95;2;11;342;60200136;Laxenburger Straße, Gudrunstraße
+96;2;0;293;60201425;St. Marx
+96;2;1;2016;60201425;St. Marx
+96;2;3;844;60201486;Wildgansplatz
+96;2;4;845;60200400;Heinrich-Drimmel-Platz
+96;2;5;846;60200300;Fasangasse
+96;2;6;339;60201346;Quartier Belvedere
+96;2;8;847;60201349;Hauptbahnhof
+96;2;9;848;60200145;Blechturmgasse
+96;2;11;849;60200689;Kliebergasse
+96;2;13;851;60200849;Matzleinsdorfer Platz
+96;2;14;427;60200267;Eichenstraße
+96;2;16;428;60200077;Arbeitergasse, Gürtel
+96;2;17;429;60200827;Margaretengürtel
+96;2;18;430;60200436;Gumpendorfer Straße
+96;2;19;481;60200833;Mariahilfer Gürtel
+96;2;21;1531;60201468;Westbahnhof
+96;2;23;1548;60201566;Westbahnhof, Gerstnerstraße
+96;2;24;1532;60201306;Staglgasse
+96;2;26;1533;60200712;Geibelgasse
+96;2;27;1534;60201132;Rustengasse
+96;2;28;1535;60200067;Rudolfsheim, Anschützgasse
+96;2;30;1536;60201493;Winckelmannstraße
+97;2;0;293;60201425;St. Marx
+97;2;1;2016;60201425;St. Marx
+97;2;3;844;60201486;Wildgansplatz
+97;2;4;845;60200400;Heinrich-Drimmel-Platz
+97;2;5;846;60200300;Fasangasse
+97;2;6;109;60201346;Quartier Belvedere
+97;2;7;7526;60201346;Quartier Belvedere
+98;2;0;293;60201425;St. Marx
+98;2;1;2016;60201425;St. Marx
+98;2;3;844;60201486;Wildgansplatz
+98;2;4;845;60200400;Heinrich-Drimmel-Platz
+98;2;5;846;60200300;Fasangasse
+98;2;6;109;60201346;Quartier Belvedere
+98;2;7;58;60200905;Hauptbahnhof Ost
+98;2;8;71;60201016;Alfred-Adler-Straße
+98;2;9;3438;60201912;Hlawkagasse
+98;2;10;3433;60201910;Absberggasse
+98;2;11;420;60200001;Schrankenberggasse
+98;2;12;421;60200384;Gellertplatz
+98;2;13;422;60201095;Reumannplatz
+98;2;15;423;60201058;Quellenplatz
+98;2;16;424;60200914;Neilreichgasse
+98;2;17;411;60201598;Bernhardtstalgasse
+98;2;19;425;60201060;Knöllgasse
+98;2;21;426;60200849;Matzleinsdorfer Platz
+98;2;22;427;60200267;Eichenstraße
+98;2;24;428;60200077;Arbeitergasse, Gürtel
+98;2;25;429;60200827;Margaretengürtel
+98;2;26;430;60200436;Gumpendorfer Straße
+98;2;27;481;60200833;Mariahilfer Gürtel
+98;2;29;483;60201468;Westbahnhof
+98;2;30;485;60201413;Urban-Loritz-Platz
+98;2;31;460;60200188;Burggasse-Stadthalle
+99;2;0;293;60201425;St. Marx
+99;2;1;2016;60201425;St. Marx
+99;2;3;844;60201486;Wildgansplatz
+99;2;4;845;60200400;Heinrich-Drimmel-Platz
+99;2;5;846;60200300;Fasangasse
+99;2;6;109;60201346;Quartier Belvedere
+99;2;7;58;60200905;Hauptbahnhof Ost
+99;2;8;71;60201016;Alfred-Adler-Straße
+99;2;9;3438;60201912;Hlawkagasse
+99;2;10;3433;60201910;Absberggasse
+99;2;11;3431;60201910;Absberggasse
+100;2;0;293;60201425;St. Marx
+100;2;1;2016;60201425;St. Marx
+100;2;3;844;60201486;Wildgansplatz
+100;2;4;845;60200400;Heinrich-Drimmel-Platz
+100;2;5;846;60200300;Fasangasse
+100;2;6;339;60201346;Quartier Belvedere
+100;2;8;340;60201349;Hauptbahnhof
+100;2;10;341;60200211;Columbusplatz
+100;2;11;342;60200136;Laxenburger Straße, Gudrunstraße
+100;2;12;343;60201058;Quellenplatz
+100;2;13;3715;60201095;Reumannplatz
+100;2;14;2243;60201095;Reumannplatz
+101;2;0;293;60201425;St. Marx
+101;2;1;2016;60201425;St. Marx
+101;2;3;844;60201486;Wildgansplatz
+101;2;4;845;60200400;Heinrich-Drimmel-Platz
+101;2;5;846;60200300;Fasangasse
+101;2;6;339;60201346;Quartier Belvedere
+101;2;8;340;60201349;Hauptbahnhof
+101;2;9;341;60200211;Columbusplatz
+101;2;10;342;60200136;Laxenburger Straße, Gudrunstraße
+101;2;11;343;60201058;Quellenplatz
+101;2;13;6409;60202500;Leebgasse, Siccardsburgg.
+102;1;0;293;60201425;St. Marx
+102;1;1;2016;60201425;St. Marx
+102;1;3;844;60201486;Wildgansplatz
+102;1;4;845;60200400;Heinrich-Drimmel-Platz
+102;1;5;846;60200300;Fasangasse
+102;1;6;339;60201346;Quartier Belvedere
+102;1;8;847;60201349;Hauptbahnhof
+102;1;9;848;60200145;Blechturmgasse
+102;1;11;849;60200689;Kliebergasse
+102;1;13;851;60200849;Matzleinsdorfer Platz
+102;1;14;427;60200267;Eichenstraße
+102;1;16;428;60200077;Arbeitergasse, Gürtel
+102;1;17;429;60200827;Margaretengürtel
+102;1;18;430;60200436;Gumpendorfer Straße
+102;1;19;481;60200833;Mariahilfer Gürtel
+102;1;21;483;60201468;Westbahnhof
+102;1;22;370;60201468;Westbahnhof
+104;2;0;7556;60200763;St. Marx, Leberstraße
+104;2;2;293;60201425;St. Marx
+104;2;3;2619;60201148;Viehmarktgasse
+104;2;4;836;60200115;Baumgasse
+104;2;5;837;60201199;Schlachthausgasse
+104;2;7;3602;60200821;Ludwig-Koeßler-Platz
+104;2;8;3603;60201568;Wasserwiese
+104;2;9;2632;60201296;Stadionbad
+104;2;10;3604;60201583;Ernst-Happel-Stadion
+104;2;11;2420;60201894;Stadion
+104;2;12;3605;60202502;Stadion U, Handelskai
+106;1;0;7526;60201346;Quartier Belvedere
+106;1;2;111;60201346;Quartier Belvedere
+106;1;3;304;60200300;Fasangasse
+106;1;4;834;60200400;Heinrich-Drimmel-Platz
+106;1;5;835;60201486;Wildgansplatz
+106;1;7;293;60201425;St. Marx
+106;1;8;2619;60201148;Viehmarktgasse
+106;1;9;836;60200115;Baumgasse
+106;1;10;837;60201199;Schlachthausgasse
+106;1;12;3602;60200821;Ludwig-Koeßler-Platz
+106;1;13;3603;60201568;Wasserwiese
+106;1;14;2632;60201296;Stadionbad
+106;1;15;3604;60201583;Ernst-Happel-Stadion
+106;1;16;2420;60201894;Stadion
+106;1;17;3605;60202502;Stadion U, Handelskai
+107;2;0;293;60201425;St. Marx
+107;2;1;2016;60201425;St. Marx
+107;2;3;844;60201486;Wildgansplatz
+107;2;4;845;60200400;Heinrich-Drimmel-Platz
+107;2;5;846;60200300;Fasangasse
+107;2;6;339;60201346;Quartier Belvedere
+107;2;8;847;60201349;Hauptbahnhof
+107;2;9;848;60200145;Blechturmgasse
+107;2;11;849;60200689;Kliebergasse
+107;2;13;851;60200849;Matzleinsdorfer Platz
+107;2;14;427;60200267;Eichenstraße
+107;2;16;1716;60200844;Marx-Meidlinger-Straße
+107;2;18;1717;60200368;Flurschützstraße
+107;2;19;1718;60200103;Aßmayergasse
+107;2;20;471;60200865;Dörfelstraße
+108;1;0;293;60201425;St. Marx
+108;1;1;2016;60201425;St. Marx
+108;1;3;844;60201486;Wildgansplatz
+108;1;4;845;60200400;Heinrich-Drimmel-Platz
+108;1;5;846;60200300;Fasangasse
+108;1;6;339;60201346;Quartier Belvedere
+108;1;8;847;60201349;Hauptbahnhof
+108;1;9;848;60200145;Blechturmgasse
+108;1;11;849;60200689;Kliebergasse
+108;1;13;851;60200849;Matzleinsdorfer Platz
+108;1;15;401;60201060;Knöllgasse
+108;1;16;1875;60200225;Davidgasse
+108;1;17;1876;60201392;Knöllgasse, Troststraße
+108;1;18;1877;60201494;Windtenstraße
+108;1;19;1878;60201312;Stefan-Fadinger-Platz
+109;2;0;293;60201425;St. Marx
+109;2;1;2016;60201425;St. Marx
+109;2;3;844;60201486;Wildgansplatz
+109;2;4;845;60200400;Heinrich-Drimmel-Platz
+109;2;5;846;60200300;Fasangasse
+109;2;6;339;60201346;Quartier Belvedere
+109;2;8;847;60201349;Hauptbahnhof
+109;2;9;848;60200145;Blechturmgasse
+109;2;11;849;60200689;Kliebergasse
+109;2;13;851;60200849;Matzleinsdorfer Platz
+109;2;15;401;60201060;Knöllgasse
+109;2;16;1875;60200225;Davidgasse
+109;2;17;1876;60201392;Knöllgasse, Troststraße
+109;2;18;1877;60201494;Windtenstraße
+109;2;19;1878;60201312;Stefan-Fadinger-Platz
+110;1;0;471;60200865;Dörfelstraße
+110;1;2;1748;60200103;Aßmayergasse
+110;1;3;1749;60200368;Flurschützstraße
+110;1;4;1750;60200844;Marx-Meidlinger-Straße
+110;1;6;399;60200267;Eichenstraße
+110;1;8;400;60200849;Matzleinsdorfer Platz
+110;1;10;831;60200689;Kliebergasse
+110;1;11;832;60200145;Blechturmgasse
+110;1;12;833;60201349;Hauptbahnhof
+110;1;14;303;60201346;Quartier Belvedere
+110;1;15;304;60200300;Fasangasse
+110;1;16;834;60200400;Heinrich-Drimmel-Platz
+110;1;17;835;60201486;Wildgansplatz
+110;1;19;293;60201425;St. Marx
+110;1;20;2619;60201148;Viehmarktgasse
+110;1;21;836;60200115;Baumgasse
+110;1;22;837;60201199;Schlachthausgasse
+110;1;24;3602;60200821;Ludwig-Koeßler-Platz
+110;1;25;3603;60201568;Wasserwiese
+110;1;26;2632;60201296;Stadionbad
+110;1;27;3604;60201583;Ernst-Happel-Stadion
+110;1;28;2420;60201894;Stadion
+110;1;29;3605;60202502;Stadion U, Handelskai
+112;2;0;3605;60202502;Stadion U, Handelskai
+112;2;1;3606;60201978;Dr.-Natterer-Gasse
+112;2;2;2422;60201894;Stadion
+112;2;3;3607;60201583;Ernst-Happel-Stadion
+112;2;4;2750;60201296;Stadionbad
+112;2;5;3608;60201568;Wasserwiese
+112;2;6;3609;60200821;Ludwig-Koeßler-Platz
+112;2;7;3568;60201199;Schlachthausgasse
+112;2;8;843;60200115;Baumgasse
+112;2;9;2620;60201148;Viehmarktgasse
+112;2;10;284;60201425;St. Marx
+112;2;12;844;60201486;Wildgansplatz
+112;2;13;845;60200400;Heinrich-Drimmel-Platz
+112;2;14;846;60200300;Fasangasse
+112;2;15;339;60201346;Quartier Belvedere
+112;2;17;847;60201349;Hauptbahnhof
+112;2;18;848;60200145;Blechturmgasse
+112;2;20;849;60200689;Kliebergasse
+112;2;22;851;60200849;Matzleinsdorfer Platz
+112;2;23;427;60200267;Eichenstraße
+112;2;25;428;60200077;Arbeitergasse, Gürtel
+112;2;26;429;60200827;Margaretengürtel
+112;2;27;430;60200436;Gumpendorfer Straße
+112;2;28;481;60200833;Mariahilfer Gürtel
+112;2;30;483;60201468;Westbahnhof
+112;2;31;370;60201468;Westbahnhof
+116;1;0;1550;60201413;Urban-Loritz-Platz
+116;1;2;1445;60201413;Urban-Loritz-Platz
+116;1;3;464;60201468;Westbahnhof
+116;1;5;482;60200833;Mariahilfer Gürtel
+116;1;6;396;60200436;Gumpendorfer Straße
+116;1;7;397;60200827;Margaretengürtel
+116;1;8;398;60200077;Arbeitergasse, Gürtel
+116;1;10;399;60200267;Eichenstraße
+116;1;12;400;60200849;Matzleinsdorfer Platz
+116;1;14;831;60200689;Kliebergasse
+116;1;15;832;60200145;Blechturmgasse
+116;1;16;833;60201349;Hauptbahnhof
+116;1;18;303;60201346;Quartier Belvedere
+116;1;19;304;60200300;Fasangasse
+116;1;20;834;60200400;Heinrich-Drimmel-Platz
+116;1;21;835;60201486;Wildgansplatz
+116;1;23;293;60201425;St. Marx
+116;1;24;2619;60201148;Viehmarktgasse
+116;1;25;836;60200115;Baumgasse
+116;1;26;837;60201199;Schlachthausgasse
+116;1;28;3602;60200821;Ludwig-Koeßler-Platz
+116;1;29;3603;60201568;Wasserwiese
+116;1;30;2632;60201296;Stadionbad
+116;1;31;3604;60201583;Ernst-Happel-Stadion
+116;1;32;2420;60201894;Stadion
+116;1;33;3605;60202502;Stadion U, Handelskai
+124;1;0;475;60200895;Murlingengasse
+124;1;1;471;60200865;Dörfelstraße
+124;1;3;1748;60200103;Aßmayergasse
+124;1;4;1749;60200368;Flurschützstraße
+124;1;5;1750;60200844;Marx-Meidlinger-Straße
+124;1;7;399;60200267;Eichenstraße
+124;1;9;400;60200849;Matzleinsdorfer Platz
+124;1;11;831;60200689;Kliebergasse
+124;1;12;832;60200145;Blechturmgasse
+124;1;13;833;60201349;Hauptbahnhof
+124;1;15;303;60201346;Quartier Belvedere
+124;1;16;304;60200300;Fasangasse
+124;1;17;834;60200400;Heinrich-Drimmel-Platz
+124;1;18;835;60201486;Wildgansplatz
+124;1;20;293;60201425;St. Marx
+124;1;21;2619;60201148;Viehmarktgasse
+124;1;22;836;60200115;Baumgasse
+124;1;23;837;60201199;Schlachthausgasse
+124;1;25;3602;60200821;Ludwig-Koeßler-Platz
+124;1;26;3603;60201568;Wasserwiese
+124;1;27;2632;60201296;Stadionbad
+124;1;28;3604;60201583;Ernst-Happel-Stadion
+124;1;29;2420;60201894;Stadion
+124;1;30;3605;60202502;Stadion U, Handelskai
+126;2;0;293;60201425;St. Marx
+126;2;1;2016;60201425;St. Marx
+126;2;2;7556;60200763;St. Marx, Leberstraße
+126;2;4;844;60201486;Wildgansplatz
+126;2;5;845;60200400;Heinrich-Drimmel-Platz
+126;2;6;846;60200300;Fasangasse
+126;2;7;339;60201346;Quartier Belvedere
+126;2;9;847;60201349;Hauptbahnhof
+126;2;10;848;60200145;Blechturmgasse
+126;2;12;849;60200689;Kliebergasse
+126;2;14;851;60200849;Matzleinsdorfer Platz
+126;2;15;427;60200267;Eichenstraße
+126;2;17;428;60200077;Arbeitergasse, Gürtel
+126;2;18;429;60200827;Margaretengürtel
+126;2;19;430;60200436;Gumpendorfer Straße
+126;2;20;481;60200833;Mariahilfer Gürtel
+126;2;22;483;60201468;Westbahnhof
+126;2;23;485;60201413;Urban-Loritz-Platz
+126;2;24;460;60200188;Burggasse-Stadthalle
+127;2;0;293;60201425;St. Marx
+127;2;1;2016;60201425;St. Marx
+127;2;3;844;60201486;Wildgansplatz
+127;2;4;845;60200400;Heinrich-Drimmel-Platz
+127;2;5;846;60200300;Fasangasse
+127;2;6;339;60201346;Quartier Belvedere
+127;2;8;847;60201349;Hauptbahnhof
+127;2;9;848;60200145;Blechturmgasse
+127;2;11;849;60200689;Kliebergasse
+127;2;13;851;60200849;Matzleinsdorfer Platz
+127;2;14;427;60200267;Eichenstraße
+127;2;16;428;60200077;Arbeitergasse, Gürtel
+127;2;17;429;60200827;Margaretengürtel
+127;2;18;430;60200436;Gumpendorfer Straße
+127;2;19;481;60200833;Mariahilfer Gürtel
+127;2;21;483;60201468;Westbahnhof
+127;2;22;485;60201413;Urban-Loritz-Platz
+127;2;23;460;60200188;Burggasse-Stadthalle
+128;2;0;471;60200865;Dörfelstraße
+128;2;2;1748;60200103;Aßmayergasse
+128;2;3;1749;60200368;Flurschützstraße
+128;2;4;1750;60200844;Marx-Meidlinger-Straße
+128;2;6;428;60200077;Arbeitergasse, Gürtel
+128;2;7;429;60200827;Margaretengürtel
+128;2;8;430;60200436;Gumpendorfer Straße
+128;2;9;481;60200833;Mariahilfer Gürtel
+128;2;11;1531;60201468;Westbahnhof
+128;2;13;1548;60201566;Westbahnhof, Gerstnerstraße
+128;2;14;1532;60201306;Staglgasse
+128;2;16;1533;60200712;Geibelgasse
+128;2;17;1534;60201132;Rustengasse
+128;2;18;1535;60200067;Rudolfsheim, Anschützgasse
+128;2;20;1536;60201493;Winckelmannstraße
+129;2;0;7526;60201346;Quartier Belvedere
+129;2;2;111;60201346;Quartier Belvedere
+129;2;3;339;60201346;Quartier Belvedere
+129;2;5;340;60201349;Hauptbahnhof
+129;2;6;341;60200211;Columbusplatz
+129;2;7;342;60200136;Laxenburger Straße, Gudrunstraße
+129;2;8;343;60201058;Quellenplatz
+130;2;0;7556;60200763;St. Marx, Leberstraße
+130;2;2;844;60201486;Wildgansplatz
+130;2;3;845;60200400;Heinrich-Drimmel-Platz
+130;2;4;846;60200300;Fasangasse
+130;2;5;339;60201346;Quartier Belvedere
+130;2;7;340;60201349;Hauptbahnhof
+130;2;9;341;60200211;Columbusplatz
+130;2;10;342;60200136;Laxenburger Straße, Gudrunstraße
+130;2;11;343;60201058;Quellenplatz
+135;1;0;370;60201468;Westbahnhof
+135;1;2;482;60200833;Mariahilfer Gürtel
+135;1;3;396;60200436;Gumpendorfer Straße
+135;1;4;397;60200827;Margaretengürtel
+135;1;5;398;60200077;Arbeitergasse, Gürtel
+135;1;7;1716;60200844;Marx-Meidlinger-Straße
+135;1;9;1717;60200368;Flurschützstraße
+135;1;10;1718;60200103;Aßmayergasse
+135;1;11;471;60200865;Dörfelstraße
+136;1;0;508;60200188;Burggasse-Stadthalle
+136;1;2;462;60201413;Urban-Loritz-Platz
+136;1;3;464;60201468;Westbahnhof
+136;1;5;482;60200833;Mariahilfer Gürtel
+136;1;6;396;60200436;Gumpendorfer Straße
+136;1;7;397;60200827;Margaretengürtel
+136;1;8;398;60200077;Arbeitergasse, Gürtel
+136;1;10;399;60200267;Eichenstraße
+136;1;12;400;60200849;Matzleinsdorfer Platz
+136;1;14;831;60200689;Kliebergasse
+136;1;15;832;60200145;Blechturmgasse
+136;1;16;833;60201349;Hauptbahnhof
+136;1;18;303;60201346;Quartier Belvedere
+136;1;19;304;60200300;Fasangasse
+136;1;20;834;60200400;Heinrich-Drimmel-Platz
+136;1;21;835;60201486;Wildgansplatz
+136;1;23;293;60201425;St. Marx
+136;1;24;2619;60201148;Viehmarktgasse
+136;1;25;836;60200115;Baumgasse
+136;1;26;837;60201199;Schlachthausgasse
+136;1;28;3602;60200821;Ludwig-Koeßler-Platz
+136;1;29;3603;60201568;Wasserwiese
+136;1;30;2632;60201296;Stadionbad
+136;1;31;3604;60201583;Ernst-Happel-Stadion
+139;2;0;1878;60201312;Stefan-Fadinger-Platz
+139;2;1;1880;60201312;Stefan-Fadinger-Platz
+139;2;3;1881;60201494;Windtenstraße
+139;2;4;1882;60201392;Knöllgasse, Troststraße
+139;2;5;1883;60200225;Davidgasse
+139;2;7;1884;60201060;Knöllgasse
+139;2;9;426;60200849;Matzleinsdorfer Platz
+139;2;10;427;60200267;Eichenstraße
+139;2;12;428;60200077;Arbeitergasse, Gürtel
+139;2;13;429;60200827;Margaretengürtel
+139;2;14;430;60200436;Gumpendorfer Straße
+139;2;15;481;60200833;Mariahilfer Gürtel
+139;2;17;483;60201468;Westbahnhof
+139;2;18;370;60201468;Westbahnhof
+140;1;0;7526;60201346;Quartier Belvedere
+140;1;2;111;60201346;Quartier Belvedere
+140;1;3;339;60201346;Quartier Belvedere
+140;1;5;847;60201349;Hauptbahnhof
+140;1;6;848;60200145;Blechturmgasse
+140;1;8;849;60200689;Kliebergasse
+140;1;10;851;60200849;Matzleinsdorfer Platz
+140;1;11;427;60200267;Eichenstraße
+140;1;13;428;60200077;Arbeitergasse, Gürtel
+140;1;14;429;60200827;Margaretengürtel
+140;1;15;430;60200436;Gumpendorfer Straße
+140;1;16;481;60200833;Mariahilfer Gürtel
+140;1;18;483;60201468;Westbahnhof
+140;1;19;370;60201468;Westbahnhof
+141;2;0;293;60201425;St. Marx
+141;2;1;2016;60201425;St. Marx
+141;2;2;7556;60200763;St. Marx, Leberstraße
+141;2;4;844;60201486;Wildgansplatz
+141;2;5;845;60200400;Heinrich-Drimmel-Platz
+141;2;6;846;60200300;Fasangasse
+141;2;7;339;60201346;Quartier Belvedere
+141;2;9;847;60201349;Hauptbahnhof
+141;2;10;848;60200145;Blechturmgasse
+141;2;12;849;60200689;Kliebergasse
+141;2;14;851;60200849;Matzleinsdorfer Platz
+141;2;15;427;60200267;Eichenstraße
+141;2;17;428;60200077;Arbeitergasse, Gürtel
+141;2;18;429;60200827;Margaretengürtel
+141;2;19;430;60200436;Gumpendorfer Straße
+141;2;20;481;60200833;Mariahilfer Gürtel
+141;2;22;483;60201468;Westbahnhof
+141;2;23;370;60201468;Westbahnhof
+144;1;0;3431;60201910;Absberggasse
+144;1;1;3439;60201912;Hlawkagasse
+144;1;2;3437;60201016;Alfred-Adler-Straße
+144;1;3;57;60200905;Hauptbahnhof Ost
+144;1;5;111;60201346;Quartier Belvedere
+144;1;6;339;60201346;Quartier Belvedere
+144;1;8;847;60201349;Hauptbahnhof
+144;1;9;848;60200145;Blechturmgasse
+144;1;11;849;60200689;Kliebergasse
+144;1;13;851;60200849;Matzleinsdorfer Platz
+144;1;14;427;60200267;Eichenstraße
+144;1;16;428;60200077;Arbeitergasse, Gürtel
+144;1;17;429;60200827;Margaretengürtel
+144;1;18;430;60200436;Gumpendorfer Straße
+144;1;19;481;60200833;Mariahilfer Gürtel
+144;1;21;483;60201468;Westbahnhof
+144;1;22;485;60201413;Urban-Loritz-Platz
+144;1;23;460;60200188;Burggasse-Stadthalle
+145;1;0;3431;60201910;Absberggasse
+145;1;1;3439;60201912;Hlawkagasse
+145;1;2;3437;60201016;Alfred-Adler-Straße
+145;1;3;57;60200905;Hauptbahnhof Ost
+145;1;5;111;60201346;Quartier Belvedere
+145;1;6;304;60200300;Fasangasse
+145;1;7;834;60200400;Heinrich-Drimmel-Platz
+145;1;8;835;60201486;Wildgansplatz
+145;1;10;293;60201425;St. Marx
+145;1;11;2619;60201148;Viehmarktgasse
+145;1;12;836;60200115;Baumgasse
+145;1;13;837;60201199;Schlachthausgasse
+145;1;15;3602;60200821;Ludwig-Koeßler-Platz
+145;1;16;3603;60201568;Wasserwiese
+145;1;17;2632;60201296;Stadionbad
+145;1;18;3604;60201583;Ernst-Happel-Stadion
+145;1;19;2420;60201894;Stadion
+145;1;20;3605;60202502;Stadion U, Handelskai
+146;1;0;508;60200188;Burggasse-Stadthalle
+146;1;2;462;60201413;Urban-Loritz-Platz
+146;1;3;464;60201468;Westbahnhof
+146;1;5;482;60200833;Mariahilfer Gürtel
+146;1;6;396;60200436;Gumpendorfer Straße
+146;1;7;397;60200827;Margaretengürtel
+146;1;8;398;60200077;Arbeitergasse, Gürtel
+146;1;10;399;60200267;Eichenstraße
+146;1;12;400;60200849;Matzleinsdorfer Platz
+146;1;14;401;60201060;Knöllgasse
+146;1;15;407;60201598;Bernhardtstalgasse
+146;1;16;402;60200914;Neilreichgasse
+146;1;18;403;60201058;Quellenplatz
+146;1;19;404;60201095;Reumannplatz
+146;1;20;405;60200384;Gellertplatz
+146;1;22;406;60200001;Schrankenberggasse
+146;1;23;3435;60201910;Absberggasse
+146;1;24;3436;60201910;Absberggasse
+146;1;25;3431;60201910;Absberggasse
+146;1;26;3439;60201912;Hlawkagasse
+146;1;27;3437;60201016;Alfred-Adler-Straße
+146;1;28;57;60200905;Hauptbahnhof Ost
+146;1;30;111;60201346;Quartier Belvedere
+146;1;31;304;60200300;Fasangasse
+146;1;32;834;60200400;Heinrich-Drimmel-Platz
+146;1;33;835;60201486;Wildgansplatz
+146;1;35;293;60201425;St. Marx
+146;1;36;2619;60201148;Viehmarktgasse
+146;1;37;836;60200115;Baumgasse
+146;1;38;837;60201199;Schlachthausgasse
+146;1;40;3602;60200821;Ludwig-Koeßler-Platz
+146;1;41;3603;60201568;Wasserwiese
+146;1;42;2632;60201296;Stadionbad
+146;1;43;3604;60201583;Ernst-Happel-Stadion
+146;1;44;2420;60201894;Stadion
+146;1;45;3605;60202502;Stadion U, Handelskai
+147;2;0;4730;60201900;Matthäusgasse
+147;2;2;174;60200527;Hintere Zollamtsstraße
+147;2;4;175;60200845;Marxergasse
+147;2;5;176;60200743;Mitte-Landstraße
+147;2;6;334;60201218;Sechskrügelgasse
+147;2;7;335;60200929;Ungargasse, Neulinggasse
+147;2;8;336;60201091;Rennweg
+147;2;9;337;60200736;Kölblgasse
+147;2;10;2645;60200300;Fasangasse
+147;2;11;339;60201346;Quartier Belvedere
+147;2;13;847;60201349;Hauptbahnhof
+147;2;14;848;60200145;Blechturmgasse
+147;2;16;849;60200689;Kliebergasse
+147;2;18;851;60200849;Matzleinsdorfer Platz
+147;2;19;427;60200267;Eichenstraße
+147;2;21;428;60200077;Arbeitergasse, Gürtel
+147;2;22;429;60200827;Margaretengürtel
+147;2;23;430;60200436;Gumpendorfer Straße
+147;2;24;481;60200833;Mariahilfer Gürtel
+147;2;26;483;60201468;Westbahnhof
+147;2;27;485;60201413;Urban-Loritz-Platz
+147;2;28;460;60200188;Burggasse-Stadthalle
+148;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+148;1;1;301;60200211;Columbusplatz
+148;1;2;302;60201349;Hauptbahnhof
+148;1;4;303;60201346;Quartier Belvedere
+148;1;5;304;60200300;Fasangasse
+148;1;6;305;60200736;Kölblgasse
+148;1;8;306;60201091;Rennweg
+148;1;9;307;60200929;Ungargasse, Neulinggasse
+148;1;10;308;60201218;Sechskrügelgasse
+148;1;11;161;60200743;Mitte-Landstraße
+148;1;12;162;60200845;Marxergasse
+148;1;13;4730;60201900;Matthäusgasse
+149;2;0;4730;60201900;Matthäusgasse
+149;2;2;174;60200527;Hintere Zollamtsstraße
+149;2;4;175;60200845;Marxergasse
+149;2;5;176;60200743;Mitte-Landstraße
+149;2;6;334;60201218;Sechskrügelgasse
+149;2;7;335;60200929;Ungargasse, Neulinggasse
+149;2;8;336;60201091;Rennweg
+149;2;9;337;60200736;Kölblgasse
+149;2;10;2645;60200300;Fasangasse
+149;2;11;339;60201346;Quartier Belvedere
+149;2;13;847;60201349;Hauptbahnhof
+149;2;14;848;60200145;Blechturmgasse
+149;2;16;849;60200689;Kliebergasse
+149;2;18;851;60200849;Matzleinsdorfer Platz
+149;2;19;427;60200267;Eichenstraße
+149;2;21;428;60200077;Arbeitergasse, Gürtel
+149;2;22;429;60200827;Margaretengürtel
+149;2;23;430;60200436;Gumpendorfer Straße
+149;2;24;481;60200833;Mariahilfer Gürtel
+149;2;26;1531;60201468;Westbahnhof
+149;2;28;1548;60201566;Westbahnhof, Gerstnerstraße
+149;2;29;1532;60201306;Staglgasse
+149;2;31;1533;60200712;Geibelgasse
+149;2;32;1534;60201132;Rustengasse
+149;2;33;1535;60200067;Rudolfsheim, Anschützgasse
+149;2;35;1536;60201493;Winckelmannstraße
+150;2;0;837;60201199;Schlachthausgasse
+150;2;2;3602;60200821;Ludwig-Koeßler-Platz
+150;2;3;3568;60201199;Schlachthausgasse
+150;2;4;843;60200115;Baumgasse
+150;2;5;2620;60201148;Viehmarktgasse
+150;2;6;284;60201425;St. Marx
+150;2;8;844;60201486;Wildgansplatz
+150;2;9;845;60200400;Heinrich-Drimmel-Platz
+150;2;10;846;60200300;Fasangasse
+150;2;11;339;60201346;Quartier Belvedere
+150;2;13;340;60201349;Hauptbahnhof
+150;2;15;341;60200211;Columbusplatz
+150;2;16;342;60200136;Laxenburger Straße, Gudrunstraße
+151;1;0;300;60200136;Laxenburger Straße, Gudrunstraße
+151;1;1;301;60200211;Columbusplatz
+151;1;2;302;60201349;Hauptbahnhof
+151;1;4;303;60201346;Quartier Belvedere
+151;1;5;304;60200300;Fasangasse
+151;1;6;834;60200400;Heinrich-Drimmel-Platz
+151;1;7;835;60201486;Wildgansplatz
+151;1;9;293;60201425;St. Marx
+151;1;10;2619;60201148;Viehmarktgasse
+151;1;11;836;60200115;Baumgasse
+151;1;12;837;60201199;Schlachthausgasse
+155;2;0;7526;60201346;Quartier Belvedere
+155;2;2;111;60201346;Quartier Belvedere
+155;2;3;304;60200300;Fasangasse
+155;2;4;305;60200736;Kölblgasse
+155;2;6;306;60201091;Rennweg
+155;2;7;307;60200929;Ungargasse, Neulinggasse
+155;2;8;308;60201218;Sechskrügelgasse
+155;2;9;161;60200743;Mitte-Landstraße
+155;2;10;162;60200845;Marxergasse
+155;2;11;4730;60201900;Matthäusgasse
+156;1;0;508;60200188;Burggasse-Stadthalle
+156;1;2;462;60201413;Urban-Loritz-Platz
+156;1;3;464;60201468;Westbahnhof
+156;1;5;482;60200833;Mariahilfer Gürtel
+156;1;6;396;60200436;Gumpendorfer Straße
+156;1;7;397;60200827;Margaretengürtel
+156;1;8;398;60200077;Arbeitergasse, Gürtel
+156;1;10;399;60200267;Eichenstraße
+156;1;12;400;60200849;Matzleinsdorfer Platz
+156;1;14;401;60201060;Knöllgasse
+156;1;15;407;60201598;Bernhardtstalgasse
+156;1;16;402;60200914;Neilreichgasse
+156;1;18;403;60201058;Quellenplatz
+156;1;20;300;60200136;Laxenburger Straße, Gudrunstraße
+156;1;21;301;60200211;Columbusplatz
+156;1;22;302;60201349;Hauptbahnhof
+156;1;24;303;60201346;Quartier Belvedere
+156;1;25;304;60200300;Fasangasse
+156;1;26;305;60200736;Kölblgasse
+156;1;28;306;60201091;Rennweg
+156;1;29;307;60200929;Ungargasse, Neulinggasse
+156;1;30;308;60201218;Sechskrügelgasse
+156;1;31;161;60200743;Mitte-Landstraße
+156;1;32;162;60200845;Marxergasse
+156;1;33;4730;60201900;Matthäusgasse
+157;1;0;1878;60201312;Stefan-Fadinger-Platz
+157;1;1;1880;60201312;Stefan-Fadinger-Platz
+157;1;3;1881;60201494;Windtenstraße
+157;1;4;1882;60201392;Knöllgasse, Troststraße
+157;1;5;1883;60200225;Davidgasse
+157;1;7;1884;60201060;Knöllgasse
+157;1;9;426;60200849;Matzleinsdorfer Platz
+157;1;11;831;60200689;Kliebergasse
+157;1;12;832;60200145;Blechturmgasse
+157;1;13;833;60201349;Hauptbahnhof
+157;1;15;303;60201346;Quartier Belvedere
+157;1;16;304;60200300;Fasangasse
+157;1;17;305;60200736;Kölblgasse
+157;1;19;306;60201091;Rennweg
+157;1;20;307;60200929;Ungargasse, Neulinggasse
+157;1;21;308;60201218;Sechskrügelgasse
+157;1;22;161;60200743;Mitte-Landstraße
+157;1;23;162;60200845;Marxergasse
+157;1;24;4730;60201900;Matthäusgasse
+158;1;0;471;60200865;Dörfelstraße
+158;1;2;1748;60200103;Aßmayergasse
+158;1;3;1749;60200368;Flurschützstraße
+158;1;4;1750;60200844;Marx-Meidlinger-Straße
+158;1;6;399;60200267;Eichenstraße
+158;1;8;400;60200849;Matzleinsdorfer Platz
+158;1;10;831;60200689;Kliebergasse
+158;1;11;832;60200145;Blechturmgasse
+158;1;12;833;60201349;Hauptbahnhof
+158;1;14;303;60201346;Quartier Belvedere
+158;1;15;304;60200300;Fasangasse
+158;1;16;305;60200736;Kölblgasse
+158;1;18;306;60201091;Rennweg
+158;1;19;307;60200929;Ungargasse, Neulinggasse
+158;1;20;308;60201218;Sechskrügelgasse
+158;1;21;161;60200743;Mitte-Landstraße
+158;1;22;162;60200845;Marxergasse
+158;1;23;4730;60201900;Matthäusgasse
+159;2;0;370;60201468;Westbahnhof
+159;2;2;482;60200833;Mariahilfer Gürtel
+159;2;3;396;60200436;Gumpendorfer Straße
+159;2;4;397;60200827;Margaretengürtel
+159;2;5;398;60200077;Arbeitergasse, Gürtel
+159;2;7;399;60200267;Eichenstraße
+159;2;9;400;60200849;Matzleinsdorfer Platz
+159;2;11;831;60200689;Kliebergasse
+159;2;12;832;60200145;Blechturmgasse
+159;2;13;833;60201349;Hauptbahnhof
+159;2;15;303;60201346;Quartier Belvedere
+159;2;16;304;60200300;Fasangasse
+159;2;17;305;60200736;Kölblgasse
+159;2;19;306;60201091;Rennweg
+159;2;20;307;60200929;Ungargasse, Neulinggasse
+159;2;21;308;60201218;Sechskrügelgasse
+159;2;22;161;60200743;Mitte-Landstraße
+159;2;23;162;60200845;Marxergasse
+159;2;24;4730;60201900;Matthäusgasse
+160;1;0;508;60200188;Burggasse-Stadthalle
+160;1;2;462;60201413;Urban-Loritz-Platz
+160;1;3;464;60201468;Westbahnhof
+160;1;5;482;60200833;Mariahilfer Gürtel
+160;1;6;396;60200436;Gumpendorfer Straße
+160;1;7;397;60200827;Margaretengürtel
+160;1;8;398;60200077;Arbeitergasse, Gürtel
+160;1;10;399;60200267;Eichenstraße
+160;1;12;400;60200849;Matzleinsdorfer Platz
+160;1;14;401;60201060;Knöllgasse
+160;1;15;407;60201598;Bernhardtstalgasse
+160;1;16;402;60200914;Neilreichgasse
+160;1;18;403;60201058;Quellenplatz
+160;1;20;300;60200136;Laxenburger Straße, Gudrunstraße
+160;1;21;301;60200211;Columbusplatz
+160;1;22;302;60201349;Hauptbahnhof
+160;1;24;303;60201346;Quartier Belvedere
+160;1;25;304;60200300;Fasangasse
+160;1;26;834;60200400;Heinrich-Drimmel-Platz
+160;1;27;835;60201486;Wildgansplatz
+160;1;29;293;60201425;St. Marx
+161;1;0;1878;60201312;Stefan-Fadinger-Platz
+161;1;1;1880;60201312;Stefan-Fadinger-Platz
+161;1;3;1881;60201494;Windtenstraße
+161;1;4;1882;60201392;Knöllgasse, Troststraße
+161;1;5;1883;60200225;Davidgasse
+161;1;7;1884;60201060;Knöllgasse
+161;1;9;426;60200849;Matzleinsdorfer Platz
+161;1;11;831;60200689;Kliebergasse
+161;1;12;832;60200145;Blechturmgasse
+161;1;13;833;60201349;Hauptbahnhof
+161;1;15;303;60201346;Quartier Belvedere
+161;1;16;304;60200300;Fasangasse
+161;1;17;834;60200400;Heinrich-Drimmel-Platz
+161;1;18;835;60201486;Wildgansplatz
+161;1;20;293;60201425;St. Marx
+161;1;21;2619;60201148;Viehmarktgasse
+161;1;22;836;60200115;Baumgasse
+161;1;23;837;60201199;Schlachthausgasse
+161;1;25;3602;60200821;Ludwig-Koeßler-Platz
+161;1;26;3603;60201568;Wasserwiese
+161;1;27;2632;60201296;Stadionbad
+161;1;28;3604;60201583;Ernst-Happel-Stadion
+161;1;29;2420;60201894;Stadion
+161;1;30;3605;60202502;Stadion U, Handelskai
+181;1;1;6010;60202910;Betriebshof Favoriten
+181;1;3;300;60200136;Laxenburger Straße, Gudrunstraße
+193;1;0;7526;60201346;Quartier Belvedere
+193;1;2;111;60201346;Quartier Belvedere
+193;1;3;304;60200300;Fasangasse
+193;1;4;305;60200736;Kölblgasse
+193;1;6;306;60201091;Rennweg
+193;1;7;307;60200929;Ungargasse, Neulinggasse
+193;1;8;308;60201218;Sechskrügelgasse
+193;1;9;161;60200743;Mitte-Landstraße
+193;1;10;162;60200845;Marxergasse
+193;1;11;4730;60201900;Matthäusgasse
+194;1;1;6010;60202910;Betriebshof Favoriten
+194;1;3;300;60200136;Laxenburger Straße, Gudrunstraße
+194;1;4;301;60200211;Columbusplatz
+194;1;5;302;60201349;Hauptbahnhof
+194;1;7;303;60201346;Quartier Belvedere
+194;1;8;304;60200300;Fasangasse
+194;1;9;305;60200736;Kölblgasse
+194;1;11;306;60201091;Rennweg
+194;1;12;307;60200929;Ungargasse, Neulinggasse
+194;1;13;308;60201218;Sechskrügelgasse
+194;1;14;161;60200743;Mitte-Landstraße
+194;1;15;162;60200845;Marxergasse
+194;1;16;4730;60201900;Matthäusgasse
+197;2;0;7526;60201346;Quartier Belvedere
+197;2;2;111;60201346;Quartier Belvedere
+197;2;3;304;60200300;Fasangasse
+197;2;4;834;60200400;Heinrich-Drimmel-Platz
+197;2;5;835;60201486;Wildgansplatz
+197;2;7;293;60201425;St. Marx
+198;1;0;508;60200188;Burggasse-Stadthalle
+198;1;2;462;60201413;Urban-Loritz-Platz
+198;1;3;464;60201468;Westbahnhof
+198;1;5;482;60200833;Mariahilfer Gürtel
+198;1;6;396;60200436;Gumpendorfer Straße
+198;1;7;397;60200827;Margaretengürtel
+198;1;8;398;60200077;Arbeitergasse, Gürtel
+198;1;10;399;60200267;Eichenstraße
+198;1;12;400;60200849;Matzleinsdorfer Platz
+198;1;14;401;60201060;Knöllgasse
+198;1;15;407;60201598;Bernhardtstalgasse
+198;1;16;402;60200914;Neilreichgasse
+198;1;18;403;60201058;Quellenplatz
+198;1;19;404;60201095;Reumannplatz
+198;1;20;405;60200384;Gellertplatz
+198;1;22;406;60200001;Schrankenberggasse
+198;1;23;3435;60201910;Absberggasse
+198;1;24;3436;60201910;Absberggasse
+198;1;25;3431;60201910;Absberggasse
+198;1;26;3439;60201912;Hlawkagasse
+198;1;27;3437;60201016;Alfred-Adler-Straße
+198;1;28;57;60200905;Hauptbahnhof Ost
+198;1;30;111;60201346;Quartier Belvedere
+198;1;31;304;60200300;Fasangasse
+198;1;32;834;60200400;Heinrich-Drimmel-Platz
+198;1;33;835;60201486;Wildgansplatz
+198;1;35;293;60201425;St. Marx
+199;1;0;3431;60201910;Absberggasse
+199;1;1;3439;60201912;Hlawkagasse
+199;1;2;3437;60201016;Alfred-Adler-Straße
+199;1;3;57;60200905;Hauptbahnhof Ost
+199;1;5;111;60201346;Quartier Belvedere
+199;1;6;304;60200300;Fasangasse
+199;1;7;834;60200400;Heinrich-Drimmel-Platz
+199;1;8;835;60201486;Wildgansplatz
+199;1;10;293;60201425;St. Marx
+200;1;0;2243;60201095;Reumannplatz
+200;1;2;423;60201058;Quellenplatz
+200;1;4;300;60200136;Laxenburger Straße, Gudrunstraße
+200;1;5;301;60200211;Columbusplatz
+200;1;6;302;60201349;Hauptbahnhof
+200;1;8;303;60201346;Quartier Belvedere
+200;1;9;304;60200300;Fasangasse
+200;1;10;834;60200400;Heinrich-Drimmel-Platz
+200;1;11;835;60201486;Wildgansplatz
+200;1;13;293;60201425;St. Marx
+201;1;0;6409;60202500;Leebgasse, Siccardsburgg.
+201;1;2;300;60200136;Laxenburger Straße, Gudrunstraße
+201;1;3;301;60200211;Columbusplatz
+201;1;4;302;60201349;Hauptbahnhof
+201;1;6;303;60201346;Quartier Belvedere
+201;1;7;304;60200300;Fasangasse
+201;1;8;834;60200400;Heinrich-Drimmel-Platz
+201;1;9;835;60201486;Wildgansplatz
+201;1;11;293;60201425;St. Marx
+202;1;0;370;60201468;Westbahnhof
+202;1;2;482;60200833;Mariahilfer Gürtel
+202;1;3;396;60200436;Gumpendorfer Straße
+202;1;4;397;60200827;Margaretengürtel
+202;1;5;398;60200077;Arbeitergasse, Gürtel
+202;1;7;399;60200267;Eichenstraße
+202;1;9;400;60200849;Matzleinsdorfer Platz
+202;1;11;831;60200689;Kliebergasse
+202;1;12;832;60200145;Blechturmgasse
+202;1;13;833;60201349;Hauptbahnhof
+202;1;15;303;60201346;Quartier Belvedere
+202;1;16;304;60200300;Fasangasse
+202;1;17;834;60200400;Heinrich-Drimmel-Platz
+202;1;18;835;60201486;Wildgansplatz
+202;1;20;293;60201425;St. Marx
+203;2;0;471;60200865;Dörfelstraße
+203;2;2;1748;60200103;Aßmayergasse
+203;2;3;1749;60200368;Flurschützstraße
+203;2;4;1750;60200844;Marx-Meidlinger-Straße
+203;2;6;428;60200077;Arbeitergasse, Gürtel
+203;2;7;429;60200827;Margaretengürtel
+203;2;8;430;60200436;Gumpendorfer Straße
+203;2;9;481;60200833;Mariahilfer Gürtel
+203;2;11;483;60201468;Westbahnhof
+203;2;12;485;60201413;Urban-Loritz-Platz
+203;2;13;460;60200188;Burggasse-Stadthalle
+204;2;0;3605;60202502;Stadion U, Handelskai
+204;2;1;3606;60201978;Dr.-Natterer-Gasse
+204;2;2;2422;60201894;Stadion
+204;2;3;3607;60201583;Ernst-Happel-Stadion
+204;2;4;2750;60201296;Stadionbad
+204;2;5;3608;60201568;Wasserwiese
+204;2;6;3609;60200821;Ludwig-Koeßler-Platz
+204;2;7;3568;60201199;Schlachthausgasse
+204;2;8;843;60200115;Baumgasse
+204;2;9;2620;60201148;Viehmarktgasse
+204;2;10;284;60201425;St. Marx
+204;2;12;844;60201486;Wildgansplatz
+204;2;13;845;60200400;Heinrich-Drimmel-Platz
+204;2;14;846;60200300;Fasangasse
+204;2;15;339;60201346;Quartier Belvedere
+204;2;17;847;60201349;Hauptbahnhof
+204;2;18;848;60200145;Blechturmgasse
+204;2;20;849;60200689;Kliebergasse
+204;2;22;851;60200849;Matzleinsdorfer Platz
+204;2;23;427;60200267;Eichenstraße
+204;2;25;1716;60200844;Marx-Meidlinger-Straße
+204;2;27;1717;60200368;Flurschützstraße
+204;2;28;1718;60200103;Aßmayergasse
+204;2;29;471;60200865;Dörfelstraße
+205;2;0;1878;60201312;Stefan-Fadinger-Platz
+205;2;1;1880;60201312;Stefan-Fadinger-Platz
+205;2;3;1881;60201494;Windtenstraße
+205;2;4;1882;60201392;Knöllgasse, Troststraße
+205;2;5;1883;60200225;Davidgasse
+205;2;7;1884;60201060;Knöllgasse
+205;2;9;426;60200849;Matzleinsdorfer Platz
+205;2;10;427;60200267;Eichenstraße
+205;2;12;428;60200077;Arbeitergasse, Gürtel
+205;2;13;429;60200827;Margaretengürtel
+205;2;14;430;60200436;Gumpendorfer Straße
+205;2;15;481;60200833;Mariahilfer Gürtel
+205;2;17;483;60201468;Westbahnhof
+205;2;18;485;60201413;Urban-Loritz-Platz
+205;2;19;460;60200188;Burggasse-Stadthalle
+207;1;0;471;60200865;Dörfelstraße
+207;1;2;1748;60200103;Aßmayergasse
+207;1;3;1749;60200368;Flurschützstraße
+207;1;4;1750;60200844;Marx-Meidlinger-Straße
+207;1;6;399;60200267;Eichenstraße
+207;1;8;400;60200849;Matzleinsdorfer Platz
+207;1;10;831;60200689;Kliebergasse
+207;1;11;832;60200145;Blechturmgasse
+207;1;12;833;60201349;Hauptbahnhof
+207;1;14;303;60201346;Quartier Belvedere
+207;1;15;304;60200300;Fasangasse
+207;1;16;834;60200400;Heinrich-Drimmel-Platz
+207;1;17;835;60201486;Wildgansplatz
+207;1;19;293;60201425;St. Marx
+208;1;0;1878;60201312;Stefan-Fadinger-Platz
+208;1;1;1880;60201312;Stefan-Fadinger-Platz
+208;1;3;1881;60201494;Windtenstraße
+208;1;4;1882;60201392;Knöllgasse, Troststraße
+208;1;5;1883;60200225;Davidgasse
+208;1;7;1884;60201060;Knöllgasse
+208;1;9;426;60200849;Matzleinsdorfer Platz
+208;1;11;831;60200689;Kliebergasse
+208;1;12;832;60200145;Blechturmgasse
+208;1;13;833;60201349;Hauptbahnhof
+208;1;15;303;60201346;Quartier Belvedere
+208;1;16;304;60200300;Fasangasse
+208;1;17;834;60200400;Heinrich-Drimmel-Platz
+208;1;18;835;60201486;Wildgansplatz
+208;1;20;293;60201425;St. Marx
+209;2;0;7556;60200763;St. Marx, Leberstraße
+209;2;2;844;60201486;Wildgansplatz
+209;2;3;845;60200400;Heinrich-Drimmel-Platz
+209;2;4;846;60200300;Fasangasse
+209;2;5;339;60201346;Quartier Belvedere
+209;2;7;847;60201349;Hauptbahnhof
+209;2;8;848;60200145;Blechturmgasse
+209;2;10;849;60200689;Kliebergasse
+209;2;12;851;60200849;Matzleinsdorfer Platz
+209;2;13;427;60200267;Eichenstraße
+209;2;15;428;60200077;Arbeitergasse, Gürtel
+209;2;16;429;60200827;Margaretengürtel
+209;2;17;430;60200436;Gumpendorfer Straße
+209;2;18;481;60200833;Mariahilfer Gürtel
+209;2;20;483;60201468;Westbahnhof
+209;2;21;485;60201413;Urban-Loritz-Platz
+209;2;22;460;60200188;Burggasse-Stadthalle
+211;2;0;370;60201468;Westbahnhof
+211;2;2;483;60201468;Westbahnhof
+211;2;3;485;60201413;Urban-Loritz-Platz
+211;2;4;460;60200188;Burggasse-Stadthalle
+217;2;0;2243;60201095;Reumannplatz
+217;2;2;423;60201058;Quellenplatz
+217;2;3;424;60200914;Neilreichgasse
+217;2;4;411;60201598;Bernhardtstalgasse
+217;2;6;425;60201060;Knöllgasse
+217;2;8;426;60200849;Matzleinsdorfer Platz
+217;2;9;427;60200267;Eichenstraße
+217;2;11;428;60200077;Arbeitergasse, Gürtel
+217;2;12;429;60200827;Margaretengürtel
+217;2;13;430;60200436;Gumpendorfer Straße
+217;2;14;481;60200833;Mariahilfer Gürtel
+217;2;16;483;60201468;Westbahnhof
+217;2;17;485;60201413;Urban-Loritz-Platz
+217;2;18;460;60200188;Burggasse-Stadthalle
+225;2;0;475;60200895;Murlingengasse
+225;2;1;471;60200865;Dörfelstraße
+225;2;3;1748;60200103;Aßmayergasse
+225;2;4;1749;60200368;Flurschützstraße
+225;2;5;1750;60200844;Marx-Meidlinger-Straße
+225;2;7;428;60200077;Arbeitergasse, Gürtel
+225;2;8;429;60200827;Margaretengürtel
+225;2;9;430;60200436;Gumpendorfer Straße
+225;2;10;481;60200833;Mariahilfer Gürtel
+225;2;12;483;60201468;Westbahnhof
+225;2;13;485;60201413;Urban-Loritz-Platz
+225;2;14;460;60200188;Burggasse-Stadthalle
+231;2;0;2243;60201095;Reumannplatz
+231;2;2;423;60201058;Quellenplatz
+231;2;3;424;60200914;Neilreichgasse
+231;2;4;411;60201598;Bernhardtstalgasse
+231;2;6;425;60201060;Knöllgasse
+231;2;8;426;60200849;Matzleinsdorfer Platz
+231;2;10;831;60200689;Kliebergasse
+231;2;11;832;60200145;Blechturmgasse
+231;2;12;833;60201349;Hauptbahnhof
+231;2;14;303;60201346;Quartier Belvedere
+231;2;15;304;60200300;Fasangasse
+231;2;16;834;60200400;Heinrich-Drimmel-Platz
+231;2;17;835;60201486;Wildgansplatz
+231;2;19;293;60201425;St. Marx
+231;2;20;2619;60201148;Viehmarktgasse
+231;2;21;836;60200115;Baumgasse
+231;2;22;837;60201199;Schlachthausgasse
+231;2;24;3602;60200821;Ludwig-Koeßler-Platz
+231;2;25;3603;60201568;Wasserwiese
+231;2;26;2632;60201296;Stadionbad
+231;2;27;3604;60201583;Ernst-Happel-Stadion
+231;2;28;2420;60201894;Stadion
+231;2;29;3605;60202502;Stadion U, Handelskai
+236;2;0;3604;60201583;Ernst-Happel-Stadion
+236;2;1;2750;60201296;Stadionbad
+236;2;2;3608;60201568;Wasserwiese
+236;2;3;3609;60200821;Ludwig-Koeßler-Platz
+236;2;4;3568;60201199;Schlachthausgasse
+236;2;5;843;60200115;Baumgasse
+236;2;6;2620;60201148;Viehmarktgasse
+236;2;7;284;60201425;St. Marx
+236;2;9;844;60201486;Wildgansplatz
+236;2;10;845;60200400;Heinrich-Drimmel-Platz
+236;2;11;846;60200300;Fasangasse
+236;2;12;339;60201346;Quartier Belvedere
+236;2;14;847;60201349;Hauptbahnhof
+236;2;15;848;60200145;Blechturmgasse
+236;2;17;849;60200689;Kliebergasse
+236;2;19;851;60200849;Matzleinsdorfer Platz
+236;2;20;427;60200267;Eichenstraße
+236;2;22;428;60200077;Arbeitergasse, Gürtel
+236;2;23;429;60200827;Margaretengürtel
+236;2;24;430;60200436;Gumpendorfer Straße
+236;2;25;481;60200833;Mariahilfer Gürtel
+236;2;27;483;60201468;Westbahnhof
+236;2;28;485;60201413;Urban-Loritz-Platz
+236;2;29;460;60200188;Burggasse-Stadthalle
+238;1;0;2243;60201095;Reumannplatz
+238;1;2;423;60201058;Quellenplatz
+238;1;4;300;60200136;Laxenburger Straße, Gudrunstraße
+238;1;5;301;60200211;Columbusplatz
+238;1;6;302;60201349;Hauptbahnhof
+238;1;8;303;60201346;Quartier Belvedere
+238;1;9;304;60200300;Fasangasse
+238;1;10;834;60200400;Heinrich-Drimmel-Platz
+238;1;11;835;60201486;Wildgansplatz
+238;1;13;293;60201425;St. Marx
+238;1;14;2619;60201148;Viehmarktgasse
+238;1;15;836;60200115;Baumgasse
+238;1;16;837;60201199;Schlachthausgasse
+238;1;18;3602;60200821;Ludwig-Koeßler-Platz
+238;1;19;3603;60201568;Wasserwiese
+238;1;20;2632;60201296;Stadionbad
+238;1;21;3604;60201583;Ernst-Happel-Stadion
+238;1;22;2420;60201894;Stadion
+238;1;23;3605;60202502;Stadion U, Handelskai
+242;2;1;6008;60202915;Betriebshof Rudolfsheim
+242;2;2;1559;60200067;Rudolfsheim, Anschützgasse
+249;2;0;837;60201199;Schlachthausgasse
+249;2;2;3602;60200821;Ludwig-Koeßler-Platz
+249;2;3;3568;60201199;Schlachthausgasse
+249;2;4;843;60200115;Baumgasse
+249;2;5;2620;60201148;Viehmarktgasse
+249;2;6;284;60201425;St. Marx
+249;2;8;844;60201486;Wildgansplatz
+249;2;9;845;60200400;Heinrich-Drimmel-Platz
+249;2;10;846;60200300;Fasangasse
+249;2;11;339;60201346;Quartier Belvedere
+249;2;13;847;60201349;Hauptbahnhof
+249;2;14;848;60200145;Blechturmgasse
+249;2;16;849;60200689;Kliebergasse
+249;2;18;851;60200849;Matzleinsdorfer Platz
+249;2;19;427;60200267;Eichenstraße
+249;2;21;428;60200077;Arbeitergasse, Gürtel
+249;2;22;429;60200827;Margaretengürtel
+249;2;23;430;60200436;Gumpendorfer Straße
+249;2;24;481;60200833;Mariahilfer Gürtel
+249;2;26;483;60201468;Westbahnhof
+249;2;27;485;60201413;Urban-Loritz-Platz
+249;2;28;460;60200188;Burggasse-Stadthalle
+262;2;1;6008;60202915;Betriebshof Rudolfsheim
+262;2;2;7008;60200067;Rudolfsheim, Anschützgasse
+282;1;1;6010;60202910;Betriebshof Favoriten
+282;1;3;3713;60202500;Leebgasse, Siccardsburgg.
+307;2;0;7526;60201346;Quartier Belvedere
+307;2;2;339;60201346;Quartier Belvedere
+307;2;4;847;60201349;Hauptbahnhof
+307;2;5;848;60200145;Blechturmgasse
+307;2;7;849;60200689;Kliebergasse
+307;2;9;851;60200849;Matzleinsdorfer Platz
+307;2;10;427;60200267;Eichenstraße
+307;2;12;428;60200077;Arbeitergasse, Gürtel
+307;2;13;429;60200827;Margaretengürtel
+307;2;14;430;60200436;Gumpendorfer Straße
+307;2;15;481;60200833;Mariahilfer Gürtel
+307;2;17;483;60201468;Westbahnhof
+307;2;18;485;60201413;Urban-Loritz-Platz
+307;2;19;460;60200188;Burggasse-Stadthalle
+400;2;0;3498;60201583;Ernst-Happel-Stadion
+400;2;1;3568;60201199;Schlachthausgasse
+400;2;2;843;60200115;Baumgasse
+400;2;3;2620;60201148;Viehmarktgasse
+400;2;4;284;60201425;St. Marx
+400;2;6;844;60201486;Wildgansplatz
+400;2;7;845;60200400;Heinrich-Drimmel-Platz
+400;2;8;846;60200300;Fasangasse
+400;2;9;339;60201346;Quartier Belvedere
+400;2;11;847;60201349;Hauptbahnhof
+400;2;12;848;60200145;Blechturmgasse
+400;2;14;849;60200689;Kliebergasse
+400;2;16;851;60200849;Matzleinsdorfer Platz
+400;2;17;427;60200267;Eichenstraße
+400;2;19;428;60200077;Arbeitergasse, Gürtel
+400;2;20;429;60200827;Margaretengürtel
+400;2;21;430;60200436;Gumpendorfer Straße
+400;2;22;481;60200833;Mariahilfer Gürtel
+400;2;24;483;60201468;Westbahnhof
+400;2;25;485;60201413;Urban-Loritz-Platz
+400;2;26;460;60200188;Burggasse-Stadthalle
+401;2;0;3498;60201583;Ernst-Happel-Stadion
+401;2;1;3568;60201199;Schlachthausgasse
+401;2;2;843;60200115;Baumgasse
+401;2;3;2620;60201148;Viehmarktgasse
+401;2;4;284;60201425;St. Marx
+401;2;6;844;60201486;Wildgansplatz
+401;2;7;845;60200400;Heinrich-Drimmel-Platz
+401;2;8;846;60200300;Fasangasse
+401;2;9;339;60201346;Quartier Belvedere
+401;2;11;340;60201349;Hauptbahnhof
+401;2;13;341;60200211;Columbusplatz
+401;2;14;342;60200136;Laxenburger Straße, Gudrunstraße
+402;2;0;3498;60201583;Ernst-Happel-Stadion
+402;2;1;3568;60201199;Schlachthausgasse
+402;2;2;843;60200115;Baumgasse
+402;2;3;2620;60201148;Viehmarktgasse
+402;2;4;284;60201425;St. Marx
+402;2;6;844;60201486;Wildgansplatz
+402;2;7;845;60200400;Heinrich-Drimmel-Platz
+402;2;8;846;60200300;Fasangasse
+402;2;9;339;60201346;Quartier Belvedere
+402;2;11;847;60201349;Hauptbahnhof
+402;2;12;848;60200145;Blechturmgasse
+402;2;14;849;60200689;Kliebergasse
+402;2;16;851;60200849;Matzleinsdorfer Platz
+402;2;17;427;60200267;Eichenstraße
+402;2;19;428;60200077;Arbeitergasse, Gürtel
+402;2;20;429;60200827;Margaretengürtel
+402;2;21;430;60200436;Gumpendorfer Straße
+402;2;22;481;60200833;Mariahilfer Gürtel
+402;2;24;1531;60201468;Westbahnhof
+402;2;26;1548;60201566;Westbahnhof, Gerstnerstraße
+402;2;27;1532;60201306;Staglgasse
+402;2;29;1533;60200712;Geibelgasse
+402;2;30;1534;60201132;Rustengasse
+402;2;31;1535;60200067;Rudolfsheim, Anschützgasse
+402;2;33;1536;60201493;Winckelmannstraße
+403;1;0;508;60200188;Burggasse-Stadthalle
+403;1;2;462;60201413;Urban-Loritz-Platz
+403;1;3;464;60201468;Westbahnhof
+403;1;5;482;60200833;Mariahilfer Gürtel
+403;1;6;396;60200436;Gumpendorfer Straße
+403;1;7;397;60200827;Margaretengürtel
+403;1;8;398;60200077;Arbeitergasse, Gürtel
+403;1;10;399;60200267;Eichenstraße
+403;1;12;400;60200849;Matzleinsdorfer Platz
+403;1;14;831;60200689;Kliebergasse
+403;1;15;832;60200145;Blechturmgasse
+403;1;16;833;60201349;Hauptbahnhof
+403;1;18;303;60201346;Quartier Belvedere
+403;1;19;304;60200300;Fasangasse
+403;1;20;834;60200400;Heinrich-Drimmel-Platz
+403;1;21;835;60201486;Wildgansplatz
+403;1;23;293;60201425;St. Marx
+403;1;24;2619;60201148;Viehmarktgasse
+403;1;25;836;60200115;Baumgasse
+403;1;26;837;60201199;Schlachthausgasse
+403;1;27;3498;60201583;Ernst-Happel-Stadion
+404;2;0;3498;60201583;Ernst-Happel-Stadion
+404;2;1;3568;60201199;Schlachthausgasse
+404;2;2;843;60200115;Baumgasse
+404;2;3;2620;60201148;Viehmarktgasse
+404;2;4;2016;60201425;St. Marx
+404;2;5;7556;60200763;St. Marx, Leberstraße
+405;1;0;7556;60200763;St. Marx, Leberstraße
+405;1;2;293;60201425;St. Marx
+405;1;3;2619;60201148;Viehmarktgasse
+405;1;4;836;60200115;Baumgasse
+405;1;5;837;60201199;Schlachthausgasse
+405;1;6;3498;60201583;Ernst-Happel-Stadion
+770;2;0;423;60201058;Quellenplatz
+771;2;0;1536;60201493;Winckelmannstraße
+772;2;0;342;60200136;Laxenburger Straße, Gudrunstraße
+773;2;0;3712;60202500;Leebgasse, Siccardsburgg.
+775;2;0;1536;60201493;Winckelmannstraße
+776;2;0;343;60201058;Quellenplatz
+777;2;0;571;60201158;Linzer Straße
+778;2;0;3712;60202500;Leebgasse, Siccardsburgg.
+778;2;2;6409;60202500;Leebgasse, Siccardsburgg.
+779;1;0;6409;60202500;Leebgasse, Siccardsburgg.
+779;1;2;3713;60202500;Leebgasse, Siccardsburgg.
+901;2;0;460;60200188;Burggasse-Stadthalle
+901;2;1;508;60200188;Burggasse-Stadthalle
+904;2;0;342;60200136;Laxenburger Straße, Gudrunstraße
+904;2;1;343;60201058;Quellenplatz
+908;2;0;343;60201058;Quellenplatz
+908;2;2;6409;60202500;Leebgasse, Siccardsburgg.

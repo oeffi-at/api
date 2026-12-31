@@ -1,0 +1,101 @@
+// SPDX-FileCopyrightText: 2026 Klaus Kirnbauer
+// SPDX-License-Identifier: AGPL-3.0-only
+
+import { safeFetch } from '../../platform/http/safe-http-client.js'
+import type {
+  StaticTransitDataBatch,
+  StaticTransitDataProvider,
+} from '../../modules/shared/static-transit-data-provider.js'
+import { checkWfsCompleteness, mapLinesWfs, mapStationsWfs } from './static-data-mapping.js'
+
+export interface WienerLinienStaticDataConfig {
+  linesWfsUrl: string
+  stationsWfsUrl: string
+  connectTimeoutMs: number
+  totalTimeoutMs: number
+  maxBytes: number
+  /** Called when a feed is rejected as a detectably partial result set — the job logs it. */
+  onIncomplete?: (feed: 'lines' | 'stations', reason: string) => void
+}
+
+async function fetchJson(
+  url: string,
+  config: WienerLinienStaticDataConfig,
+  fetchImpl?: typeof fetch,
+): Promise<unknown> {
+  const host = new URL(url).hostname
+
+  const result = await safeFetch(
+    url,
+    {
+      allowedHosts: [host],
+      connectTimeoutMs: config.connectTimeoutMs,
+      totalTimeoutMs: config.totalTimeoutMs,
+      maxBytes: config.maxBytes,
+    },
+    fetchImpl,
+  )
+  if (!result) {
+    return null
+  }
+
+  try {
+    return JSON.parse(result.body.toString('utf-8')) as unknown
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Fetches Vienna's public Open Data WFS feeds for Wiener Linien's static
+ * network (line geometry + stops) — `data.wien.gv.at`, not
+ * `wienerlinien.at`'s own real-time OGD API (a different host, see
+ * WL_STATIC_*_WFS_URL in platform/config/env.ts). Implements the
+ * StaticTransitDataProvider capability (modules/shared/), alongside
+ * WienerLinienDisruptionProvider's separate DisruptionProvider capability
+ * — same provider, two small capabilities (docs/ARCHITECTURE.md §4).
+ *
+ * Fail-closed: both feeds must fetch and parse successfully, or the whole
+ * batch is `null` — never persists a half-updated dataset (see
+ * modules/shared/static-transit-data-provider.ts's module doc). The same
+ * holds for a feed whose own WFS metadata says it is only part of the
+ * result set (checkWfsCompleteness) — such a batch never reaches stop
+ * reconciliation or the deletion guard.
+ */
+export class WienerLinienStaticDataProvider implements StaticTransitDataProvider {
+  readonly providerId = 'wiener-linien'
+
+  constructor(
+    private readonly config: WienerLinienStaticDataConfig,
+    private readonly fetchImpl?: typeof fetch,
+  ) {}
+
+  async fetchStaticData(): Promise<StaticTransitDataBatch | null> {
+    const [linesRaw, stationsRaw] = await Promise.all([
+      fetchJson(this.config.linesWfsUrl, this.config, this.fetchImpl),
+      fetchJson(this.config.stationsWfsUrl, this.config, this.fetchImpl),
+    ])
+    if (linesRaw === null || stationsRaw === null) {
+      return null
+    }
+
+    for (const [feed, raw] of [
+      ['lines', linesRaw],
+      ['stations', stationsRaw],
+    ] as const) {
+      const completeness = checkWfsCompleteness(raw)
+      if (!completeness.complete) {
+        this.config.onIncomplete?.(feed, completeness.reason ?? 'unvollstaendig')
+        return null
+      }
+    }
+
+    const lineGeometries = mapLinesWfs(linesRaw)
+    const stops = mapStationsWfs(stationsRaw)
+    if (lineGeometries === null || stops === null) {
+      return null
+    }
+
+    return { stops, lineGeometries }
+  }
+}

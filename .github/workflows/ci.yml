@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint, typecheck, unit tests, OpenAPI drift
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm typecheck
+      - run: pnpm test
+
+      - run: pnpm openapi:generate
+      - run: pnpm openapi:check
+
+  integration:
+    name: Integration tests (PostgreSQL/PostGIS + Redis)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgis/postgis:16-3.4
+        env:
+          POSTGRES_DB: oeffi_api
+          POSTGRES_USER: oeffi_api
+          POSTGRES_PASSWORD: oeffi_api
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U oeffi_api"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+      # Nur damit die Cache-Tests (tests/integration/cache.integration.test.ts)
+      # überhaupt laufen können — der Cache selbst bleibt optional (ADR-0021).
+      # Ohne REDIS_URL überspringen sie sich.
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      NODE_ENV: test
+      DB_HOST: localhost
+      DB_PORT: 5432
+      DB_NAME: oeffi_api
+      DB_USER: oeffi_api
+      DB_PASSWORD: oeffi_api
+      DB_SSL: 'false'
+      REDIS_URL: redis://localhost:6379
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: '.nvmrc'
+          cache: 'pnpm'
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm build
+      - run: pnpm migrate
+      # Zuerst OHNE Redis: Redis ist optional (ADR-0021), und dass die
+      # Suite darin unverändert grün ist, ist die eigentliche Zusage von
+      # ADR-0021 ("ohne REDIS_URL verhält sich alles wie vorher").
+      - run: pnpm test:integration
+        env:
+          REDIS_URL: ''
+      - run: pnpm test:integration
