@@ -67,9 +67,10 @@ export async function loadLinkTargets(
 ): Promise<{ stations: LinkStation[]; platforms: LinkPlatform[] }> {
   const stations = await db
     .selectFrom('monitor_stations')
-    .select(['id', 'diva', 'lat', 'lon'])
+    .select(['id', 'diva', 'dhid', 'lat', 'lon'])
     .where('deleted', '=', false)
-    // Linking by DHID for other regions follows in Task 4e (ADR-0057).
+    // Vienna only for now; feeds of other regions link to theirs once
+    // their timetables are imported (ADR-0057).
     .where(stationInRegion())
     .execute()
   const platforms = await db

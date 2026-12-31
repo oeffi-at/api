@@ -10,7 +10,13 @@
  * `at:49:1184` ↔ DIVA 60201184, `at:43:3121` ↔ 60203121 (Baden
  * Josefsplatz). Measured 2026-12-13: 4,307 of 4,348 Wiener Linien stops and
  * all 50 ÖBB stations in Vienna resolve this way. Outside the VOR area the
- * numbers are a different series and are never mapped.
+ * numbers are a different series and are never computed.
+ *
+ * First choice is the station's own DHID (`monitor_stations.dhid`, from the
+ * MVO station register, ADR-0057): the station is the first three parts of
+ * the stop id (`at:46:3040:0:1` and the four-part `at:41:4176:1` both name
+ * their station, a GTFS parent station `Pat:46:3040` too). The DIVA rule
+ * above is the fallback for stations without a DHID.
  *
  * A Wiener Linien stop additionally gets the nearest Abfahrtsmonitor
  * platform of its station that serves one of the stop's lines, within
@@ -35,6 +41,8 @@ export interface LinkStop {
 export interface LinkStation {
   id: number
   diva: number
+  /** Station DHID (`at:46:3040`), where the directory has one. */
+  dhid?: string | null
   lat: number
   lon: number
 }
@@ -69,6 +77,17 @@ export function parseDhid(stopId: string): { region: string; number: number } | 
   return { region: match[1]!, number: Number(match[2]) }
 }
 
+/**
+ * The station DHID of a stop: its first three parts, `at:46:3040:0:1` and
+ * `at:41:4176:1` → `at:46:3040` / `at:41:4176`; a parent station `Pat:…`
+ * without its `P`.
+ */
+export function stationDhid(stopId: string): string | null {
+  const match = /^P?at:(\d{2}):(\d+)(?::|$)/.exec(stopId.trim())
+  if (!match) return null
+  return `at:${match[1]!}:${match[2]!}`
+}
+
 export function divaForStop(stopId: string): number | null {
   const dhid = parseDhid(stopId)
   if (!dhid || !VOR_REGIONS.has(dhid.region)) return null
@@ -90,6 +109,10 @@ export function linkStops(
   options: { linkPlatforms: boolean },
 ): StopLinkResult {
   const stationsByDiva = new Map(stations.map((s) => [s.diva, s]))
+  const stationsByDhid = new Map<string, LinkStation>()
+  for (const station of stations) {
+    if (station.dhid) stationsByDhid.set(station.dhid, station)
+  }
   const platformsByStation = new Map<number, LinkPlatform[]>()
   for (const platform of platforms) {
     // Platforms without coordinates (0/0 in the WL CSV) cannot be matched by distance.
@@ -101,20 +124,24 @@ export function linkStops(
 
   const result: StopLinkResult = { links: [], unlinked: [] }
   for (const stop of stops) {
-    const dhid = parseDhid(stop.stopId)
-    if (!dhid) {
-      result.unlinked.push({ stopId: stop.stopId, reason: 'no_dhid' })
-      continue
-    }
-    const diva = divaForStop(stop.stopId)
-    if (diva === null) {
-      result.unlinked.push({ stopId: stop.stopId, reason: 'outside_vor' })
-      continue
-    }
-    const station = stationsByDiva.get(diva)
+    const key = stationDhid(stop.stopId)
+    let station = key === null ? undefined : stationsByDhid.get(key)
     if (!station) {
-      result.unlinked.push({ stopId: stop.stopId, reason: 'no_station' })
-      continue
+      // Fallback: the DIVA rule of the VOR area.
+      if (!parseDhid(stop.stopId)) {
+        result.unlinked.push({ stopId: stop.stopId, reason: 'no_dhid' })
+        continue
+      }
+      const diva = divaForStop(stop.stopId)
+      if (diva === null) {
+        result.unlinked.push({ stopId: stop.stopId, reason: 'outside_vor' })
+        continue
+      }
+      station = stationsByDiva.get(diva)
+      if (!station) {
+        result.unlinked.push({ stopId: stop.stopId, reason: 'no_station' })
+        continue
+      }
     }
     const stationDistance = distanceMeters(stop.lat, stop.lon, station.lat, station.lon)
     if (stationDistance > MAX_STATION_DISTANCE_M) {

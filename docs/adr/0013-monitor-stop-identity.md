@@ -3,6 +3,10 @@
 - **Status**: Accepted
 - **Datum**: 2026-08-17
 
+## Nachtrag (2026-12-22): eine Tabelle, zwei Quellen
+
+`monitor_stations` enthält neben den Haltestellen der Wiener Linien auch das österreichweite Verzeichnis der Mobilitätsverbünde ([ADR-0057](./0057-mvo-daten-oesterreich.md)). Die ID bleibt die DIVA; neu sind `source` (`wiener_linien` oder `mvo`), `dhid` und die Gebiete in `station_regions`. Bei gleicher DIVA gewinnt die Zeile der Wiener Linien, der MVO-Import ergänzt dort nur DHID und Bundesland. `monitor_platforms` bleibt bei den Echtzeit-Steigen der Wiener Linien. Alle Lesestellen zeigen bis auf Weiteres nur das Gebiet `wien`.
+
 ## Nachtrag (2026-09-19): Quellenwechsel, `rbl` → `stopId`
 
 Die in Entscheidung 1 gewählte Quelle (`data.wien.gv.at/csv/wienerlinien-ogd-{haltestellen,
