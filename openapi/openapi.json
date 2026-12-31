@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "öffi.at API",
-    "version": "2.10.0",
+    "version": "2.11.0",
     "description": "Public API behind öffi.at: disruptions of Wiener Linien and ÖBB, lines, Abfahrtsmonitor stations with live departures, statistics and feeds. Generated from the implemented routes.\n\nVersioning (ADR-0054): `/v1` only changes additively. A moved or renamed path stays reachable as a deprecated alias until its sunset date and answers with `Deprecation`, `Sunset` and `Link: <successor>; rel=\"successor-version\"` headers. Removal happens only in a new major version.\n\nIntended for öffi.at and its embeds; there is no stability promise for third parties."
   },
   "components": {
