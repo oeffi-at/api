@@ -87,7 +87,14 @@ describe('WienerLinienStaticDataProvider', () => {
       fetchImpl as unknown as typeof fetch,
     )
 
-    await expect(provider.fetchStaticData()).resolves.toBeNull()
+    vi.useFakeTimers()
+    try {
+      const batch = provider.fetchStaticData()
+      await vi.runAllTimersAsync()
+      await expect(batch).resolves.toBeNull()
+    } finally {
+      vi.useRealTimers()
+    }
   })
 
   it('returns null when a feed is structurally invalid', async () => {
@@ -106,11 +113,57 @@ describe('WienerLinienStaticDataProvider', () => {
     await expect(provider.fetchStaticData()).resolves.toBeNull()
   })
 
-  it('returns null (never throws) when both fetches fail', async () => {
-    const fetchImpl = vi.fn().mockRejectedValue(new Error('ECONNRESET'))
-    const provider = new WienerLinienStaticDataProvider(CONFIG, fetchImpl)
+  it('returns null (never throws) and reports why when both fetches keep failing', async () => {
+    vi.useFakeTimers()
+    try {
+      const fetchImpl = vi.fn(async (input: Parameters<typeof fetch>[0]) => {
+        if (input.toString().includes('OEFFLINIENOGD')) {
+          return new Response('', { status: 500 })
+        }
+        throw new Error('ECONNRESET')
+      })
+      const onFetchFailed = vi.fn()
+      const provider = new WienerLinienStaticDataProvider(
+        { ...CONFIG, onFetchFailed },
+        fetchImpl as unknown as typeof fetch,
+      )
 
-    await expect(provider.fetchStaticData()).resolves.toBeNull()
+      const batch = provider.fetchStaticData()
+      await vi.runAllTimersAsync()
+
+      await expect(batch).resolves.toBeNull()
+      expect(fetchImpl).toHaveBeenCalledTimes(12)
+      expect(onFetchFailed).toHaveBeenCalledWith('lines', { reason: 'http_status', status: 500 })
+      expect(onFetchFailed).toHaveBeenCalledWith('stations', { reason: 'network' })
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('survives a two-minute burst of 500s', async () => {
+    vi.useFakeTimers()
+    try {
+      const burstEnd = Date.now() + 120_000
+      const fetchImpl = vi.fn(async (input: Parameters<typeof fetch>[0]) => {
+        if (Date.now() < burstEnd) {
+          return new Response('', { status: 500 })
+        }
+        return jsonResponse(
+          input.toString().includes('OEFFLINIENOGD') ? VALID_LINES : VALID_STATIONS,
+        )
+      })
+      const provider = new WienerLinienStaticDataProvider(
+        CONFIG,
+        fetchImpl as unknown as typeof fetch,
+      )
+
+      const batch = provider.fetchStaticData()
+      await vi.runAllTimersAsync()
+
+      expect((await batch)?.stops).toHaveLength(1)
+    } finally {
+      vi.useRealTimers()
+    }
   })
 
   it('returns null and reports why when a feed is only a page of the full result set', async () => {

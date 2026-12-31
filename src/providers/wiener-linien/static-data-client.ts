@@ -1,12 +1,23 @@
 // SPDX-FileCopyrightText: 2026 Klaus Kirnbauer
 // SPDX-License-Identifier: AGPL-3.0-only
 
-import { safeFetch } from '../../platform/http/safe-http-client.js'
+import { safeFetchWithOutcome } from '../../platform/http/safe-http-client.js'
+import type { SafeFetchFailure } from '../../platform/http/safe-http-client.js'
 import type {
   StaticTransitDataBatch,
   StaticTransitDataProvider,
 } from '../../modules/shared/static-transit-data-provider.js'
 import { checkWfsCompleteness, mapLinesWfs, mapStationsWfs } from './static-data-mapping.js'
+
+/**
+ * The WFS answers in bursts of 500s, alternating with good responses. The
+ * default backoff (ADR-0019: two retries within 1.5 s) can fall entirely into
+ * one burst, and the next run is a day away. This is a background job, so the
+ * attempts are spread over about two and a half minutes instead:
+ * 5 + 10 + 20 + 40 + 80 s.
+ */
+const MAX_RETRIES = 5
+const RETRY_DELAY_MS = 5_000
 
 export interface WienerLinienStaticDataConfig {
   linesWfsUrl: string
@@ -16,31 +27,40 @@ export interface WienerLinienStaticDataConfig {
   maxBytes: number
   /** Called when a feed is rejected as a detectably partial result set — the job logs it. */
   onIncomplete?: (feed: 'lines' | 'stations', reason: string) => void
+  /** Called when a feed could not be downloaded even after all retries — the job logs why. */
+  onFetchFailed?: (feed: 'lines' | 'stations', failure: SafeFetchFailure) => void
 }
 
 async function fetchJson(
+  feed: 'lines' | 'stations',
   url: string,
   config: WienerLinienStaticDataConfig,
   fetchImpl?: typeof fetch,
 ): Promise<unknown> {
   const host = new URL(url).hostname
 
-  const result = await safeFetch(
+  const outcome = await safeFetchWithOutcome(
     url,
     {
       allowedHosts: [host],
       connectTimeoutMs: config.connectTimeoutMs,
       totalTimeoutMs: config.totalTimeoutMs,
       maxBytes: config.maxBytes,
+      maxRetries: MAX_RETRIES,
+      retryDelayMs: RETRY_DELAY_MS,
     },
     fetchImpl,
   )
-  if (!result) {
+  if (!outcome.ok) {
+    config.onFetchFailed?.(feed, {
+      reason: outcome.reason,
+      ...(outcome.status === undefined ? {} : { status: outcome.status }),
+    })
     return null
   }
 
   try {
-    return JSON.parse(result.body.toString('utf-8')) as unknown
+    return JSON.parse(outcome.result.body.toString('utf-8')) as unknown
   } catch {
     return null
   }
@@ -72,8 +92,8 @@ export class WienerLinienStaticDataProvider implements StaticTransitDataProvider
 
   async fetchStaticData(): Promise<StaticTransitDataBatch | null> {
     const [linesRaw, stationsRaw] = await Promise.all([
-      fetchJson(this.config.linesWfsUrl, this.config, this.fetchImpl),
-      fetchJson(this.config.stationsWfsUrl, this.config, this.fetchImpl),
+      fetchJson('lines', this.config.linesWfsUrl, this.config, this.fetchImpl),
+      fetchJson('stations', this.config.stationsWfsUrl, this.config, this.fetchImpl),
     ])
     if (linesRaw === null || stationsRaw === null) {
       return null
