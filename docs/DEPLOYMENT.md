@@ -62,6 +62,8 @@ node --env-file=.env dist/jobs/run-daily-imports.js
 docker compose --profile app run --rm api node dist/jobs/run-daily-imports.js
 ```
 
+Kann dein Scheduler nur ein Skript ohne Argumente starten, nimm `deploy/cron/run-frequent-imports.sh` und `deploy/cron/run-daily-imports.sh`. Sie liegen auch im Release-ZIP und lesen die Einstellungen aus `../config/.env` neben dem App-Ordner; `ENV_FILE` nennt eine andere Datei.
+
 Der erste Lauf braucht beide Programme: zuerst `run-daily-imports`, dann `run-frequent-imports`. Der Soll-Fahrplan lädt große Dateien; mit `TIMETABLE_FEEDS=` lässt er sich abschalten.
 
 API-Prozess und Importe brauchen dieselben Werte für Datenbank, Redis, `OEBB_ENABLED` und Benachrichtigungen.

@@ -92,6 +92,8 @@ jobs:
           cp -r dist release/oeffi-api/dist
           cp -r node_modules release/oeffi-api/node_modules
           cp package.json pnpm-lock.yaml release/oeffi-api/
+          # Startskripte für die Importe (docs/DEPLOYMENT.md, „Importe“)
+          cp -r deploy release/oeffi-api/deploy
           # -y: store symlinks as symlinks instead of dereferencing them.
           # pnpm's node_modules is a deeply nested symlink structure
           # (node_modules/<pkg> -> .pnpm/<pkg>@ver/node_modules/<pkg>, and

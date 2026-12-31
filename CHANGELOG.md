@@ -6,6 +6,14 @@ Versionen entsprechen den Release-Tags `vX.Y.Z`. Die Version in `package.json` u
 
 ### Neu
 
+- **Startskripte für die Importe**: `deploy/cron/run-frequent-imports.sh` und `deploy/cron/run-daily-imports.sh`, auch im Release-ZIP. Der häufige Lauf bricht nach 240 Sekunden ab, damit ein hängender Import die folgenden nicht blockiert. In v2.11.0 fehlen die Skripte im ZIP.
+
+## v2.11.0 – 2026-12-31
+
+Release mit `bump: minor`.
+
+### Neu
+
 - **Repository öffentlich**: Quellcode unter AGPL-3.0 (`LICENSE`, `NOTICE.md`), Meldeweg für Sicherheitslücken (`SECURITY.md`), README auf Deutsch und Englisch, Copyright-Header in den Quelldateien.
 - **Docker**: allgemeines `Dockerfile`, dazu `docker compose --profile app up` für API, Datenbank und Redis. Der Betrieb ohne Docker bleibt gleich. Anleitung: `docs/DEPLOYMENT.md`.
 - **Soll-Fahrplan aus GTFS** (ADR-0055): täglicher Import der Fahrpläne der Wiener Linien und der ÖBB (nur Fahrten mit Halt in Wien oder an Badner-Bahn-Stationen), gespeichert als Fahrtmuster mit Versionswechsel in einer Transaktion. Bedingter Download (ETag/Last-Modified), keine Aktivierung bei abgeschnittener, abgelaufener oder deutlich kleinerer Datei, Warnung in `source_status` vor Ablauf. Neue Quellen `timetable_wiener_linien`, `timetable_oebb`.
