@@ -174,6 +174,35 @@ describe('mapRoutingResponse', () => {
     expect(walkWith([down, unnamed, down, later])).toBeNull()
   })
 
+  it.each([
+    ['Ramperstorffergasse', true],
+    ['Treppelweg', true],
+    ['Passauer Platz', true],
+    ['Fußweg', false],
+    ['Rolltreppe aufwärts zur Ebene 0', false],
+    ['Außentreppe aufwärts zur Ebene 0', false],
+    ['Aufzug', false],
+    ['Einstieg Straßenbahn', false],
+    ['Rampe', false],
+    ['Passage Stephansplatz', false],
+    ['Opernpassage', false],
+    ['Personentunnel Praterstern-Lassallestr.', false],
+  ])('reads %s as a street: %s', (name, isStreet) => {
+    const raw = fixture('wl_routing_trip_exit.json') as {
+      trips: Array<{ legs: Array<Record<string, unknown>> }>
+    }
+    const coords = '16.400000,48.180000'
+    raw.trips[0]!.legs[1]!.turnInst = [
+      { name: '', niveau: '-1', coords },
+      { name, niveau: '0', coords },
+      { name: 'Ballgasse', niveau: '0', coords },
+    ]
+    const result = mapRoutingResponse(raw)
+    if (result?.kind !== 'journeys') throw new Error('expected journeys')
+    const { exit } = result.journeys[0]!.legs[1] as WalkLeg
+    expect(exit?.street).toBe(isStreet ? name : 'Ballgasse')
+  })
+
   it('has no exit when the walk starts at street level or no street is named', () => {
     const exitWith = (turnInst: unknown) => {
       const raw = fixture('wl_routing_trip_exit.json') as {

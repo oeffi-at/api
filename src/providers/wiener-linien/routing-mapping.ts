@@ -291,8 +291,13 @@ function parsePath(path: string | undefined): JourneyPathPoint[] | null {
   return points.length >= 2 ? points : null
 }
 
-/** Namen in `turnInst`, die keine Straße nennen. */
-const NOT_A_STREET = /^$|fußweg|fussweg|treppe|aufzug|rampe|passage|tunnel|ebene/i
+/**
+ * Namen in `turnInst`, die keine Straße nennen: „Fußweg“, „Rolltreppe aufwärts
+ * zur Ebene -1“, „Opernpassage“, „Einstieg Zug“. Nur ganze Wörter, denn auch
+ * Ramperstorffergasse und Treppelweg sind Straßen.
+ */
+const NOT_A_STREET =
+  /^$|^(?:fu(?:ß|ss)weg|einstieg)(?!\p{L})|^\p{L}*(?:treppe|aufzug|rampe)(?!\p{L})|(?:passage|tunnel)(?!\p{L})|zur ebene -?\d/iu
 
 /**
  * Ausgang aus der Haltestelle: der erste Schritt auf Straßenhöhe, mit dem Namen
