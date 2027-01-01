@@ -22,6 +22,7 @@ import {
   OEBB_PROFILE,
   WIENER_LINIEN_PROFILE,
 } from '../../src/modules/timetable/domain/feed-profiles.js'
+import { loadLinkTargets } from '../../src/modules/timetable/timetable-repository.js'
 import { DEFAULT_CACHE_TTLS } from '../../src/platform/cache/cache-ttls.js'
 import { createNoopCache } from '../../src/platform/cache/noop-cache.js'
 import { closeDb, createDb } from '../../src/platform/database/db.js'
@@ -299,6 +300,37 @@ describe('timetable import', () => {
     expect(download.mock.calls.map((c) => c[0])).toEqual([
       'https://feeds.example/GTFS_Fahrplan_2027.zip',
       'https://feeds.example/GTFS_Fahrplan_2026.zip',
+    ])
+  })
+})
+
+describe('loadLinkTargets', () => {
+  it('offers only stations of the given region, Vienna by default', async () => {
+    await db
+      .insertInto('monitor_stations')
+      .values({
+        id: 63209902,
+        diva: 63209902,
+        dhid: 'at:46:9902',
+        name: 'Graz Mustergasse',
+        municipality: 'Graz',
+        lat: 47.0713,
+        lon: 15.4313,
+        source: 'mvo',
+      })
+      .execute()
+    await db
+      .insertInto('station_regions')
+      .values({ station_id: 63209902, region: 'steiermark' })
+      .execute()
+
+    const wien = await loadLinkTargets(db)
+    const steiermark = await loadLinkTargets(db, 'steiermark')
+
+    expect(wien.stations.map((s) => s.id)).not.toContain(63209902)
+    expect(wien.stations.map((s) => s.id)).toContain(60201184)
+    expect(steiermark.stations).toEqual([
+      { id: 63209902, diva: 63209902, dhid: 'at:46:9902', lat: 47.0713, lon: 15.4313 },
     ])
   })
 })

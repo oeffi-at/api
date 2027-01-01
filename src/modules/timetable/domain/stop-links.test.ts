@@ -78,10 +78,10 @@ describe('linking by the station DHID', () => {
     lon: 16.5232,
   }
 
-  it('takes the first three parts of the stop id, also from four-part and parent ids', () => {
+  it('takes the first three parts of the stop id, also from four-part ids', () => {
     expect(stationDhid('at:46:9902:0:1')).toBe('at:46:9902')
     expect(stationDhid('at:41:4176:1')).toBe('at:41:4176')
-    expect(stationDhid('Pat:46:9902')).toBe('at:46:9902')
+    expect(stationDhid('Pat:46:9902')).toBeNull()
     expect(stationDhid('at:49:1184')).toBe('at:49:1184')
     expect(stationDhid('de:09564:510:1:1')).toBeNull()
     expect(stationDhid('stop-7')).toBeNull()
@@ -91,7 +91,6 @@ describe('linking by the station DHID', () => {
     const result = linkStops(
       [
         { stopId: 'at:46:9902:0:1', lat: 47.0713, lon: 15.4313, lines: new Set() },
-        { stopId: 'Pat:46:9902', lat: 47.0712, lon: 15.4312, lines: new Set() },
         { stopId: 'at:41:4176:1', lat: 47.8457, lon: 16.5233, lines: new Set() },
       ],
       [graz, eisenstadt],
@@ -102,7 +101,6 @@ describe('linking by the station DHID', () => {
     expect(result.unlinked).toEqual([])
     expect(result.links.map((l) => [l.stopId, l.stationId, l.method])).toEqual([
       ['at:46:9902:0:1', 63209902, 'dhid'],
-      ['Pat:46:9902', 63209902, 'dhid'],
       ['at:41:4176:1', 64104176, 'dhid'],
     ])
   })

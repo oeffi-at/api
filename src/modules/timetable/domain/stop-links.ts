@@ -15,8 +15,9 @@
  * First choice is the station's own DHID (`monitor_stations.dhid`, from the
  * MVO station register, ADR-0057): the station is the first three parts of
  * the stop id (`at:46:3040:0:1` and the four-part `at:41:4176:1` both name
- * their station, a GTFS parent station `Pat:46:3040` too). The DIVA rule
- * above is the fallback for stations without a DHID.
+ * their station). Only boarding stops (`location_type` 0) are linked, and
+ * they carry the DHID themselves, so GTFS parent stations (`Pat:…`) are not
+ * needed. The DIVA rule above is the fallback for stations without a DHID.
  *
  * A Wiener Linien stop additionally gets the nearest Abfahrtsmonitor
  * platform of its station that serves one of the stop's lines, within
@@ -79,11 +80,11 @@ export function parseDhid(stopId: string): { region: string; number: number } | 
 
 /**
  * The station DHID of a stop: its first three parts, `at:46:3040:0:1` and
- * `at:41:4176:1` → `at:46:3040` / `at:41:4176`; a parent station `Pat:…`
- * without its `P`.
+ * `at:41:4176:1` → `at:46:3040` / `at:41:4176`. Parent stations (`Pat:…`)
+ * never reach the linking and get `null`.
  */
 export function stationDhid(stopId: string): string | null {
-  const match = /^P?at:(\d{2}):(\d+)(?::|$)/.exec(stopId.trim())
+  const match = /^at:(\d{2}):(\d+)(?::|$)/.exec(stopId.trim())
   if (!match) return null
   return `at:${match[1]!}:${match[2]!}`
 }

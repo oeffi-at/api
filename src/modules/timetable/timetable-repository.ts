@@ -8,7 +8,7 @@ import type { DB } from '../../platform/database/types.js'
 import type { GtfsFeed } from '../../providers/gtfs/gtfs-feed.js'
 import type { LinkPlatform, LinkStation, StopLink } from './domain/stop-links.js'
 import type { TimetableFeedProfile } from './domain/feed-profiles.js'
-import { stationInRegion } from '../monitor/monitor-repository.js'
+import { stationInRegion, WIEN_REGION } from '../monitor/monitor-repository.js'
 
 /**
  * Write side of the timetable (ADR-0055): one feed version per import,
@@ -62,16 +62,20 @@ export async function markFeedChecked(db: Db, feedKey: string, providerId: strin
     .execute()
 }
 
+/**
+ * Stations and platforms a feed's stops may link to. `region` keeps the
+ * linking inside one area (ADR-0057); the import passes nothing today, so
+ * only Vienna's stations are candidates until a feed names its region.
+ */
 export async function loadLinkTargets(
   db: Db,
+  region: string = WIEN_REGION,
 ): Promise<{ stations: LinkStation[]; platforms: LinkPlatform[] }> {
   const stations = await db
     .selectFrom('monitor_stations')
     .select(['id', 'diva', 'dhid', 'lat', 'lon'])
     .where('deleted', '=', false)
-    // Vienna only for now; feeds of other regions link to theirs once
-    // their timetables are imported (ADR-0057).
-    .where(stationInRegion())
+    .where(stationInRegion(region))
     .execute()
   const platforms = await db
     .selectFrom('monitor_platforms')
