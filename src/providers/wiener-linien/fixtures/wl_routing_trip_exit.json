@@ -1,0 +1,1141 @@
+{
+  "itdMessageList": [],
+  "origin": {
+    "input": {
+      "input": "60201040"
+    },
+    "points": {
+      "point": {
+        "usage": "origin",
+        "type": "stop",
+        "name": "Wien, Praterstern",
+        "stateless": "60201040",
+        "ref": {
+          "id": "60201040",
+          "gid": "at:49:1040",
+          "omc": "49000001",
+          "placeID": "50",
+          "place": "Wien",
+          "coords": "16.392152,48.218908"
+        }
+      }
+    }
+  },
+  "destination": {
+    "input": {
+      "input": "16.3695:48.2030:WGS84[dd.ddddd]"
+    },
+    "points": {
+      "point": {
+        "usage": "destination",
+        "type": "coord",
+        "name": "Wien,Innere Stadt, Kärntner Straße 40",
+        "stateless": "coord:163697299:482029432:WG10:Wien,Innere Stadt, Kärntner Straße 40:0",
+        "ref": {
+          "id": "1500004311",
+          "gid": "",
+          "omc": "49000001",
+          "placeID": "1500000001",
+          "place": "Wien,Innere Stadt",
+          "niveau": "0",
+          "coords": "16.369730,48.202943"
+        }
+      }
+    },
+    "itdOdvAssignedStops": [
+      {
+        "stopID": "60200975",
+        "name": "Oper/Karlsplatz",
+        "x": "16.369344",
+        "y": "48.202644",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60200975:Oper/Karlsplatz",
+        "place": "Wien",
+        "nameWithPlace": "Wien Oper/Karlsplatz",
+        "distance": "57",
+        "distanceTime": "0",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:975"
+      },
+      {
+        "stopID": "60200657",
+        "name": "Karlsplatz",
+        "x": "16.369955",
+        "y": "48.202392",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60200657:Karlsplatz",
+        "place": "Wien",
+        "nameWithPlace": "Wien Karlsplatz",
+        "distance": "113",
+        "distanceTime": "1",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:657"
+      },
+      {
+        "stopID": "60201983",
+        "name": "Schellinggasse",
+        "x": "16.373099",
+        "y": "48.202931",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60201983:Schellinggasse",
+        "place": "Wien",
+        "nameWithPlace": "Wien Schellinggasse",
+        "distance": "312",
+        "distanceTime": "4",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:1983"
+      },
+      {
+        "stopID": "60201193",
+        "name": "Schwarzenbergplatz",
+        "x": "16.373889",
+        "y": "48.202063",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60201193:Schwarzenbergplatz",
+        "place": "Wien",
+        "nameWithPlace": "Wien Schwarzenbergplatz",
+        "distance": "441",
+        "distanceTime": "6",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:1193"
+      },
+      {
+        "stopID": "60200193",
+        "name": "Bärenmühldurchgang",
+        "x": "16.366640",
+        "y": "48.199638",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60200193:Bärenmühldurchgang",
+        "place": "Wien",
+        "nameWithPlace": "Wien Bärenmühldurchgang",
+        "distance": "480",
+        "distanceTime": "7",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:193"
+      },
+      {
+        "stopID": "60201094",
+        "name": "Resselgasse",
+        "x": "16.367843",
+        "y": "48.198932",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60201094:Resselgasse",
+        "place": "Wien",
+        "nameWithPlace": "Wien Resselgasse",
+        "distance": "479",
+        "distanceTime": "7",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:1094"
+      },
+      {
+        "stopID": "60200190",
+        "name": "Burgring",
+        "x": "16.364169",
+        "y": "48.203763",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60200190:Burgring",
+        "place": "Wien",
+        "nameWithPlace": "Wien Burgring",
+        "distance": "498",
+        "distanceTime": "7",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:190"
+      },
+      {
+        "stopID": "60201982",
+        "name": "Himmelpfortgasse",
+        "x": "16.374527",
+        "y": "48.204955",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60201982:Himmelpfortgasse",
+        "place": "Wien",
+        "nameWithPlace": "Wien Himmelpfortgasse",
+        "distance": "537",
+        "distanceTime": "8",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:1982"
+      },
+      {
+        "stopID": "60201320",
+        "name": "Stephansplatz",
+        "x": "16.371706",
+        "y": "48.207703",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60201320:Stephansplatz",
+        "place": "Wien",
+        "nameWithPlace": "Wien Stephansplatz",
+        "distance": "563",
+        "distanceTime": "8",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:1320"
+      },
+      {
+        "stopID": "60200457",
+        "name": "Habsburgergasse",
+        "x": "16.367969",
+        "y": "48.207745",
+        "mapName": "WGS84[dd.ddddd]",
+        "value": "60200457:Habsburgergasse",
+        "place": "Wien",
+        "nameWithPlace": "Wien Habsburgergasse",
+        "distance": "696",
+        "distanceTime": "10",
+        "isTransferStop": "0",
+        "vm": "100",
+        "gid": "at:49:457"
+      }
+    ]
+  },
+  "notVia": {
+    "input": {
+      "input": ""
+    },
+    "points": null
+  },
+  "addOdvs": null,
+  "dateTime": {
+    "deparr": "dep",
+    "ttpFrom": "20261001",
+    "ttpTo": "20271001",
+    "year": "2027",
+    "month": "1",
+    "day": "1",
+    "hour": "13",
+    "minute": "30"
+  },
+  "dateRange": [
+    {
+      "day": "01",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    },
+    {
+      "day": "02",
+      "month": "01",
+      "year": "2027",
+      "weekday": "7"
+    },
+    {
+      "day": "03",
+      "month": "01",
+      "year": "2027",
+      "weekday": "1"
+    },
+    {
+      "day": "04",
+      "month": "01",
+      "year": "2027",
+      "weekday": "2"
+    },
+    {
+      "day": "05",
+      "month": "01",
+      "year": "2027",
+      "weekday": "3"
+    },
+    {
+      "day": "06",
+      "month": "01",
+      "year": "2027",
+      "weekday": "4"
+    },
+    {
+      "day": "07",
+      "month": "01",
+      "year": "2027",
+      "weekday": "5"
+    },
+    {
+      "day": "08",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    },
+    {
+      "day": "09",
+      "month": "01",
+      "year": "2027",
+      "weekday": "7"
+    },
+    {
+      "day": "10",
+      "month": "01",
+      "year": "2027",
+      "weekday": "1"
+    },
+    {
+      "day": "11",
+      "month": "01",
+      "year": "2027",
+      "weekday": "2"
+    },
+    {
+      "day": "12",
+      "month": "01",
+      "year": "2027",
+      "weekday": "3"
+    },
+    {
+      "day": "13",
+      "month": "01",
+      "year": "2027",
+      "weekday": "4"
+    },
+    {
+      "day": "14",
+      "month": "01",
+      "year": "2027",
+      "weekday": "5"
+    },
+    {
+      "day": "15",
+      "month": "01",
+      "year": "2027",
+      "weekday": "6"
+    }
+  ],
+  "option": {
+    "ptOption": {
+      "active": "-1",
+      "maxChanges": "9",
+      "maxTime": "360",
+      "maxWait": "120",
+      "routeType": "LEASTTIME",
+      "changeSpeed": "normal",
+      "lineRestriction": "400",
+      "useProxFootSearch": "0",
+      "useProxFootSearchOrigin": "0",
+      "useProxFootSearchDestination": "0",
+      "bike": "0",
+      "plane": "0",
+      "noCrowded": "0",
+      "noSolidStairs": "0",
+      "noEscalators": "0",
+      "noElevators": "0",
+      "lowPlatformVhcl": "0",
+      "wheelchair": "0",
+      "needElevatedPlt": "0",
+      "assistance": "0",
+      "SOSAvail": "0",
+      "noLonelyTransfer": "0",
+      "illumTransfer": "0",
+      "overgroundTransfer": "0",
+      "noInsecurePlaces": "0",
+      "privateTransport": "0",
+      "excludedMeans": [
+        {
+          "means": "Zug",
+          "value": "0",
+          "selected": "0"
+        },
+        {
+          "means": "S-Bahn",
+          "value": "1",
+          "selected": "0"
+        },
+        {
+          "means": "U-Bahn",
+          "value": "2",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbahn",
+          "value": "3",
+          "selected": "0"
+        },
+        {
+          "means": "Straßen-/Trambahn",
+          "value": "4",
+          "selected": "0"
+        },
+        {
+          "means": "Stadtbus",
+          "value": "5",
+          "selected": "0"
+        },
+        {
+          "means": "Regionalbus",
+          "value": "6",
+          "selected": "0"
+        },
+        {
+          "means": "Schnellbus",
+          "value": "7",
+          "selected": "0"
+        },
+        {
+          "means": "Seil-/Zahnradbahn",
+          "value": "8",
+          "selected": "0"
+        },
+        {
+          "means": "Schiff",
+          "value": "9",
+          "selected": "0"
+        },
+        {
+          "means": "AST (flächengebunde",
+          "value": "10",
+          "selected": "0"
+        },
+        {
+          "means": "Sonstige",
+          "value": "11",
+          "selected": "0"
+        },
+        {
+          "means": "Flugzeug",
+          "value": "12",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Nahverkehr)",
+          "value": "13",
+          "selected": "0"
+        },
+        {
+          "means": "Zug (Fernverkehr)",
+          "value": "14",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m Zuschlag",
+          "value": "15",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Fernv m spez Fpr",
+          "value": "16",
+          "selected": "0"
+        },
+        {
+          "means": "SEV Schienenersatzv",
+          "value": "17",
+          "selected": "0"
+        },
+        {
+          "means": "Zug Shuttle",
+          "value": "18",
+          "selected": "0"
+        },
+        {
+          "means": "Bürgerbus",
+          "value": "19",
+          "selected": "0"
+        },
+        {
+          "means": "Rufbus (liniengeb.)",
+          "value": "20",
+          "selected": "0"
+        },
+        {
+          "means": "Fernbus",
+          "value": "21",
+          "selected": "0"
+        }
+      ],
+      "activeImp": "-1",
+      "activeCom": "-1",
+      "activeSec": "-1"
+    }
+  },
+  "trips": [
+    {
+      "duration": "00:11",
+      "interchange": "0",
+      "legs": [
+        {
+          "timeMinute": "6",
+          "points": [
+            {
+              "name": "Wien Praterstern",
+              "nameWO": "Praterstern",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Praterstern",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "01.01.2027",
+                "time": "13:28",
+                "timeSec": "13:28:00",
+                "rtDate": "01.01.2027",
+                "rtTime": "13:28",
+                "rtTimeSec": "13:28:00"
+              },
+              "stamp": {
+                "date": "20270101",
+                "time": "1328",
+                "timeSec": "132800",
+                "rtDate": "20270101",
+                "rtTime": "1328",
+                "rtTimeSec": "132800"
+              },
+              "links": [
+                {
+                  "type": "RM",
+                  "href": "FILELOAD?Filename=aut_6B379C6C15_0ORIG_WienPraterstern-Karlsplatz.pdf"
+                }
+              ],
+              "ref": {
+                "id": "60201040",
+                "area": "21",
+                "platform": "U1-R",
+                "gid": "at:49:1040",
+                "areaGid": "at:49:1040:21",
+                "pointGid": "at:49:1040:0:11",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.392853,48.219717",
+                "niveau": "-2"
+              }
+            },
+            {
+              "name": "Wien Karlsplatz",
+              "nameWO": "Karlsplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Karlsplatz",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "01.01.2027",
+                "time": "13:34",
+                "timeSec": "13:34:00",
+                "rtDate": "01.01.2027",
+                "rtTime": "13:34",
+                "rtTimeSec": "13:34:00"
+              },
+              "stamp": {
+                "date": "20270101",
+                "time": "1334",
+                "timeSec": "133400",
+                "rtDate": "20270101",
+                "rtTime": "1334",
+                "rtTimeSec": "133400"
+              },
+              "links": [
+                {
+                  "type": "RM",
+                  "href": "FILELOAD?Filename=aut_6B379C6C16_1ORIG_WienKarlsplatz.pdf"
+                }
+              ],
+              "ref": {
+                "id": "60200657",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:657",
+                "areaGid": "at:49:657:1",
+                "pointGid": "at:49:657:0:8",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-5"
+                  }
+                ],
+                "coords": "16.368859,48.201255",
+                "niveau": "-5"
+              }
+            }
+          ],
+          "mode": {
+            "name": "U-Bahn U1",
+            "number": "U1",
+            "symbol": "U1",
+            "product": "U-Bahn",
+            "productId": "3",
+            "type": "1",
+            "code": "2",
+            "destination": "Wien Alaudagasse",
+            "destID": "60200014",
+            "desc": "Leopoldau - Oberlaa ",
+            "timetablePeriod": "Jahresfahrplan 2027",
+            "realtime": "0",
+            "diva": {
+              "branch": "21",
+              "line": "210U1",
+              "supplement": " ",
+              "dir": "R",
+              "project": "j27",
+              "network": "vor",
+              "stateless": "vor:210U1: :R:j27",
+              "globalId": "at:vor:3301:",
+              "tripCode": "1236",
+              "operator": "Wiener Linien GmbH & Co KG",
+              "opPublicCode": "WL",
+              "opCode": "04",
+              "lineDisplay": "line",
+              "attrs": [
+                {
+                  "name": "OperatorURL",
+                  "value": "https://www.wienerlinien.at"
+                }
+              ]
+            }
+          },
+          "hints": null,
+          "stopSeq": [
+            {
+              "name": "Wien Praterstern",
+              "nameWO": "Praterstern",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201040",
+                "area": "21",
+                "platform": "U1-R",
+                "gid": "at:49:1040",
+                "areaGid": "at:49:1040:21",
+                "pointGid": "at:49:1040:0:11",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.392853,48.219717",
+                "niveau": "-2",
+                "depDateTime": "20270101 13:28",
+                "depDateTimeSec": "20270101 13:28:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Nestroyplatz",
+              "nameWO": "Nestroyplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200916",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:916",
+                "areaGid": "at:49:916:1",
+                "pointGid": "at:49:916:0:3",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-2"
+                  }
+                ],
+                "coords": "16.385486,48.215317",
+                "niveau": "-2",
+                "arrDateTime": "20270101 13:30",
+                "arrDateTimeSec": "20270101 13:30:00",
+                "depDateTime": "20270101 13:30",
+                "depDateTimeSec": "20270101 13:30:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Schwedenplatz",
+              "nameWO": "Schwedenplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201198",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1198",
+                "areaGid": "at:49:1198:1",
+                "pointGid": "at:49:1198:0:13",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-3"
+                  }
+                ],
+                "coords": "16.378075,48.211965",
+                "niveau": "-3",
+                "arrDateTime": "20270101 13:31",
+                "arrDateTimeSec": "20270101 13:31:00",
+                "depDateTime": "20270101 13:31",
+                "depDateTimeSec": "20270101 13:31:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Stephansplatz",
+              "nameWO": "Stephansplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60201320",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:1320",
+                "areaGid": "at:49:1320:1",
+                "pointGid": "at:49:1320:0:2",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-4"
+                  }
+                ],
+                "coords": "16.371940,48.208469",
+                "niveau": "-4",
+                "arrDateTime": "20270101 13:32",
+                "arrDateTimeSec": "20270101 13:32:00",
+                "depDateTime": "20270101 13:32",
+                "depDateTimeSec": "20270101 13:32:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            },
+            {
+              "name": "Wien Karlsplatz",
+              "nameWO": "Karlsplatz",
+              "place": "Wien",
+              "nameWithPlace": "",
+              "omc": "49000001",
+              "placeID": "50",
+              "platformName": "2",
+              "desc": "",
+              "ref": {
+                "id": "60200657",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:657",
+                "areaGid": "at:49:657:1",
+                "pointGid": "at:49:657:0:8",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-5"
+                  }
+                ],
+                "coords": "16.368859,48.201255",
+                "niveau": "-5",
+                "arrDateTime": "20270101 13:34",
+                "arrDateTimeSec": "20270101 13:34:00",
+                "arrDelay": "0",
+                "arrValid": "0",
+                "depDelay": "0",
+                "depValid": "0"
+              }
+            }
+          ],
+          "format": "x,y",
+          "path": "16.392835,48.219734 16.392457,48.219574 16.392226,48.219473 16.392075,48.219404 16.391927,48.219332 16.391782,48.219256 16.391642,48.219178 16.391523,48.219105 16.391408,48.219030 16.391298,48.218951 16.391179,48.218858 16.391065,48.218762 16.390955,48.218664 16.390849,48.218564 16.390747,48.218463 16.390431,48.218139 16.390219,48.217927 16.390075,48.217790 16.389948,48.217678 16.389816,48.217568 16.389693,48.217473 16.389565,48.217382 16.389433,48.217293 16.389295,48.217209 16.389136,48.217117 16.388972,48.217029 16.388805,48.216944 16.388635,48.216861 16.388290,48.216700 16.386731,48.215975 16.386563,48.215895 16.386304,48.215768 16.386053,48.215639 16.385473,48.215323 16.381766,48.213297 16.381548,48.213179 16.381327,48.213064 16.381102,48.212952 16.380874,48.212843 16.380639,48.212741 16.380463,48.212669 16.380284,48.212602 16.380102,48.212538 16.379850,48.212456 16.379593,48.212381 16.379334,48.212310 16.379177,48.212270 16.378809,48.212178 16.378058,48.211999 16.376437,48.211609 16.376251,48.211562 16.376063,48.211512 16.375876,48.211459 16.375692,48.211403 16.375511,48.211342 16.375310,48.211268 16.375114,48.211187 16.374894,48.211087 16.374738,48.211009 16.374560,48.210912 16.374388,48.210809 16.374224,48.210701 16.374067,48.210589 16.373918,48.210472 16.373793,48.210365 16.373672,48.210254 16.373559,48.210144 16.373448,48.210031 16.373340,48.209917 16.372985,48.209528 16.372896,48.209434 16.372804,48.209342 16.371911,48.208485 16.371627,48.208212 16.371400,48.207988 16.371290,48.207875 16.371184,48.207760 16.371083,48.207643 16.370987,48.207523 16.370896,48.207397 16.370813,48.207269 16.370738,48.207139 16.370671,48.207007 16.370612,48.206873 16.370561,48.206738 16.370519,48.206601 16.370484,48.206463 16.370459,48.206329 16.370441,48.206193 16.370428,48.206059 16.370420,48.205924 16.370415,48.205743 16.370407,48.205139 16.370401,48.204987 16.370390,48.204836 16.370378,48.204722 16.370362,48.204609 16.370329,48.204437 16.370287,48.204265 16.370234,48.204095 16.370191,48.203974 16.370143,48.203854 16.370073,48.203695 16.369998,48.203538 16.369799,48.203146 16.368825,48.201261",
+          "vAI": {
+            "vA": ""
+          },
+          "attrs": [
+            {
+              "name": "PlanLowFloorVehicle",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "timeMinute": "5",
+          "points": [
+            {
+              "name": "Wien Karlsplatz",
+              "nameWO": "Karlsplatz",
+              "platformName": "2",
+              "plannedPlatformName": "2",
+              "place": "Wien",
+              "nameWithPlace": "Wien Karlsplatz",
+              "usage": "departure",
+              "omc": "49000001",
+              "placeID": "50",
+              "desc": "",
+              "dateTime": {
+                "date": "01.01.2027",
+                "time": "13:34",
+                "timeSec": "13:34:00",
+                "rtDate": "01.01.2027",
+                "rtTime": "13:34",
+                "rtTimeSec": "13:34:00"
+              },
+              "stamp": {
+                "date": "20270101",
+                "time": "1334",
+                "timeSec": "133400",
+                "rtDate": "20270101",
+                "rtTime": "1334",
+                "rtTimeSec": "133400"
+              },
+              "links": [
+                {
+                  "type": "RM",
+                  "href": "FILELOAD?Filename=aut_6B379C6C16_1ORIG_WienKarlsplatz.pdf"
+                }
+              ],
+              "ref": {
+                "id": "60200657",
+                "area": "1",
+                "platform": "U1-R",
+                "gid": "at:49:657",
+                "areaGid": "at:49:657:1",
+                "pointGid": "at:49:657:0:8",
+                "NaPTANID": "",
+                "attrs": [
+                  {
+                    "name": "AREA_NIVEAU_DIVA",
+                    "value": "-5"
+                  }
+                ],
+                "coords": "16.368859,48.201255",
+                "niveau": "-5"
+              }
+            },
+            {
+              "name": "Wien,Innere Stadt, Kärntner Straße 40",
+              "nameWO": "Kärntner Straße 40",
+              "platformName": "",
+              "plannedPlatformName": "",
+              "place": "Wien,Innere Stadt",
+              "nameWithPlace": "",
+              "usage": "arrival",
+              "omc": "49000001",
+              "placeID": "-1",
+              "desc": "",
+              "dateTime": {
+                "date": "01.01.2027",
+                "time": "13:39",
+                "timeSec": "13:39:00",
+                "rtDate": "01.01.2027",
+                "rtTime": "13:39",
+                "rtTimeSec": "13:39:00"
+              },
+              "stamp": {
+                "date": "20270101",
+                "time": "1339",
+                "timeSec": "133900",
+                "rtDate": "20270101",
+                "rtTime": "1339",
+                "rtTimeSec": "133900"
+              },
+              "links": [
+                {
+                  "type": "RM",
+                  "href": "FILELOAD?Filename=aut_6B379C6C18_2DEST_WienKarlsplatz-InnereStadtKaerntnerStr4.pdf"
+                }
+              ],
+              "ref": {
+                "id": "99999998",
+                "area": "0",
+                "platform": "",
+                "NaPTANID": "",
+                "attrs": [],
+                "coords": "16.369730,48.202943"
+              }
+            }
+          ],
+          "mode": {
+            "name": "",
+            "number": "",
+            "symbol": "",
+            "product": "Fussweg",
+            "type": "100",
+            "code": "-1",
+            "destination": "",
+            "destID": "0",
+            "desc": "",
+            "timetablePeriod": "",
+            "realtime": "0",
+            "diva": {
+              "branch": "",
+              "line": "",
+              "supplement": " ",
+              "dir": " ",
+              "project": "",
+              "network": "",
+              "stateless": ":: : :",
+              "tripCode": "0",
+              "operator": "",
+              "opCode": "",
+              "lineDisplay": "line",
+              "attrs": []
+            }
+          },
+          "hints": null,
+          "format": "x,y",
+          "path": "16.368859,48.201261 16.368886,48.201315 16.368984,48.201494 16.369074,48.201476 16.369146,48.201626 16.369344,48.201997 16.369290,48.202003 16.369335,48.202093 16.369407,48.202189 16.369451,48.202231 16.369425,48.202249 16.369407,48.202267 16.369389,48.202291 16.369389,48.202303 16.369380,48.202338 16.369380,48.202380 16.369398,48.202428 16.369433,48.202464 16.369478,48.202494 16.369380,48.202584 16.369451,48.202722 16.369451,48.202728 16.369496,48.202722 16.369604,48.202698 16.369730,48.202943 16.369721,48.202949",
+          "turnInst": [
+            {
+              "dir": "UNKNOWN",
+              "manoeuvre": "ORIGIN",
+              "name": "",
+              "dirHint": "",
+              "place": "",
+              "tTime": "0",
+              "ctTime": "0",
+              "dis": "0",
+              "cDis": "0",
+              "niveau": "-5",
+              "fPCIdx": "0",
+              "tPCIdx": "0",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.368859,48.201261"
+            },
+            {
+              "dir": "STRAIGHT",
+              "manoeuvre": "KEEP",
+              "name": "Fußweg",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "18",
+              "tTime": "24",
+              "ctTime": "24",
+              "dis": "27",
+              "cDis": "27",
+              "niveau": "-5",
+              "fPCIdx": "0",
+              "tPCIdx": "2",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.368859,48.201261"
+            },
+            {
+              "dir": "RIGHT",
+              "manoeuvre": "TURN",
+              "name": "Fußweg",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "107",
+              "tTime": "6",
+              "ctTime": "30",
+              "dis": "6",
+              "cDis": "34",
+              "niveau": "-5",
+              "fPCIdx": "2",
+              "tPCIdx": "3",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.368984,48.201494"
+            },
+            {
+              "dir": "LEFT",
+              "manoeuvre": "TURN",
+              "name": "Fußweg",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "19",
+              "tTime": "15",
+              "ctTime": "46",
+              "dis": "17",
+              "cDis": "51",
+              "niveau": "-5",
+              "fPCIdx": "3",
+              "tPCIdx": "4",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369074,48.201476"
+            },
+            {
+              "dir": "STRAIGHT",
+              "manoeuvre": "CONTINUE",
+              "name": "Rolltreppe aufwärts zur Ebene -1",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "19",
+              "tTime": "128",
+              "ctTime": "175",
+              "dis": "43",
+              "cDis": "95",
+              "niveau": "-5",
+              "fPCIdx": "4",
+              "tPCIdx": "5",
+              "guideSigns": null,
+              "attrs": [
+                {
+                  "name": "FLOOR_LEVEL_CHANGE_DIRECTION",
+                  "value": "UP"
+                },
+                {
+                  "name": "FLOOR_LEVEL_DIFFERENCE",
+                  "value": "4"
+                },
+                {
+                  "name": "INDOOR_TYPE",
+                  "value": "ESCALATOR"
+                }
+              ],
+              "coords": "16.369146,48.201626"
+            },
+            {
+              "dir": "STRAIGHT",
+              "manoeuvre": "CONTINUE",
+              "name": "Kärntnertorpassage",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "17",
+              "tTime": "28",
+              "ctTime": "203",
+              "dis": "31",
+              "cDis": "126",
+              "niveau": "-1",
+              "fPCIdx": "5",
+              "tPCIdx": "9",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369344,48.201997"
+            },
+            {
+              "dir": "SLIGHT_LEFT",
+              "manoeuvre": "KEEP",
+              "name": "Opernpassage",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "328",
+              "tTime": "29",
+              "ctTime": "233",
+              "dis": "32",
+              "cDis": "159",
+              "niveau": "-1",
+              "fPCIdx": "9",
+              "tPCIdx": "18",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369451,48.202231"
+            },
+            {
+              "dir": "SLIGHT_LEFT",
+              "manoeuvre": "KEEP",
+              "name": "Opernpassage",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "325",
+              "tTime": "11",
+              "ctTime": "244",
+              "dis": "12",
+              "cDis": "171",
+              "niveau": "-1",
+              "fPCIdx": "18",
+              "tPCIdx": "19",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369478,48.202494"
+            },
+            {
+              "dir": "SLIGHT_RIGHT",
+              "manoeuvre": "TURN",
+              "name": "Rolltreppe aufwärts zur Ebene 0",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "17",
+              "tTime": "105",
+              "ctTime": "349",
+              "dis": "16",
+              "cDis": "188",
+              "niveau": "-1",
+              "fPCIdx": "19",
+              "tPCIdx": "21",
+              "guideSigns": null,
+              "attrs": [
+                {
+                  "name": "FLOOR_LEVEL_CHANGE_DIRECTION",
+                  "value": "UP"
+                },
+                {
+                  "name": "FLOOR_LEVEL_DIFFERENCE",
+                  "value": "1"
+                },
+                {
+                  "name": "INDOOR_TYPE",
+                  "value": "ESCALATOR"
+                }
+              ],
+              "coords": "16.369380,48.202584"
+            },
+            {
+              "dir": "RIGHT",
+              "manoeuvre": "TURN",
+              "name": "Fußweg",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "108",
+              "tTime": "10",
+              "ctTime": "360",
+              "dis": "11",
+              "cDis": "200",
+              "niveau": "0",
+              "fPCIdx": "21",
+              "tPCIdx": "23",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369451,48.202728"
+            },
+            {
+              "dir": "LEFT",
+              "manoeuvre": "TURN",
+              "name": "Herbert-von-Karajan-Platz",
+              "dirHint": "",
+              "place": "",
+              "skyDir": "19",
+              "tTime": "25",
+              "ctTime": "385",
+              "dis": "28",
+              "cDis": "228",
+              "niveau": "0",
+              "fPCIdx": "23",
+              "tPCIdx": "25",
+              "guideSigns": null,
+              "attrs": [],
+              "coords": "16.369604,48.202698"
+            }
+          ],
+          "attrs": [
+            {
+              "name": "PTWalkMinutes",
+              "value": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

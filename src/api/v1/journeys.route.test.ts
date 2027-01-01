@@ -236,6 +236,26 @@ describe('GET /v1/journeys', () => {
     expect(legs[1]!.from).toMatchObject({ station_id: null })
   })
 
+  it('returns the course of each leg and the exit to the street', async () => {
+    const { app } = buildApp({ ok: true, journeys: fixtureJourneys('wl_routing_trip_exit.json') })
+    const res = await app.request(
+      '/v1/journeys?from_station=1198&to_lat=48.2045&to_lon=16.3702&time=2027-01-01T13:20:00%2B01:00',
+    )
+    expect(res.status).toBe(200)
+    const body = (await res.json()) as {
+      data: { journeys: Array<{ legs: Array<{ path: number[][] | null; exit: unknown }> }> }
+    }
+    const [ride, walk] = body.data.journeys[0]!.legs
+    expect(ride!.path![0]).toEqual([16.392835, 48.219734])
+    expect(ride!.exit).toBeNull()
+    expect(walk!.path!.length).toBeGreaterThan(2)
+    expect(walk!.exit).toEqual({
+      street: 'Herbert-von-Karajan-Platz',
+      lat: 48.202728,
+      lon: 16.369451,
+    })
+  })
+
   it('passes arrive_by through', async () => {
     const { app, plan } = buildApp({ ok: true, journeys: [] })
     const res = await app.request('/v1/journeys?from_station=1198&to_station=1095&arrive_by=true')

@@ -116,6 +116,148 @@ describe('mapRoutingResponse', () => {
     expect(journey!.legs.every((leg) => leg.kind === 'transit')).toBe(true)
   })
 
+  it('maps the course of rides and walks and the exit to the street', () => {
+    const [journey] = journeysOf('wl_routing_trip_exit.json')
+    const [ride, walk] = journey!.legs as [TransitLeg, WalkLeg]
+    expect(ride.path!.length).toBeGreaterThan(20)
+    expect(ride.path![0]).toEqual([16.392835, 48.219734])
+    expect(walk.path![0]).toEqual([16.368859, 48.201261])
+    // From platform level -5 through the Opernpassage; the path after the escalator has no name.
+    expect(walk.exit).toEqual({
+      street: 'Herbert-von-Karajan-Platz',
+      lat: 48.202728,
+      lon: 16.369451,
+    })
+  })
+
+  it('takes the course and exit of a transfer walk from the ride before it', () => {
+    const raw = fixture('wl_routing_trip_tram_sbahn.json') as {
+      trips: Array<{ legs: Array<Record<string, unknown>> }>
+    }
+    const leg = raw.trips[0]!.legs[0]!
+    leg.interchange = {
+      type: '100',
+      path: '16.400000,48.180000 16.400000,48.180000 16.401000,48.181000',
+    }
+    leg.turnInst = [
+      { name: 'Fußweg', niveau: '1', coords: '16.400000,48.180000' },
+      { name: 'Leberstraße', niveau: '0', coords: '16.401000,48.181000' },
+    ]
+    const result = mapRoutingResponse(raw)
+    if (result?.kind !== 'journeys') throw new Error('expected journeys')
+    const walk = result.journeys[0]!.legs[1] as WalkLeg
+    expect(walk.path).toEqual([
+      [16.4, 48.18],
+      [16.401, 48.181],
+    ])
+    expect(walk.exit).toEqual({ street: 'Leberstraße', lat: 48.181, lon: 16.401 })
+  })
+
+  it('keeps the exit of the first station when the walk goes down again', () => {
+    const raw = fixture('wl_routing_trip_exit.json') as {
+      trips: Array<{ legs: Array<Record<string, unknown>> }>
+    }
+    const walkWith = (turnInst: unknown) => {
+      raw.trips[0]!.legs[1]!.turnInst = turnInst
+      const result = mapRoutingResponse(raw)
+      if (result?.kind !== 'journeys') throw new Error('expected journeys')
+      return (result.journeys[0]!.legs[1] as WalkLeg).exit
+    }
+    const down = { name: 'Fußweg', niveau: '-1', coords: '16.400000,48.180000' }
+    const out = { name: 'Ballgasse', niveau: '0', coords: '16.401000,48.181000' }
+    const unnamed = { ...out, name: 'Fußweg' }
+    const later = { name: 'Kärntner Ring', niveau: '0', coords: '16.402000,48.182000' }
+    const exit = { street: 'Ballgasse', lat: 48.181, lon: 16.401 }
+    expect(walkWith([down, out, down])).toEqual(exit)
+    expect(walkWith([down, out, down, later])).toEqual(exit)
+    // A street name from a later exit does not belong to the first one.
+    expect(walkWith([down, unnamed, down, later])).toBeNull()
+  })
+
+  it.each([
+    ['Ramperstorffergasse', true],
+    ['Treppelweg', true],
+    ['Passauer Platz', true],
+    ['Fußweg', false],
+    ['Rolltreppe aufwärts zur Ebene 0', false],
+    ['Außentreppe aufwärts zur Ebene 0', false],
+    ['Aufzug', false],
+    ['Einstieg Straßenbahn', false],
+    ['Rampe', false],
+    ['Passage Stephansplatz', false],
+    ['Opernpassage', false],
+    ['Personentunnel Praterstern-Lassallestr.', false],
+  ])('reads %s as a street: %s', (name, isStreet) => {
+    const raw = fixture('wl_routing_trip_exit.json') as {
+      trips: Array<{ legs: Array<Record<string, unknown>> }>
+    }
+    const coords = '16.400000,48.180000'
+    raw.trips[0]!.legs[1]!.turnInst = [
+      { name: '', niveau: '-1', coords },
+      { name, niveau: '0', coords },
+      { name: 'Ballgasse', niveau: '0', coords },
+    ]
+    const result = mapRoutingResponse(raw)
+    if (result?.kind !== 'journeys') throw new Error('expected journeys')
+    const { exit } = result.journeys[0]!.legs[1] as WalkLeg
+    expect(exit?.street).toBe(isStreet ? name : 'Ballgasse')
+  })
+
+  it('has no exit when the walk starts at street level or no street is named', () => {
+    const exitWith = (turnInst: unknown) => {
+      const raw = fixture('wl_routing_trip_exit.json') as {
+        trips: Array<{ legs: Array<Record<string, unknown>> }>
+      }
+      raw.trips[0]!.legs[1]!.turnInst = turnInst
+      const result = mapRoutingResponse(raw)
+      if (result?.kind !== 'journeys') throw new Error('expected journeys')
+      return (result.journeys[0]!.legs[1] as WalkLeg).exit
+    }
+    const coords = '16.400000,48.180000'
+    expect(exitWith([{ name: 'Ballgasse', niveau: '0', coords }])).toBeNull()
+    expect(
+      exitWith([
+        { name: '', niveau: '-2', coords },
+        { name: 'Fußweg', niveau: '0', coords },
+      ]),
+    ).toBeNull()
+    expect(exitWith([{ name: 'Ballgasse', niveau: '-2', coords }])).toBeNull()
+    // An underpass on a walk that starts at street level is not an exit.
+    expect(
+      exitWith([
+        { name: 'Ballgasse', niveau: '0', coords },
+        { name: 'Opernpassage', niveau: '-1', coords },
+        { name: 'Kärntner Ring', niveau: '0', coords },
+      ]),
+    ).toBeNull()
+    // An unknown level is not street level.
+    for (const niveau of [undefined, 0, 'x', '']) {
+      expect(
+        exitWith([
+          { name: '', niveau: '-2', coords },
+          { name: 'Ballgasse', niveau, coords },
+          { name: 'Ballgasse', niveau: '0', coords },
+        ]),
+      ).toBeNull()
+    }
+    expect(exitWith('unreadable')).toBeNull()
+    expect(exitWith(undefined)).toBeNull()
+  })
+
+  it('leaves the course out when it is missing or unreadable, never the journey', () => {
+    // This fixture was recorded without paths.
+    expect(journeysOf('wl_routing_trip_direct.json')[0]!.legs[0]!.path).toBeNull()
+    for (const path of ['16.4,48.18 kaputt', '16.4,48.18', '', 42]) {
+      const raw = fixture('wl_routing_trip_exit.json') as {
+        trips: Array<{ legs: Array<Record<string, unknown>> }>
+      }
+      raw.trips[0]!.legs[0]!.path = path
+      const result = mapRoutingResponse(raw)
+      if (result?.kind !== 'journeys') throw new Error('expected journeys')
+      expect(result.journeys[0]!.legs[0]!.path).toBeNull()
+    }
+  })
+
   it('reports an unknown stop instead of an empty result', () => {
     expect(mapRoutingResponse(fixture('wl_routing_trip_stop_invalid.json'))).toEqual({
       kind: 'unknown_place',

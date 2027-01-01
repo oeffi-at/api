@@ -6,6 +6,7 @@ Versionen entsprechen den Release-Tags `vX.Y.Z`. Die Version in `package.json` u
 
 ### Neu
 
+- **`GET /v1/journeys`**: jede Teilstrecke hat `path`, die Strecke der Fahrt oder des Fußwegs für eine Karte. Fußwege aus tief oder hoch liegenden Stationen haben `exit` mit der Straße, auf die der Ausgang führt, soweit die Quelle es angibt (ADR-0056). Additiv.
 - **Startskripte für die Importe**: `deploy/cron/run-frequent-imports.sh` und `deploy/cron/run-daily-imports.sh`, auch im Release-ZIP. Der häufige Lauf bricht nach 240 Sekunden ab, damit ein hängender Import die folgenden nicht blockiert. In v2.11.0 fehlen die Skripte im ZIP.
 
 ### Behoben

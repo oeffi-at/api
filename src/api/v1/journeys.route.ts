@@ -102,6 +102,21 @@ const legSchema = z.object({
       }),
     )
     .openapi({ description: 'Stops between boarding and alighting; empty for walks.' }),
+  path: z.array(z.array(z.number()).length(2)).nullable().openapi({
+    description:
+      'Course of the ride or walk as `[lon, lat]` points (GeoJSON order); null when the source gives none.',
+  }),
+  exit: z
+    .object({
+      street: z.string().openapi({ description: 'First street after the exit.' }),
+      lat: z.number(),
+      lon: z.number(),
+    })
+    .nullable()
+    .openapi({
+      description:
+        'Where a walk from a platform above or below street level reaches the street. Official exit names are not open data. Null for rides, walks that start at street level and when the source does not say.',
+    }),
   disruption_ids: z.array(z.string()).openapi({
     description:
       'Current or announced Wiener Linien disruptions on this ride, as ids into `data.disruptions`: the message names the line, is line-wide or names a stop of this ride (elevators: only where you board or alight), and is in force during the ride. Empty for walks and other operators.',
@@ -253,7 +268,7 @@ function minutesBetween(fromIso: string, toIso: string): number {
 type LegDto = z.infer<typeof legSchema>
 
 type DisruptionMatcher = (leg: MatchableLegInput) => string[]
-type MatchableLegInput = Omit<LegDto, 'type' | 'disruption_ids'>
+type MatchableLegInput = Omit<LegDto, 'type' | 'path' | 'exit' | 'disruption_ids'>
 
 function legDto(
   leg: JourneyLeg,
@@ -277,6 +292,8 @@ function legDto(
       ...base,
       duration_minutes: leg.durationMinutes,
       intermediate_stops: [],
+      path: leg.path,
+      exit: leg.exit,
       disruption_ids: [],
     }
   }
@@ -294,7 +311,13 @@ function legDto(
       departure: stop.departure ? stopTimeDto(stop.departure) : null,
     })),
   }
-  return { type: 'transit', ...transit, disruption_ids: matchDisruptions(transit) }
+  return {
+    type: 'transit',
+    ...transit,
+    path: leg.path,
+    exit: null,
+    disruption_ids: matchDisruptions(transit),
+  }
 }
 
 /** Nur Fahrten der Wiener Linien: deren Störungen kennen wir, und die Liniennamen sind eindeutig. */
@@ -436,8 +459,8 @@ export function registerJourneysRoute(
       cache.client,
       {
         namespace: CACHE_NAMESPACES.monitor,
-        // v3: Koordinaten und neue Form von from/to (T4); v2: Störungen je Fahrt (T3)
-        key: `journeys:v3:${hashQuery({
+        // v4: Strecke und Ausgang je Teilstrecke; v3: Koordinaten und neue Form von from/to (T4); v2: Störungen je Fahrt (T3)
+        key: `journeys:v4:${hashQuery({
           from: endKey(fromEnd),
           to: endKey(toEnd),
           time: String(timeMs),
