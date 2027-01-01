@@ -13,6 +13,7 @@ import {
 import { cachedGzipText } from '../../platform/cache/cached.js'
 import type { RouteCache } from '../../platform/cache/cache-ttls.js'
 import type { DB } from '../../platform/database/types.js'
+import { matchesIfNoneMatch } from '../../platform/http/etag.js'
 
 /**
  * GET /v1/map — stops + line network as GeoJSON, in one combined response
@@ -30,7 +31,8 @@ import type { DB } from '../../platform/database/types.js'
  * ETag/Cache-Control: the revision (modules/map/map-repository.ts's
  * getMapRevision, written once per successful static-data import, not
  * computed per request) drives a strong ETag; a matching `If-None-Match`
- * short-circuits to 304 before either GeoJSON collection is built.
+ * short-circuits to 304 before either GeoJSON collection is built. Compression
+ * turns the ETag into `W/"…"` on the way out, so the comparison is weak.
  *
  * Serverseitiger Cache (optional, ADR-0021): dieselbe Revision bildet auch
  * den Cache-Key, der Eintrag ist damit von selbst selbstinvalidierend —
@@ -79,7 +81,7 @@ export function registerMapRoute(router: OpenAPIHono, db: Kysely<DB>, cache: Rou
     const revision = await getMapRevision(db)
     const etag = toEtag(revision)
 
-    if (etag && c.req.header('If-None-Match') === etag) {
+    if (etag && matchesIfNoneMatch(c.req.header('If-None-Match'), etag)) {
       c.header('ETag', etag)
       c.header('Cache-Control', 'public, max-age=3600')
       return c.body(null, 304)
