@@ -78,6 +78,7 @@ API-Prozess und Importe brauchen dieselben Werte für Datenbank, Redis, `OEBB_EN
 - **E-Mail-Benachrichtigungen** ([ADR-0022](./adr/0022-betriebs-benachrichtigungen.md)): `NOTIFY_TRANSPORT` und die zugehörigen Werte setzen.
 - **Übersetzung DE → EN** ([ADR-0034](./adr/0034-machine-translation-enrichment.md)): `TRANSLATION_ENABLED=true` und die Azure-Werte setzen. Nur der Importjob braucht sie.
 - **Verbindungssuche** ([ADR-0056](./adr/0056-routenplanung-wl-routing.md)): `ROUTING_ENABLED=true`.
+- **Haltestellen aus ganz Österreich** ([ADR-0057](./adr/0057-mvo-daten-oesterreich.md)): `MVO_STATIONS_ENABLED=true` sowie `MVO_USERNAME` und `MVO_PASSWORD` eines Kontos bei den Mobilitätsverbünden, dort die Lizenz für Datensatz 46 angenommen. Der Import läuft in `run-daily-imports` nach dem Wiener-Linien-Verzeichnis, einzeln mit `dist/jobs/import-mvo-stations.js`, und meldet sich als Quelle `stations_mvo`. Ohne Schalter wendet er nur noch das Alterslimit auf früher importierte Haltestellen an. Die Haltestellen erscheinen erst, wenn die API Gebiete außerhalb Wiens anbietet.
 - **Swagger-Oberfläche** unter `/docs`: `API_DOCS_ENABLED=true`, gedacht für die Entwicklung.
 
 ## Wartung

@@ -3,7 +3,7 @@
 
 import { describe, expect, it } from 'vitest'
 
-import { divaForStop, linkStops, parseDhid } from './stop-links.js'
+import { divaForStop, linkStops, parseDhid, stationDhid } from './stop-links.js'
 
 describe('DHID → DIVA', () => {
   it('maps VOR stops onto the Wiener Linien DIVA series', () => {
@@ -64,5 +64,75 @@ describe('linkStops', () => {
       'too_far',
       'no_dhid',
     ])
+  })
+})
+
+describe('linking by the station DHID', () => {
+  // Invented stations; the numbers are not those of real stops.
+  const graz = { id: 63209902, diva: 63209902, dhid: 'at:46:9902', lat: 47.0712, lon: 15.4312 }
+  const eisenstadt = {
+    id: 64104176,
+    diva: 64104176,
+    dhid: 'at:41:4176',
+    lat: 47.8456,
+    lon: 16.5232,
+  }
+
+  it('takes the first three parts of the stop id, also from four-part ids', () => {
+    expect(stationDhid('at:46:9902:0:1')).toBe('at:46:9902')
+    expect(stationDhid('at:41:4176:1')).toBe('at:41:4176')
+    expect(stationDhid('Pat:46:9902')).toBeNull()
+    expect(stationDhid('at:49:1184')).toBe('at:49:1184')
+    expect(stationDhid('de:09564:510:1:1')).toBeNull()
+    expect(stationDhid('stop-7')).toBeNull()
+  })
+
+  it('links stops outside the VOR area to the station with that DHID', () => {
+    const result = linkStops(
+      [
+        { stopId: 'at:46:9902:0:1', lat: 47.0713, lon: 15.4313, lines: new Set() },
+        { stopId: 'at:41:4176:1', lat: 47.8457, lon: 16.5233, lines: new Set() },
+      ],
+      [graz, eisenstadt],
+      [],
+      { linkPlatforms: false },
+    )
+
+    expect(result.unlinked).toEqual([])
+    expect(result.links.map((l) => [l.stopId, l.stationId, l.method])).toEqual([
+      ['at:46:9902:0:1', 63209902, 'dhid'],
+      ['at:41:4176:1', 64104176, 'dhid'],
+    ])
+  })
+
+  it('prefers the DHID over the DIVA rule and keeps the rule for stations without one', () => {
+    // A VOR station whose DIVA is not 60200000 + number.
+    const moved = { id: 60299999, diva: 60299999, dhid: 'at:43:3121', lat: 48.0058, lon: 16.2335 }
+    const ruleOnly = { id: 60201184, diva: 60201184, lat: 48.2139, lon: 16.3623 }
+    const result = linkStops(
+      [
+        { stopId: 'at:43:3121:0:1', lat: 48.0059, lon: 16.2336, lines: new Set() },
+        { stopId: 'at:49:1184:0:2', lat: 48.2141, lon: 16.362, lines: new Set() },
+      ],
+      [moved, ruleOnly],
+      [],
+      { linkPlatforms: false },
+    )
+
+    expect(result.links.map((l) => [l.stopId, l.stationId])).toEqual([
+      ['at:43:3121:0:1', 60299999],
+      ['at:49:1184:0:2', 60201184],
+    ])
+  })
+
+  it('still refuses a DHID match too far away', () => {
+    const result = linkStops(
+      [{ stopId: 'at:46:9902:0:1', lat: 47.2, lon: 15.6, lines: new Set() }],
+      [graz],
+      [],
+      { linkPlatforms: false },
+    )
+
+    expect(result.unlinked).toEqual([{ stopId: 'at:46:9902:0:1', reason: 'too_far' }])
   })
 })

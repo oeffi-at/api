@@ -10,7 +10,7 @@ import { describe, expect, it } from 'vitest'
 /**
  * Guard for ADR-0057, Task 4d: `monitor_stations` holds stations of all of
  * Austria once the MVO register is imported. Every single read must be
- * limited to a region with `stationInRegion()` in its own query, otherwise
+ * limited to a region with `stationInRegion()` (with or without a region) in its own query, otherwise
  * the Vienna pages show stations of other regions. A read that is
  * deliberately unlimited carries a `region-guard: <reason>` comment on the
  * line directly above it.
@@ -58,7 +58,7 @@ export function unguardedReads(text: string): number[] {
     const lineNo = text.slice(0, match.index).split('\n').length
     if (MARKER.test(lines[lineNo - 2] ?? '')) continue
     const raw = !match[0].includes("'")
-    if (queryAt(text, match.index, raw).includes('stationInRegion()')) continue
+    if (queryAt(text, match.index, raw).includes('stationInRegion(')) continue
     result.push(lineNo)
   }
   return result
