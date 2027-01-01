@@ -65,12 +65,18 @@ async function fetchJson(
     return null
   }
 
+  let parsed: unknown
   try {
-    return JSON.parse(outcome.result.body.toString('utf-8')) as unknown
+    parsed = JSON.parse(outcome.result.body.toString('utf-8'))
   } catch {
     config.onFeedFailed?.(feed, { reason: 'invalid_json' })
     return null
   }
+  // A literal JSON `null` would otherwise pass for an already reported failure.
+  if (parsed === null) {
+    config.onFeedFailed?.(feed, { reason: 'invalid_data' })
+  }
+  return parsed
 }
 
 /**

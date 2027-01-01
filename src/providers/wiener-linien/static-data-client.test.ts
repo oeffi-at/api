@@ -169,6 +169,7 @@ describe('WienerLinienStaticDataProvider', () => {
   it.each([
     ['invalid_json', () => new Response('<html>Wartung</html>', { status: 200 })],
     ['invalid_data', () => jsonResponse({ not: 'a feature collection' })],
+    ['invalid_data', () => jsonResponse(null)],
   ])('reports %s for a 200 response it cannot use', async (reason, broken) => {
     for (const [feed, typeName] of [
       ['lines', 'OEFFLINIENOGD'],
