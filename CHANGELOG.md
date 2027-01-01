@@ -8,6 +8,10 @@ Versionen entsprechen den Release-Tags `vX.Y.Z`. Die Version in `package.json` u
 
 - **Startskripte für die Importe**: `deploy/cron/run-frequent-imports.sh` und `deploy/cron/run-daily-imports.sh`, auch im Release-ZIP. Der häufige Lauf bricht nach 240 Sekunden ab, damit ein hängender Import die folgenden nicht blockiert. In v2.11.0 fehlen die Skripte im ZIP.
 
+### Behoben
+
+- **Import von Liniennetz und Haltestellen übersteht längere Aussetzer der Quelle**: Antwortet der Dienst der Stadt Wien mit Fehlern, verteilt der tägliche Import seine Versuche jetzt auf rund zweieinhalb Minuten statt auf wenige Sekunden. Klappt es trotzdem nicht, steht der Grund im Log.
+
 ## v2.11.0 – 2026-12-31
 
 Release mit `bump: minor`.

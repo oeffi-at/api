@@ -62,3 +62,7 @@ Keine granulare Fehlerursachen-Diagnose (Timeout vs. 5xx vs. kaputte Antwort im 
 - **Retry nur im GeoSphere-Client**: verworfen — die Lücke ist strukturell in `safeFetch` selbst, nicht GeoSphere-spezifisch; eine isolierte Lösung hätte dieselbe fehlende Retry-Logik für WL/ÖBB/Static-Data/Monitor-Static unangetastet gelassen und wäre bei der nächsten „vereinzelten" Meldung für einen anderen Provider erneut nötig gewesen.
 - **Kein Retry, nur bessere Fehlerursachen-Diagnose im Log**: verworfen — behebt nicht die eigentliche Rebuild-Plan-Vorgabe „begrenzte Retries".
 - **Einheitlicher Retry-Default auch für den Live-Monitor-Proxy**: verworfen — siehe Entscheidung 3, Kostenschutzgründe aus ADR-0013.
+
+## Nachtrag 2027-01-01: längerer Abstand beim täglichen Netzdaten-Import
+
+Der WFS-Dienst der Stadt Wien antwortet zeitweise in Schüben mit 500. Die Standardversuche (zwei Wiederholungen in 1,5 s) können komplett in einen solchen Schub fallen, und der nächste Lauf folgt erst am nächsten Tag. `static-data-client.ts` übergibt deshalb `maxRetries: 5` und `retryDelayMs: 5000` (Wartezeit zusammen 155 s). Das Zeitbudget je Abruf steigt im Extremfall von rund 182 s auf rund 515 s, was für einen täglichen Hintergrundlauf unkritisch ist. Der Client nutzt außerdem `safeFetchWithOutcome` und meldet dem Job den Grund des letzten Fehlschlags fürs Log, ebenso `invalid_json` und `invalid_data`, wenn eine Antwort zwar ankommt, aber nicht lesbar ist. Der Default in `safeFetch` bleibt unverändert.
