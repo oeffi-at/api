@@ -119,7 +119,12 @@ const pathSchema = z.string().optional().catch(undefined)
 const turnSchema = z
   .object({
     name: z.string().catch(''),
-    niveau: z.string().catch('0'),
+    /** Ebene, `0` ist Straßenhöhe. Unlesbar heißt unbekannt, nicht Straße. */
+    niveau: z
+      .string()
+      .regex(/^-?\d+$/)
+      .optional()
+      .catch(undefined),
     coords: z.string().optional().catch(undefined),
   })
   .passthrough()
@@ -290,17 +295,26 @@ function parsePath(path: string | undefined): JourneyPathPoint[] | null {
 const NOT_A_STREET = /^$|fußweg|fussweg|treppe|aufzug|rampe|passage|tunnel|ebene/i
 
 /**
- * Ausgang aus der Haltestelle: der erste Schritt an der Oberfläche nach dem
- * letzten auf einer anderen Ebene, mit dem Namen der ersten Straße danach.
+ * Ausgang aus der Haltestelle: der erste Schritt auf Straßenhöhe, mit dem Namen
+ * der ersten Straße, bevor der Weg die Straßenhöhe wieder verlässt. Beginnt der
+ * Weg schon auf Straßenhöhe, ist eine Unterführung darin kein Ausgang. Fehlt
+ * eine Ebene, ist die Abfolge unklar und es gibt keine Angabe.
  */
 function exitOf(turns: z.infer<typeof turnSchema>[] | undefined): JourneyExit | null {
-  const steps = turns ?? []
-  const surface = steps.findLastIndex((step) => Number(step.niveau) !== 0) + 1
-  if (surface === 0 || steps[surface] === undefined) return null
-  const { lat, lon } = parseCoords(steps[surface].coords)
-  const street = steps.slice(surface).find((step) => !NOT_A_STREET.test(step.name.trim()))
+  const steps = (turns ?? []).map((step) => ({
+    name: step.name.trim(),
+    coords: step.coords,
+    level: step.niveau === undefined ? null : Number(step.niveau),
+  }))
+  if (steps.some((step) => step.level === null)) return null
+  const surface = steps.findIndex((step) => step.level === 0)
+  if (surface < 1) return null
+  const below = steps.findIndex((step, index) => index > surface && step.level !== 0)
+  const outside = steps.slice(surface, below === -1 ? undefined : below)
+  const { lat, lon } = parseCoords(outside[0]?.coords)
+  const street = outside.find((step) => !NOT_A_STREET.test(step.name))
   if (lat === null || lon === null || street === undefined) return null
-  return { street: street.name.trim(), lat, lon }
+  return { street: street.name, lat, lon }
 }
 
 /** Haltestellen-DIVA der WL beginnt mit 60; alles andere (Adressen: `99999997`) ist keine Haltestelle. */

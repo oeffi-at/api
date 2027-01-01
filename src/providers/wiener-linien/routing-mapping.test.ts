@@ -153,6 +153,27 @@ describe('mapRoutingResponse', () => {
     expect(walk.exit).toEqual({ street: 'Leberstraße', lat: 48.181, lon: 16.401 })
   })
 
+  it('keeps the exit of the first station when the walk goes down again', () => {
+    const raw = fixture('wl_routing_trip_exit.json') as {
+      trips: Array<{ legs: Array<Record<string, unknown>> }>
+    }
+    const walkWith = (turnInst: unknown) => {
+      raw.trips[0]!.legs[1]!.turnInst = turnInst
+      const result = mapRoutingResponse(raw)
+      if (result?.kind !== 'journeys') throw new Error('expected journeys')
+      return (result.journeys[0]!.legs[1] as WalkLeg).exit
+    }
+    const down = { name: 'Fußweg', niveau: '-1', coords: '16.400000,48.180000' }
+    const out = { name: 'Ballgasse', niveau: '0', coords: '16.401000,48.181000' }
+    const unnamed = { ...out, name: 'Fußweg' }
+    const later = { name: 'Kärntner Ring', niveau: '0', coords: '16.402000,48.182000' }
+    const exit = { street: 'Ballgasse', lat: 48.181, lon: 16.401 }
+    expect(walkWith([down, out, down])).toEqual(exit)
+    expect(walkWith([down, out, down, later])).toEqual(exit)
+    // A street name from a later exit does not belong to the first one.
+    expect(walkWith([down, unnamed, down, later])).toBeNull()
+  })
+
   it('has no exit when the walk starts at street level or no street is named', () => {
     const exitWith = (turnInst: unknown) => {
       const raw = fixture('wl_routing_trip_exit.json') as {
@@ -172,6 +193,24 @@ describe('mapRoutingResponse', () => {
       ]),
     ).toBeNull()
     expect(exitWith([{ name: 'Ballgasse', niveau: '-2', coords }])).toBeNull()
+    // An underpass on a walk that starts at street level is not an exit.
+    expect(
+      exitWith([
+        { name: 'Ballgasse', niveau: '0', coords },
+        { name: 'Opernpassage', niveau: '-1', coords },
+        { name: 'Kärntner Ring', niveau: '0', coords },
+      ]),
+    ).toBeNull()
+    // An unknown level is not street level.
+    for (const niveau of [undefined, 0, 'x', '']) {
+      expect(
+        exitWith([
+          { name: '', niveau: '-2', coords },
+          { name: 'Ballgasse', niveau, coords },
+          { name: 'Ballgasse', niveau: '0', coords },
+        ]),
+      ).toBeNull()
+    }
     expect(exitWith('unreadable')).toBeNull()
     expect(exitWith(undefined)).toBeNull()
   })
