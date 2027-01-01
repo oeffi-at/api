@@ -37,10 +37,10 @@ export async function runWienerLinienStaticImport(): Promise<void> {
           connectTimeoutMs: config.HTTP_CONNECT_TIMEOUT_MS,
           totalTimeoutMs: config.WL_STATIC_DATA_TOTAL_TIMEOUT_MS,
           maxBytes: config.WL_STATIC_DATA_MAX_RESPONSE_BYTES,
-          onFetchFailed: (feed, failure) => {
+          onFeedFailed: (feed, failure) => {
             logger.warn(
               { source: 'static_data', feed, ...failure },
-              'static data WFS feed could not be downloaded after all retries',
+              'static data WFS feed could not be downloaded or read',
             )
           },
           onIncomplete: (feed, reason) => {

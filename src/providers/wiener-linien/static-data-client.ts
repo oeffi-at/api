@@ -19,6 +19,12 @@ import { checkWfsCompleteness, mapLinesWfs, mapStationsWfs } from './static-data
 const MAX_RETRIES = 5
 const RETRY_DELAY_MS = 5_000
 
+/**
+ * Why a feed is unusable: the download failed after all retries
+ * (SafeFetchFailure), the body is not JSON, or its content cannot be mapped.
+ */
+export type StaticFeedFailure = SafeFetchFailure | { reason: 'invalid_json' | 'invalid_data' }
+
 export interface WienerLinienStaticDataConfig {
   linesWfsUrl: string
   stationsWfsUrl: string
@@ -27,8 +33,8 @@ export interface WienerLinienStaticDataConfig {
   maxBytes: number
   /** Called when a feed is rejected as a detectably partial result set — the job logs it. */
   onIncomplete?: (feed: 'lines' | 'stations', reason: string) => void
-  /** Called when a feed could not be downloaded even after all retries — the job logs why. */
-  onFetchFailed?: (feed: 'lines' | 'stations', failure: SafeFetchFailure) => void
+  /** Called for every feed that could not be downloaded or read — the job logs why. */
+  onFeedFailed?: (feed: 'lines' | 'stations', failure: StaticFeedFailure) => void
 }
 
 async function fetchJson(
@@ -52,7 +58,7 @@ async function fetchJson(
     fetchImpl,
   )
   if (!outcome.ok) {
-    config.onFetchFailed?.(feed, {
+    config.onFeedFailed?.(feed, {
       reason: outcome.reason,
       ...(outcome.status === undefined ? {} : { status: outcome.status }),
     })
@@ -62,6 +68,7 @@ async function fetchJson(
   try {
     return JSON.parse(outcome.result.body.toString('utf-8')) as unknown
   } catch {
+    config.onFeedFailed?.(feed, { reason: 'invalid_json' })
     return null
   }
 }
@@ -112,6 +119,12 @@ export class WienerLinienStaticDataProvider implements StaticTransitDataProvider
 
     const lineGeometries = mapLinesWfs(linesRaw)
     const stops = mapStationsWfs(stationsRaw)
+    if (lineGeometries === null) {
+      this.config.onFeedFailed?.('lines', { reason: 'invalid_data' })
+    }
+    if (stops === null) {
+      this.config.onFeedFailed?.('stations', { reason: 'invalid_data' })
+    }
     if (lineGeometries === null || stops === null) {
       return null
     }

@@ -122,9 +122,9 @@ describe('WienerLinienStaticDataProvider', () => {
         }
         throw new Error('ECONNRESET')
       })
-      const onFetchFailed = vi.fn()
+      const onFeedFailed = vi.fn()
       const provider = new WienerLinienStaticDataProvider(
-        { ...CONFIG, onFetchFailed },
+        { ...CONFIG, onFeedFailed },
         fetchImpl as unknown as typeof fetch,
       )
 
@@ -133,8 +133,8 @@ describe('WienerLinienStaticDataProvider', () => {
 
       await expect(batch).resolves.toBeNull()
       expect(fetchImpl).toHaveBeenCalledTimes(12)
-      expect(onFetchFailed).toHaveBeenCalledWith('lines', { reason: 'http_status', status: 500 })
-      expect(onFetchFailed).toHaveBeenCalledWith('stations', { reason: 'network' })
+      expect(onFeedFailed).toHaveBeenCalledWith('lines', { reason: 'http_status', status: 500 })
+      expect(onFeedFailed).toHaveBeenCalledWith('stations', { reason: 'network' })
     } finally {
       vi.useRealTimers()
     }
@@ -163,6 +163,33 @@ describe('WienerLinienStaticDataProvider', () => {
       expect((await batch)?.stops).toHaveLength(1)
     } finally {
       vi.useRealTimers()
+    }
+  })
+
+  it.each([
+    ['invalid_json', () => new Response('<html>Wartung</html>', { status: 200 })],
+    ['invalid_data', () => jsonResponse({ not: 'a feature collection' })],
+  ])('reports %s for a 200 response it cannot use', async (reason, broken) => {
+    for (const [feed, typeName] of [
+      ['lines', 'OEFFLINIENOGD'],
+      ['stations', 'OEFFHALTESTOGD'],
+    ] as const) {
+      const fetchImpl = vi.fn(async (input: Parameters<typeof fetch>[0]) => {
+        const url = input.toString()
+        if (url.includes(typeName)) {
+          return broken()
+        }
+        return jsonResponse(url.includes('OEFFLINIENOGD') ? VALID_LINES : VALID_STATIONS)
+      })
+      const onFeedFailed = vi.fn()
+      const provider = new WienerLinienStaticDataProvider(
+        { ...CONFIG, onFeedFailed },
+        fetchImpl as unknown as typeof fetch,
+      )
+
+      await expect(provider.fetchStaticData()).resolves.toBeNull()
+      expect(onFeedFailed).toHaveBeenCalledExactlyOnceWith(feed, { reason })
+      expect(fetchImpl).toHaveBeenCalledTimes(2)
     }
   })
 
