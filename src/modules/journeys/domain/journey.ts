@@ -38,6 +38,19 @@ export interface JourneyIntermediateStop {
   departure: JourneyStopTime | null
 }
 
+/** Ein Punkt eines Wegs als `[lon, lat]`, wie in GeoJSON. */
+export type JourneyPathPoint = [lon: number, lat: number]
+
+/**
+ * Wo ein Fußweg aus einer Haltestelle auf die Straße führt. Offizielle
+ * Namen der Ausgänge gibt es nicht als offene Daten, deshalb die Straße.
+ */
+export interface JourneyExit {
+  street: string
+  lat: number
+  lon: number
+}
+
 export interface TransitLeg {
   kind: 'transit'
   /** Liniennamen wie im Abfahrtsmonitor (`U1`, `18`, `S7`, `WLB`). */
@@ -55,6 +68,8 @@ export interface TransitLeg {
   arrival: JourneyStopTime
   /** Halte zwischen Ein- und Ausstieg, ohne diese beiden. */
   intermediateStops: JourneyIntermediateStop[]
+  /** Gefahrene Strecke laut Quelle, null wenn sie keine lesbare liefert. */
+  path: JourneyPathPoint[] | null
 }
 
 export interface WalkLeg {
@@ -64,6 +79,10 @@ export interface WalkLeg {
   departure: JourneyStopTime
   arrival: JourneyStopTime
   durationMinutes: number
+  /** Gehweg laut Quelle, null wenn sie keinen lesbaren liefert. */
+  path: JourneyPathPoint[] | null
+  /** Nur wenn der Weg nicht auf Straßenhöhe beginnt und die Straße bekannt ist. */
+  exit: JourneyExit | null
 }
 
 export type JourneyLeg = TransitLeg | WalkLeg

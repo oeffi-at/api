@@ -5249,6 +5249,39 @@
                                       },
                                       "description": "Stops between boarding and alighting; empty for walks."
                                     },
+                                    "path": {
+                                      "type": "array",
+                                      "nullable": true,
+                                      "items": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "number"
+                                        }
+                                      },
+                                      "description": "Course of the ride or walk as `[lon, lat]` points (GeoJSON order); null when the source gives none."
+                                    },
+                                    "exit": {
+                                      "type": "object",
+                                      "nullable": true,
+                                      "properties": {
+                                        "street": {
+                                          "type": "string",
+                                          "description": "First street after the exit."
+                                        },
+                                        "lat": {
+                                          "type": "number"
+                                        },
+                                        "lon": {
+                                          "type": "number"
+                                        }
+                                      },
+                                      "required": [
+                                        "street",
+                                        "lat",
+                                        "lon"
+                                      ],
+                                      "description": "Where a walk from a platform above or below street level reaches the street. Official exit names are not open data. Null for rides, walks that start at street level and when the source does not say."
+                                    },
                                     "disruption_ids": {
                                       "type": "array",
                                       "items": {
@@ -5270,6 +5303,8 @@
                                     "arrival",
                                     "duration_minutes",
                                     "intermediate_stops",
+                                    "path",
+                                    "exit",
                                     "disruption_ids"
                                   ]
                                 },

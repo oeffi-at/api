@@ -21,6 +21,9 @@
  * - Umstiegswege stehen nicht als eigene Teilstrecke in `legs`, sondern als
  *   `interchange` an der Fahrt davor (mit Dauer in `footpath`). Sie werden als
  *   eigener Fußweg zwischen die beiden Fahrten gesetzt.
+ * - `path` an Teilstrecke und `interchange` ist die Strecke als „lon,lat“ mit
+ *   Leerzeichen dazwischen. Gehanweisungen stehen in `turnInst`, mit der Ebene
+ *   in `niveau` (`-5` Bahnsteig, `0` Straße) und dem Namen der Straße.
  * - Unbekannte Haltestelle: kein `trips`, dafür `origin.message` mit
  *   `code -2000` / `stop invalid`.
  *
@@ -33,8 +36,10 @@ import { viennaWallClockToDate } from '../../platform/time/vienna-date-input.js'
 import { formatLocalIso } from '../gtfs/gtfs-time.js'
 import type {
   Journey,
+  JourneyExit,
   JourneyIntermediateStop,
   JourneyLeg,
+  JourneyPathPoint,
   JourneyPlace,
   JourneyStopTime,
   WalkLeg,
@@ -108,6 +113,17 @@ const modeSchema = z
   })
   .passthrough()
 
+/** Schmückendes Beiwerk: Unlesbares zählt als fehlend und verwirft keine Verbindung. */
+const pathSchema = z.string().optional().catch(undefined)
+
+const turnSchema = z
+  .object({
+    name: z.string().catch(''),
+    niveau: z.string().catch('0'),
+    coords: z.string().optional().catch(undefined),
+  })
+  .passthrough()
+
 const legSchema = z
   .object({
     timeMinute: z.string(),
@@ -115,11 +131,17 @@ const legSchema = z
     mode: modeSchema,
     stopSeq: oneOrMany(stopSeqSchema).optional(),
     /** Fußweg nach dieser Teilstrecke zur nächsten (Umstieg), `type` `100`. */
-    interchange: z.object({ type: z.string().optional() }).passthrough().optional(),
+    interchange: z
+      .object({ type: z.string().optional(), path: pathSchema })
+      .passthrough()
+      .optional(),
     /** Dauer des Umstiegswegs; `position: "AFTER"` gehört zu `interchange`. */
     footpath: oneOrMany(
       z.object({ position: z.string().optional(), duration: z.string().optional() }).passthrough(),
     ).optional(),
+    path: pathSchema,
+    /** Gehanweisungen, nur an Fußwegen zu Adressen und an Umstiegen. */
+    turnInst: oneOrMany(turnSchema).optional().catch(undefined),
   })
   .passthrough()
 
@@ -252,6 +274,35 @@ function parseCoords(coords: string | undefined): { lat: number | null; lon: num
   return { lat, lon }
 }
 
+/** Strecke aus `path`; ein einziger unlesbarer Punkt macht sie unbrauchbar. */
+function parsePath(path: string | undefined): JourneyPathPoint[] | null {
+  const points: JourneyPathPoint[] = []
+  for (const pair of (path ?? '').trim().split(/\s+/)) {
+    const { lat, lon } = parseCoords(pair)
+    if (lat === null || lon === null) return null
+    const last = points.at(-1)
+    if (last?.[0] !== lon || last[1] !== lat) points.push([lon, lat])
+  }
+  return points.length >= 2 ? points : null
+}
+
+/** Namen in `turnInst`, die keine Straße nennen. */
+const NOT_A_STREET = /^$|fußweg|fussweg|treppe|aufzug|rampe|passage|tunnel|ebene/i
+
+/**
+ * Ausgang aus der Haltestelle: der erste Schritt an der Oberfläche nach dem
+ * letzten auf einer anderen Ebene, mit dem Namen der ersten Straße danach.
+ */
+function exitOf(turns: z.infer<typeof turnSchema>[] | undefined): JourneyExit | null {
+  const steps = turns ?? []
+  const surface = steps.findLastIndex((step) => Number(step.niveau) !== 0) + 1
+  if (surface === 0 || steps[surface] === undefined) return null
+  const { lat, lon } = parseCoords(steps[surface].coords)
+  const street = steps.slice(surface).find((step) => !NOT_A_STREET.test(step.name.trim()))
+  if (lat === null || lon === null || street === undefined) return null
+  return { street: street.name.trim(), lat, lon }
+}
+
 /** Haltestellen-DIVA der WL beginnt mit 60; alles andere (Adressen: `99999997`) ist keine Haltestelle. */
 function divaOf(id: string | undefined, gid: string | undefined): string | null {
   if (!gid || !id || !/^\d{8}$/.test(id) || id.startsWith('9999')) return null
@@ -300,6 +351,9 @@ function mapLeg(leg: z.infer<typeof legSchema>): JourneyLeg | null {
       departure,
       arrival,
       durationMinutes: Number(leg.timeMinute) || 0,
+      path: parsePath(leg.path),
+      // Nur aus einer Haltestelle heraus; eine Unterführung am Weg ist kein Ausgang.
+      exit: from.diva === null ? null : exitOf(leg.turnInst),
     }
   }
 
@@ -334,6 +388,7 @@ function mapLeg(leg: z.infer<typeof legSchema>): JourneyLeg | null {
     departure,
     arrival,
     intermediateStops,
+    path: parsePath(leg.path),
   }
 }
 
@@ -370,6 +425,8 @@ function transferWalk(
     departure: { timePlanned: start, timeReal: null },
     arrival: { timePlanned: addMinutes(start, durationMinutes), timeReal: null },
     durationMinutes,
+    path: parsePath(raw.interchange.path),
+    exit: exitOf(raw.turnInst),
   }
 }
 
