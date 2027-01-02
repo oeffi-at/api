@@ -14,6 +14,10 @@ Versionen entsprechen den Release-Tags `vX.Y.Z`. Die Version in `package.json` u
 - **Import von Liniennetz und Haltestellen übersteht längere Aussetzer der Quelle**: Antwortet der Dienst der Stadt Wien mit Fehlern, verteilt der tägliche Import seine Versuche jetzt auf rund zweieinhalb Minuten statt auf wenige Sekunden. Klappt es trotzdem nicht, steht der Grund im Log.
 - **`GET /v1/map` antwortet bei unveränderten Daten wieder mit 304**: Durch die Komprimierung wird das `ETag` schwach (`W/"…"`), die Route verglich es aber zeichengenau. So kam bei jeder Nachfrage die ganze Antwort (rund 355 kB). Das `ETag` ist jetzt von Anfang an schwach, und die 304 trägt wie die 200 `Vary: Accept-Encoding`.
 
+### Intern
+
+- Abhängigkeiten auf den neuesten Stand innerhalb ihrer Hauptversion gebracht, darunter Hono 4.13.28, `@hono/zod-openapi` 1.8, redis 6.4 und mysql2 3.27. pnpm 11.29.2. Kein Vertragswechsel.
+
 ## v2.11.0 – 2026-12-31
 
 Release mit `bump: minor`.
