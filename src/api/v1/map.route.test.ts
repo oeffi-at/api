@@ -3,6 +3,7 @@
 
 import { OpenAPIHono } from '@hono/zod-openapi'
 import { compress } from 'hono/compress'
+import { cors } from 'hono/cors'
 import type { Kysely } from 'kysely'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { buildNetworkGeoJson, getMapRevision } from '../../modules/map/map-repository.js'
@@ -17,7 +18,7 @@ vi.mock('../../modules/map/map-repository.js', () => ({
   buildNetworkGeoJson: vi.fn(),
 }))
 
-// Groß genug, dass `compress()` die Antwort komprimiert und das ETag schwach macht.
+// Groß genug, dass `compress()` die Antwort komprimiert.
 const features = Array.from({ length: 200 }, (_, id) => ({ type: 'Feature', id }))
 
 beforeEach(() => {
@@ -29,6 +30,7 @@ beforeEach(() => {
 
 function request(headers: Record<string, string> = {}) {
   const app = new OpenAPIHono()
+  app.use('*', cors({ origin: ['https://example.org'] }))
   app.use('*', compress())
   registerMapRoute(app, {} as Kysely<DB>, { client: createNoopCache(), ttls: DEFAULT_CACHE_TTLS })
   return app.request('/v1/map', { headers })
@@ -47,6 +49,18 @@ describe('GET /v1/map, If-None-Match', () => {
     expect(await second.text()).toBe('')
     expect(second.headers.get('Cache-Control')).toBe('public, max-age=3600')
     expect(buildNetworkGeoJson).not.toHaveBeenCalled()
+  })
+
+  it.each(['gzip', 'identity'])('304 trägt dieselben Header wie 200 (%s)', async (encoding) => {
+    const headers = { 'Accept-Encoding': encoding, Origin: 'https://example.org' }
+    const first = await request(headers)
+    const second = await request({ ...headers, 'If-None-Match': 'W/"abc"' })
+    expect([first.status, second.status]).toEqual([200, 304])
+    for (const name of ['ETag', 'Vary', 'Cache-Control']) {
+      expect(second.headers.get(name), name).toBe(first.headers.get(name))
+    }
+    expect(second.headers.get('ETag')).toBe('W/"abc"')
+    expect(second.headers.get('Vary')).toContain('Accept-Encoding')
   })
 
   it.each(['"abc"', 'W/"abc"', '"alt", W/"abc"', '*'])('304 bei %s', async (header) => {

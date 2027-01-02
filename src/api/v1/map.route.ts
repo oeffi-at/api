@@ -30,9 +30,11 @@ import { matchesIfNoneMatch } from '../../platform/http/etag.js'
  *
  * ETag/Cache-Control: the revision (modules/map/map-repository.ts's
  * getMapRevision, written once per successful static-data import, not
- * computed per request) drives a strong ETag; a matching `If-None-Match`
- * short-circuits to 304 before either GeoJSON collection is built. Compression
- * turns the ETag into `W/"…"` on the way out, so the comparison is weak.
+ * computed per request) drives a weak ETag; a matching `If-None-Match`
+ * short-circuits to 304 before either GeoJSON collection is built. Weak,
+ * because the body is compressed afterwards (like ADR-0051). `compress()`
+ * skips the 304, so it sets `Vary: Accept-Encoding` itself to carry the same
+ * headers as the 200.
  *
  * Serverseitiger Cache (optional, ADR-0021): dieselbe Revision bildet auch
  * den Cache-Key, der Eintrag ist damit von selbst selbstinvalidierend —
@@ -73,7 +75,7 @@ const getRoute = createRoute({
 })
 
 function toEtag(revision: string | null): string | null {
-  return revision ? `"${revision}"` : null
+  return revision ? `W/"${revision}"` : null
 }
 
 export function registerMapRoute(router: OpenAPIHono, db: Kysely<DB>, cache: RouteCache): void {
@@ -84,6 +86,7 @@ export function registerMapRoute(router: OpenAPIHono, db: Kysely<DB>, cache: Rou
     if (etag && matchesIfNoneMatch(c.req.header('If-None-Match'), etag)) {
       c.header('ETag', etag)
       c.header('Cache-Control', 'public, max-age=3600')
+      c.header('Vary', 'Accept-Encoding', { append: true })
       return c.body(null, 304)
     }
 

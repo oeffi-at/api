@@ -12,7 +12,7 @@ Versionen entsprechen den Release-Tags `vX.Y.Z`. Die Version in `package.json` u
 ### Behoben
 
 - **Import von Liniennetz und Haltestellen übersteht längere Aussetzer der Quelle**: Antwortet der Dienst der Stadt Wien mit Fehlern, verteilt der tägliche Import seine Versuche jetzt auf rund zweieinhalb Minuten statt auf wenige Sekunden. Klappt es trotzdem nicht, steht der Grund im Log.
-- **`GET /v1/map` antwortet bei unveränderten Daten wieder mit 304**: Durch die Komprimierung wird das `ETag` schwach (`W/"…"`), die Route verglich es aber zeichengenau. So kam bei jeder Nachfrage die ganze Antwort (rund 355 kB).
+- **`GET /v1/map` antwortet bei unveränderten Daten wieder mit 304**: Durch die Komprimierung wird das `ETag` schwach (`W/"…"`), die Route verglich es aber zeichengenau. So kam bei jeder Nachfrage die ganze Antwort (rund 355 kB). Das `ETag` ist jetzt von Anfang an schwach, und die 304 trägt wie die 200 `Vary: Accept-Encoding`.
 
 ## v2.11.0 – 2026-12-31
 
