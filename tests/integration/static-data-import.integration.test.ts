@@ -752,7 +752,7 @@ describe('static data import — GET /v1/map', () => {
     const contextRes = await app.request('/v1/context')
     const contextBody = (await contextRes.json()) as { data: { map_revision: string | null } }
 
-    expect(etag).toBe(`"${contextBody.data.map_revision}"`)
+    expect(etag).toBe(`W/"${contextBody.data.map_revision}"`)
   })
 
   it('map_revision is null before any static import has ever run', async () => {

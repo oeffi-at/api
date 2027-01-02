@@ -119,7 +119,7 @@ Wiederverwendung des bereits gebauten, fixture-getesteten `classifyLineMode()` (
 
 ### 4. Ein kombinierter `GET /v1/map`-Endpoint
 
-Der Rebuild-Plan listet unter „Erste Endpoints" ein einzelnes `GET /v1/map`, nicht Legacys zwei separat abgerufene `GET /api/v2/map/{stations|network}`. Die neue v1-Antwort liefert `{data: {revision, stations, network}}` in einem Request (ADR-0005-Präzedenzfall: „Das bisherige API-Verhalten ist keine zwingende Vorlage für die neue v1"). ETag (`"<revision>"`) + `If-None-Match` → `304` vor jeder GeoJSON-Erzeugung; `Cache-Control: public, max-age=3600` wie Legacy. `GET /v1/context`s `map_revision` nutzt dieselbe Revision, damit ein Client den teuren Map-Request gegen das billige Context-Polling abgleichen kann.
+Der Rebuild-Plan listet unter „Erste Endpoints" ein einzelnes `GET /v1/map`, nicht Legacys zwei separat abgerufene `GET /api/v2/map/{stations|network}`. Die neue v1-Antwort liefert `{data: {revision, stations, network}}` in einem Request (ADR-0005-Präzedenzfall: „Das bisherige API-Verhalten ist keine zwingende Vorlage für die neue v1"). ETag (`W/"<revision>"`) + `If-None-Match` → `304` vor jeder GeoJSON-Erzeugung; `Cache-Control: public, max-age=3600` wie Legacy. `GET /v1/context`s `map_revision` nutzt dieselbe Revision, damit ein Client den teuren Map-Request gegen das billige Context-Polling abgleichen kann.
 
 ### 5. Löschschutz nur für Haltestellen, nicht für Linien
 
